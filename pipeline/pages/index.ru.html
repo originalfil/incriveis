@@ -75,7 +75,7 @@
     <div class="inc-tile" id="tile-place" data-embeddable>
       <p class="inc-tile-label">Место в таблице</p>
       <p class="inc-tile-value"><span data-draw="hv" data-source="headline" data-field="place" data-row="0" class="dash-skeleton">—</span></p>
-      <p class="inc-tile-note">из <span data-draw="hv" data-source="headline" data-field="teams" data-row="0">—</span> команд; лучший итог за пять лет: <b data-draw="hv" data-source="headline" data-field="best_final_place" data-row="0">—</b>-е</p>
+      <p class="inc-tile-note">из <span data-draw="hv" data-source="headline" data-field="teams" data-row="0">—</span> команд; в лучшем прошлом сезоне: <b data-draw="hv" data-source="headline" data-field="best_final_place" data-row="0">—</b>-е из <span data-draw="hv" data-source="headline" data-field="best_teams" data-row="0">—</span></p>
     </div>
     <div class="inc-tile" id="tile-points" data-embeddable>
       <p class="inc-tile-label">Очки</p>
@@ -95,13 +95,13 @@
     <div class="inc-tile" id="tile-pace" data-embeddable>
       <p class="inc-tile-label">Темп на весь сезон</p>
       <p class="inc-tile-value"><span data-draw="hv" data-source="headline" data-field="pace" data-row="0" class="dash-skeleton">—</span></p>
-      <p class="inc-tile-note">очков к концу сезона из <span data-draw="hv" data-source="headline" data-field="season_games" data-row="0">—</span> игр, если набирать как сейчас; рекорд пяти лет: <b data-draw="hv" data-source="headline" data-field="best_final_pts" data-row="0">—</b></p>
+      <p class="inc-tile-note">очков к концу сезона из <span data-draw="hv" data-source="headline" data-field="season_games" data-row="0">—</span> игр, если набирать как сейчас; рекорд прошлых сезонов: <b data-draw="hv" data-source="headline" data-field="best_final_pts" data-row="0">—</b></p>
     </div>
   </section>
 
   <section id="race" class="inc-section">
     <h2 class="inc-h2">Набор очков и место по турам</h2>
-    <p class="inc-sub">Пять прошлых сезонов и текущий на одной шкале. Очки показаны нарастающим итогом после каждого тура; в туре, который команда пропускала, линия идёт горизонтально.</p>
+    <p class="inc-sub">Все сезоны с 2014/15 и текущий на одной шкале. В сезонах было 30, 32 или 34 игры, а сезон 2019/20 прервался после 20. Очки показаны нарастающим итогом после каждого тура; в туре, который команда пропускала, линия идёт горизонтально.</p>
     <div class="inc-stack">
       <div class="inc-card" id="chart-points" data-embeddable>
         <h3 class="inc-card-title">Очки нарастающим итогом</h3>
@@ -127,8 +127,8 @@
   <section id="versus" class="inc-section">
     <h2 class="inc-h2">Текущий сезон против лучшего прошлого</h2>
     <p class="inc-sub">Сезоны <span data-draw="hv" data-source="headline" data-field="season" data-row="0">—</span> и <span data-draw="hv" data-source="headline" data-field="best_season" data-row="0">—</span> после <span data-draw="hv" data-source="headline" data-field="games" data-row="0">—</span> игр. Разница окрашена по смыслу: зелёным там, где сейчас лучше.</p>
-    <p class="inc-note" data-note="ahead">Лучшим мы считаем прошлый сезон, в котором по итогам набрано больше всего очков: это <b data-draw="hv" data-source="headline" data-field="best_season" data-row="0">—</b>. К этой отметке в других прошлых сезонах очков было больше (<span data-draw="stage-ahead" data-source="stage">—</span>), но по итогу сезона лучший именно <b data-draw="hv" data-source="headline" data-field="best_season" data-row="0">—</b>.</p>
-    <p class="inc-note" data-note="level" hidden>Лучшим мы считаем прошлый сезон, в котором по итогам набрано больше всего очков: это <b data-draw="hv" data-source="headline" data-field="best_season" data-row="0">—</b>. На этой отметке очков у него тоже было не меньше, чем в остальных прошлых сезонах.</p>
+    <p class="inc-note" data-note="ahead">Лучшим мы считаем прошлый сезон, в котором по итогам набрано больше всего очков (при равенстве очков тот, где выше место): это <b data-draw="hv" data-source="headline" data-field="best_season" data-row="0">—</b>. К этой отметке в других прошлых сезонах очков было больше (<span data-draw="stage-ahead" data-source="stage">—</span>), но по итогу сезона лучший именно <b data-draw="hv" data-source="headline" data-field="best_season" data-row="0">—</b>.</p>
+    <p class="inc-note" data-note="level" hidden>Лучшим мы считаем прошлый сезон, в котором по итогам набрано больше всего очков (при равенстве очков тот, где выше место): это <b data-draw="hv" data-source="headline" data-field="best_season" data-row="0">—</b>. На этой отметке очков у него тоже было не меньше, чем в остальных прошлых сезонах.</p>
     <div class="inc-card" id="table-versus" data-embeddable>
       <div class="inc-scroll">
         <table class="inc-table" data-source="versus" data-row-key="metric">
@@ -355,12 +355,12 @@
   dash.calc('stage', {
     inputs: ['seasons', 'rounds'],
     title: 'Сезоны на одной отметке',
-    description: 'Каждый сезон после того же числа игр, что сыграно в текущем. Лучший прошлый сезон: с наибольшим числом итоговых очков.',
+    description: 'Каждый сезон после того же числа игр, что сыграно в текущем. Лучший прошлый сезон: с наибольшим числом итоговых очков, при равенстве с более высоким итоговым местом.',
     fn: (seasons, rounds) => {
       const current = seasons.find((s) => s.status === 'идёт') || seasons[seasons.length - 1];
       if (!current) return [];
       const games = +current.games;
-      const best = seasons.filter((s) => s !== current).reduce((a, b) => (!a || +b.pts > +a.pts ? b : a), null);
+      const best = seasons.filter((s) => s !== current).reduce((a, b) => (!a || +b.pts > +a.pts || (+b.pts === +a.pts && +b.place < +a.place) ? b : a), null);
       return seasons.map((s) => {
         const played = rounds.filter((r) => r.season === s.season && r.res && +r.games <= games);
         const last = played[played.length - 1];
@@ -419,7 +419,7 @@
         season: current.season, place: +current.place, teams: +current.teams, games: +current.games,
         pts: +current.pts, ppg: +current.ppg, gf: +current.gf, ga: +current.ga, gd: +current.gd,
         best_season: best.season, best_stage_pts: bestStage.pts, delta_pts: +current.pts - bestStage.pts,
-        best_ppg: +best.ppg, best_final_pts: +best.pts, best_final_place: +best.place,
+        best_ppg: +best.ppg, best_final_pts: +best.pts, best_final_place: +best.place, best_teams: +best.teams,
         season_games: seasonGames, pace: Math.round((+current.pts / +current.games) * seasonGames),
       }];
     },
@@ -577,13 +577,16 @@
       .style('stroke', strokeOf).style('stroke-width', (g) => (g.role === 'прошлый' ? 1.5 : 2.5)).style('stroke-linejoin', 'round').style('stroke-linecap', 'round');
     const ends = groups.map((g) => { const last = g.v[g.v.length - 1]; return { g, last, x: x(last.round), y: y(last[field]) }; });
     svg.append('g').selectAll('circle').data(ends).join('circle').attr('cx', (e) => e.x).attr('cy', (e) => e.y).attr('r', (e) => (e.g.role === 'прошлый' ? 2.5 : 3.5)).style('fill', (e) => strokeOf(e.g));
-    // end labels, pushed apart where seasons finish close together
-    const right = ends.filter((e) => e.last.round >= TOTAL_ROUNDS - 1).sort((a, b) => a.y - b.y);
-    right.forEach((e, i) => { e.ly = i && e.y - right[i - 1].ly < 13 ? right[i - 1].ly + 13 : e.y; });
-    const overflow = right.length ? Math.max(0, right[right.length - 1].ly - (H - m.b)) : 0;
-    right.forEach((e) => { e.ly -= overflow; });
-    ends.filter((e) => !right.includes(e)).forEach((e) => { e.ly = e.y - 10; });
-    svg.append('g').selectAll('text').data(ends).join('text').attr('class', 'inc-endlabel')
+    // end labels: seasons that end on the same matchday are pushed apart; on a narrow chart only
+    // the highlighted seasons are labelled, the rest are read from the tooltip
+    const labelled = W < 560 ? ends.filter((e) => e.g.role !== 'прошлый') : ends;
+    d3.groups(labelled, (e) => e.last.round).forEach(([, list]) => {
+      list.sort((a, b) => a.y - b.y);
+      list.forEach((e, n) => { e.ly = n && e.y - list[n - 1].ly < 13 ? list[n - 1].ly + 13 : e.y; });
+      const overflow = Math.max(0, list[list.length - 1].ly - (H - m.b));
+      list.forEach((e) => { e.ly -= overflow; });
+    });
+    svg.append('g').selectAll('text').data(labelled).join('text').attr('class', 'inc-endlabel')
       .attr('x', (e) => e.x + 7).attr('y', (e) => e.ly).attr('dy', '0.32em')
       .style('font-weight', (e) => (e.g.role === 'прошлый' ? null : 'var(--cds-font-weight-medium)'))
       .text((e) => `${shortSeason(e.g.season)} · ${e.last[field]}`);
@@ -596,8 +599,8 @@
     });
     el.replaceChildren(svg.node(), tip);
   };
-  dash.draw('race-points', (el) => raceChart(el, 'pts', { label: 'Очки Incríveis нарастающим итогом по турам, шесть сезонов', tip: (r) => `${r.pts} очк.` }));
-  dash.draw('race-places', (el) => raceChart(el, 'pos', { invert: true, label: 'Место Incríveis в таблице после каждого тура, шесть сезонов', tip: (r) => `${r.pos}-е` }));
+  dash.draw('race-points', (el) => raceChart(el, 'pts', { label: 'Очки Incríveis нарастающим итогом по турам, все сезоны с 2014/15', tip: (r) => `${r.pts} очк.` }));
+  dash.draw('race-places', (el) => raceChart(el, 'pos', { invert: true, label: 'Место Incríveis в таблице после каждого тура, все сезоны с 2014/15', tip: (r) => `${r.pos}-е` }));
 
   // ---------- tables ----------
   const cell = (tr, text, cls) => { const td = tr.insertCell(); td.textContent = text; if (cls) td.className = cls; return td; };
@@ -678,16 +681,18 @@
   dash.draw('goals-seasons', (el) => {
     if (hold(el, statusOf('seasons'))) return;
     const rows = dash.data('seasons').data.map((s) => ({ season: s.season, games: +s.games, gf: +s.gf, ga: +s.ga, values: [+s.gf_pg, +s.ga_pg] }));
-    const W = widthOf(el); const H = 240; const m = { t: 18, r: 8, b: 26, l: 30 };
+    const W = Math.max(widthOf(el), rows.length * 56); const H = 240; const m = { t: 18, r: 8, b: 26, l: 30 };
+    el.style.overflowX = W > widthOf(el) ? 'auto' : '';
     const x0 = d3.scaleBand(rows.map((r) => r.season), [m.l, W - m.r]).paddingInner(0.22).paddingOuter(0.08);
     const x1 = d3.scaleBand([0, 1], [0, x0.bandwidth()]).paddingInner(0.14);
     const y = d3.scaleLinear([0, d3.max(rows, (r) => Math.max(...r.values))], [H - m.b, m.t]).nice();
     const svg = makeSvg(W, H, 'Забитые и пропущенные мячи Incríveis за игру по сезонам');
+    svg.style('max-width', 'none');
     const g = svg.append('g');
     g.selectAll('line').data(y.ticks(4)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (d) => y(d)).attr('y2', (d) => y(d)).style('stroke', 'var(--cds-chart-grid)');
     g.selectAll('text.y').data(y.ticks(4)).join('text').attr('x', m.l - 6).attr('y', (d) => y(d)).attr('dy', '0.32em').attr('text-anchor', 'end').text((d) => d);
     g.selectAll('text.x').data(rows).join('text').attr('x', (r) => x0(r.season) + x0.bandwidth() / 2).attr('y', H - m.b + 16).attr('text-anchor', 'middle')
-      .text((r) => (W < 430 ? shortSeason(r.season) : r.season));
+      .text((r) => (x0.step() < 66 ? shortSeason(r.season) : r.season));
     const narrow = x1.bandwidth() < 30;
     const label = (v) => v.toLocaleString('ru-RU', { minimumFractionDigits: 1, maximumFractionDigits: narrow ? 1 : 2 });
     const tip = document.createElement('div'); tip.className = 'inc-tip'; tip.hidden = true;
@@ -708,6 +713,7 @@
     groups.append('rect').attr('x', 0).attr('y', m.t).attr('width', x0.bandwidth()).attr('height', H - m.t - m.b).style('fill', 'transparent')
       .on('pointermove', show).on('pointerdown', show).on('pointerleave', () => { tip.hidden = true; });
     el.replaceChildren(svg.node(), tip);
+    el.scrollLeft = el.scrollWidth; // on a narrow screen the newest seasons show first
   });
 
   // ---------- one season in detail ----------

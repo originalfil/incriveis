@@ -1,6 +1,6 @@
 # Incríveis — Torneio CIF
 
-Unofficial team page: Incríveis points, league position and goals by matchday in the Torneio CIF (Lisbon), seasons 2021/22–2026/27.
+Unofficial team page: Incríveis points, league position and goals by matchday in the Torneio CIF (Lisbon), seasons 2014/15–2026/27.
 
 - Page: https://originalfil.github.io/incriveis/ (PT), `/en/`, `/ru/`
 - Draft of the next update: https://originalfil.github.io/incriveis/preview/

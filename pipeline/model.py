@@ -141,6 +141,8 @@ def build_datasets(history, current, archive=None):
     progress; archive: every finished season on record, for the head-to-head history."""
     seasons, rounds, fixtures, warnings = [], [], [], []
     for season in sorted(history):
+        if not any(t['team'] == TEAM for t in history[season]['table']):
+            continue  # a season the team did not play in
         s, r, _, _ = season_rows(season, history[season], False)
         seasons.append(s); rounds += r
     s, r, f, w = season_rows(current['season'], current, True)
