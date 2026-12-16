@@ -523,8 +523,8 @@ body::before{content:"";display:block;height:12px;background:repeating-linear-gr
   dash.calc('upcoming', {
     inputs: ['fixtures', 'rivals', 'standings'],
     title: 'Upcoming matches with head-to-head record',
-    description: 'Fixtures for the published matchdays still to be played, the opponent\'s current position and the record of past meetings.',
-    fn: (fixtures, rivals, standings) => fixtures.map((f) => {
+    description: 'The next eight fixtures, the opponent\'s current position and the record of past meetings.',
+    fn: (fixtures, rivals, standings) => fixtures.slice(0, 8).map((f) => {
       const h = rivals.find((r) => r.opp === f.opp) || { games: 0, w: 0, d: 0, l: 0, gf: 0, ga: 0 };
       const t = standings.find((s) => s.team === f.opp);
       return { round: +f.round, date: f.date, opp: f.opp, venue: f.venue, opp_pos: t ? +t.pos : null, games: h.games, w: h.w, d: h.d, l: h.l, gf: h.gf, ga: h.ga };

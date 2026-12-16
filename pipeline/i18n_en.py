@@ -107,7 +107,7 @@ PAIRS = [
 ("'Все сыгранные матчи Incríveis против каждой команды за шесть сезонов; очки за игру: 3 за победу, 1 за ничью.'","'Every match Incríveis played against each team over six seasons; points per game: 3 for a win, 1 for a draw.'"),
 ("r.res === 'В'","r.res === 'W'"),("r.res === 'Н'","r.res === 'D'"),
 ("title: 'Ближайшие матчи с историей встреч'","title: 'Upcoming matches with head-to-head record'"),
-("'Календарь оставшихся опубликованных туров, текущее место соперника и итог прошлых встреч с ним.'","'Fixtures for the published matchdays still to be played, the opponent\\'s current position and the record of past meetings.'"),
+("'Восемь ближайших матчей по календарю, текущее место соперника и итог прошлых встреч с ним.'","'The next eight fixtures, the opponent\\'s current position and the record of past meetings.'"),
 ("'Не удалось загрузить данные для этой таблицы.'","'The data for this table could not be loaded.'"),
 ("'Не удалось загрузить данные для этого блока.'","'The data for this block could not be loaded.'"),
 (".text('тур')",".text('matchday')"),

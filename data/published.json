@@ -1,0 +1,3047 @@
+{
+ "season": "2026-2027",
+ "name": "Torneio Rui Cabral",
+ "fetched_at": "2026-12-16T11:08:17Z",
+ "table": [
+  {
+   "pos": 1,
+   "team": "Leões",
+   "pts": 36,
+   "games": 13,
+   "w": 12,
+   "d": 0,
+   "l": 1,
+   "gf": 42,
+   "ga": 7,
+   "gd": 35
+  },
+  {
+   "pos": 2,
+   "team": "Cosmos",
+   "pts": 28,
+   "games": 13,
+   "w": 9,
+   "d": 1,
+   "l": 3,
+   "gf": 44,
+   "ga": 16,
+   "gd": 28
+  },
+  {
+   "pos": 3,
+   "team": "Madeira",
+   "pts": 27,
+   "games": 13,
+   "w": 8,
+   "d": 3,
+   "l": 2,
+   "gf": 40,
+   "ga": 16,
+   "gd": 24
+  },
+  {
+   "pos": 4,
+   "team": "AQA",
+   "pts": 26,
+   "games": 13,
+   "w": 8,
+   "d": 2,
+   "l": 3,
+   "gf": 34,
+   "ga": 24,
+   "gd": 10
+  },
+  {
+   "pos": 5,
+   "team": "Amigos CDUL",
+   "pts": 22,
+   "games": 13,
+   "w": 6,
+   "d": 4,
+   "l": 3,
+   "gf": 26,
+   "ga": 20,
+   "gd": 6
+  },
+  {
+   "pos": 6,
+   "team": "Madeirinha",
+   "pts": 22,
+   "games": 12,
+   "w": 7,
+   "d": 1,
+   "l": 4,
+   "gf": 22,
+   "ga": 17,
+   "gd": 5
+  },
+  {
+   "pos": 7,
+   "team": "Pé Leve",
+   "pts": 21,
+   "games": 13,
+   "w": 6,
+   "d": 3,
+   "l": 4,
+   "gf": 20,
+   "ga": 19,
+   "gd": 1
+  },
+  {
+   "pos": 8,
+   "team": "Incríveis",
+   "pts": 20,
+   "games": 13,
+   "w": 5,
+   "d": 5,
+   "l": 3,
+   "gf": 20,
+   "ga": 18,
+   "gd": 2
+  },
+  {
+   "pos": 9,
+   "team": "Briosa",
+   "pts": 19,
+   "games": 13,
+   "w": 6,
+   "d": 1,
+   "l": 6,
+   "gf": 21,
+   "ga": 26,
+   "gd": -5
+  },
+  {
+   "pos": 10,
+   "team": "Vips",
+   "pts": 18,
+   "games": 13,
+   "w": 5,
+   "d": 3,
+   "l": 5,
+   "gf": 34,
+   "ga": 22,
+   "gd": 12
+  },
+  {
+   "pos": 11,
+   "team": "Canarinhos",
+   "pts": 18,
+   "games": 12,
+   "w": 6,
+   "d": 0,
+   "l": 6,
+   "gf": 23,
+   "ga": 24,
+   "gd": -1
+  },
+  {
+   "pos": 12,
+   "team": "Olímpico",
+   "pts": 14,
+   "games": 13,
+   "w": 4,
+   "d": 2,
+   "l": 7,
+   "gf": 20,
+   "ga": 24,
+   "gd": -4
+  },
+  {
+   "pos": 13,
+   "team": "Laranjada",
+   "pts": 14,
+   "games": 13,
+   "w": 4,
+   "d": 2,
+   "l": 7,
+   "gf": 23,
+   "ga": 39,
+   "gd": -16
+  },
+  {
+   "pos": 14,
+   "team": "Milionários",
+   "pts": 11,
+   "games": 13,
+   "w": 3,
+   "d": 2,
+   "l": 8,
+   "gf": 20,
+   "ga": 29,
+   "gd": -9
+  },
+  {
+   "pos": 15,
+   "team": "Tigres",
+   "pts": 10,
+   "games": 13,
+   "w": 3,
+   "d": 1,
+   "l": 9,
+   "gf": 10,
+   "ga": 36,
+   "gd": -26
+  },
+  {
+   "pos": 16,
+   "team": "VDR",
+   "pts": 9,
+   "games": 12,
+   "w": 2,
+   "d": 3,
+   "l": 7,
+   "gf": 13,
+   "ga": 35,
+   "gd": -22
+  },
+  {
+   "pos": 17,
+   "team": "Purrianos",
+   "pts": 7,
+   "games": 12,
+   "w": 2,
+   "d": 1,
+   "l": 9,
+   "gf": 14,
+   "ga": 37,
+   "gd": -23
+  },
+  {
+   "pos": 18,
+   "team": "SD76",
+   "pts": 6,
+   "games": 13,
+   "w": 2,
+   "d": 0,
+   "l": 11,
+   "gf": 15,
+   "ga": 32,
+   "gd": -17
+  }
+ ],
+ "rounds": {
+  "1": [
+   {
+    "id": 3184,
+    "date": "2026-09-18",
+    "time": "21:30",
+    "home": "Laranjada",
+    "away": "Vips",
+    "hg": 1,
+    "ag": 4
+   },
+   {
+    "id": 3185,
+    "date": "2026-09-19",
+    "time": "10:30",
+    "home": "Tigres",
+    "away": "Amigos CDUL",
+    "hg": 0,
+    "ag": 3
+   },
+   {
+    "id": 3186,
+    "date": "2026-09-19",
+    "time": "12:10",
+    "home": "Madeira",
+    "away": "Cosmos",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "id": 3187,
+    "date": "2026-09-19",
+    "time": "13:50",
+    "home": "Briosa",
+    "away": "Milionários",
+    "hg": 2,
+    "ag": 3
+   },
+   {
+    "id": 3188,
+    "date": "2026-09-19",
+    "time": "15:30",
+    "home": "Pé Leve",
+    "away": "SD76",
+    "hg": 4,
+    "ag": 2
+   },
+   {
+    "id": 3189,
+    "date": "2026-09-19",
+    "time": "17:10",
+    "home": "VDR",
+    "away": "AQA",
+    "hg": 3,
+    "ag": 6
+   },
+   {
+    "id": 3190,
+    "date": "2026-09-19",
+    "time": "18:50",
+    "home": "Madeirinha",
+    "away": "Canarinhos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3191,
+    "date": "2026-09-20",
+    "time": "11:00",
+    "home": "Incríveis",
+    "away": "Olímpico",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "id": 3192,
+    "date": "2026-09-20",
+    "time": "12:40",
+    "home": "Leões",
+    "away": "Purrianos",
+    "hg": 3,
+    "ag": 0
+   }
+  ],
+  "2": [
+   {
+    "id": 3193,
+    "date": "2026-09-25",
+    "time": "21:30",
+    "home": "Amigos CDUL",
+    "away": "Purrianos",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "id": 3194,
+    "date": "2026-09-26",
+    "time": "10:30",
+    "home": "Briosa",
+    "away": "Pé Leve",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "id": 3195,
+    "date": "2026-09-26",
+    "time": "12:10",
+    "home": "Incríveis",
+    "away": "Madeira",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "id": 3196,
+    "date": "2026-09-26",
+    "time": "13:50",
+    "home": "Olímpico",
+    "away": "AQA",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "id": 3197,
+    "date": "2026-09-26",
+    "time": "15:30",
+    "home": "VDR",
+    "away": "Milionários",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "id": 3198,
+    "date": "2026-09-26",
+    "time": "17:10",
+    "home": "Canarinhos",
+    "away": "Cosmos",
+    "hg": 0,
+    "ag": 3
+   },
+   {
+    "id": 3199,
+    "date": "2026-09-26",
+    "time": "18:50",
+    "home": "SD76",
+    "away": "Vips",
+    "hg": 1,
+    "ag": 4
+   },
+   {
+    "id": 3200,
+    "date": "2026-09-27",
+    "time": "11:00",
+    "home": "Laranjada",
+    "away": "Tigres",
+    "hg": 3,
+    "ag": 0
+   },
+   {
+    "id": 3201,
+    "date": "2026-09-27",
+    "time": "12:40",
+    "home": "Madeirinha",
+    "away": "Leões",
+    "hg": 0,
+    "ag": 3
+   }
+  ],
+  "3": [
+   {
+    "id": 3202,
+    "date": "2026-10-02",
+    "time": "21:30",
+    "home": "Canarinhos",
+    "away": "Incríveis",
+    "hg": 3,
+    "ag": 1
+   },
+   {
+    "id": 3203,
+    "date": "2026-10-03",
+    "time": "10:30",
+    "home": "Tigres",
+    "away": "SD76",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "id": 3204,
+    "date": "2026-10-03",
+    "time": "12:10",
+    "home": "Vips",
+    "away": "Briosa",
+    "hg": 0,
+    "ag": 2
+   },
+   {
+    "id": 3205,
+    "date": "2026-10-03",
+    "time": "13:50",
+    "home": "Olímpico",
+    "away": "VDR",
+    "hg": 3,
+    "ag": 0
+   },
+   {
+    "id": 3206,
+    "date": "2026-10-03",
+    "time": "15:30",
+    "home": "Cosmos",
+    "away": "Leões",
+    "hg": 0,
+    "ag": 3
+   },
+   {
+    "id": 3207,
+    "date": "2026-10-03",
+    "time": "17:10",
+    "home": "Purrianos",
+    "away": "Laranjada",
+    "hg": 4,
+    "ag": 2
+   },
+   {
+    "id": 3208,
+    "date": "2026-10-03",
+    "time": "18:50",
+    "home": "Amigos CDUL",
+    "away": "Madeirinha",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "id": 3209,
+    "date": "2026-10-04",
+    "time": "11:00",
+    "home": "AQA",
+    "away": "Madeira",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "id": 3210,
+    "date": "2026-10-04",
+    "time": "12:40",
+    "home": "Pé Leve",
+    "away": "Milionários",
+    "hg": 2,
+    "ag": 1
+   }
+  ],
+  "4": [
+   {
+    "id": 3211,
+    "date": "2026-10-09",
+    "time": "21:30",
+    "home": "Cosmos",
+    "away": "AQA",
+    "hg": 3,
+    "ag": 3
+   },
+   {
+    "id": 3212,
+    "date": "2026-10-10",
+    "time": "10:30",
+    "home": "Purrianos",
+    "away": "Olímpico",
+    "hg": 0,
+    "ag": 4
+   },
+   {
+    "id": 3213,
+    "date": "2026-10-10",
+    "time": "12:10",
+    "home": "Canarinhos",
+    "away": "Vips",
+    "hg": 0,
+    "ag": 5
+   },
+   {
+    "id": 3214,
+    "date": "2026-10-10",
+    "time": "13:50",
+    "home": "SD76",
+    "away": "Laranjada",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "id": 3215,
+    "date": "2026-10-10",
+    "time": "15:30",
+    "home": "Incríveis",
+    "away": "Milionários",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "id": 3216,
+    "date": "2026-10-10",
+    "time": "17:10",
+    "home": "Madeira",
+    "away": "Tigres",
+    "hg": 4,
+    "ag": 0
+   },
+   {
+    "id": 3217,
+    "date": "2026-10-10",
+    "time": "18:50",
+    "home": "Briosa",
+    "away": "Amigos CDUL",
+    "hg": 1,
+    "ag": 4
+   },
+   {
+    "id": 3218,
+    "date": "2026-10-11",
+    "time": "11:00",
+    "home": "Leões",
+    "away": "Pé Leve",
+    "hg": 4,
+    "ag": 0
+   },
+   {
+    "id": 3219,
+    "date": "2026-10-11",
+    "time": "12:40",
+    "home": "Madeirinha",
+    "away": "VDR",
+    "hg": 3,
+    "ag": 0
+   }
+  ],
+  "5": [
+   {
+    "id": 3220,
+    "date": "2026-10-16",
+    "time": "21:30",
+    "home": "Tigres",
+    "away": "Purrianos",
+    "hg": 3,
+    "ag": 2
+   },
+   {
+    "id": 3221,
+    "date": "2026-10-17",
+    "time": "10:30",
+    "home": "Vips",
+    "away": "Madeirinha",
+    "hg": 3,
+    "ag": 3
+   },
+   {
+    "id": 3222,
+    "date": "2026-10-17",
+    "time": "12:10",
+    "home": "Canarinhos",
+    "away": "Milionários",
+    "hg": 3,
+    "ag": 0
+   },
+   {
+    "id": 3223,
+    "date": "2026-10-17",
+    "time": "13:50",
+    "home": "Pé Leve",
+    "away": "Cosmos",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "id": 3224,
+    "date": "2026-10-17",
+    "time": "15:30",
+    "home": "VDR",
+    "away": "Laranjada",
+    "hg": 0,
+    "ag": 3
+   },
+   {
+    "id": 3225,
+    "date": "2026-10-17",
+    "time": "17:10",
+    "home": "Leões",
+    "away": "Madeira",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "id": 3226,
+    "date": "2026-10-17",
+    "time": "18:50",
+    "home": "Incríveis",
+    "away": "Briosa",
+    "hg": 2,
+    "ag": 3
+   },
+   {
+    "id": 3227,
+    "date": "2026-10-18",
+    "time": "11:00",
+    "home": "AQA",
+    "away": "SD76",
+    "hg": 3,
+    "ag": 2
+   },
+   {
+    "id": 3228,
+    "date": "2026-10-18",
+    "time": "12:40",
+    "home": "Olímpico",
+    "away": "Amigos CDUL",
+    "hg": 0,
+    "ag": 3
+   }
+  ],
+  "6": [
+   {
+    "id": 3229,
+    "date": "2026-10-23",
+    "time": "21:30",
+    "home": "SD76",
+    "away": "Incríveis",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "id": 3230,
+    "date": "2026-10-24",
+    "time": "10:30",
+    "home": "Madeira",
+    "away": "Canarinhos",
+    "hg": 4,
+    "ag": 1
+   },
+   {
+    "id": 3231,
+    "date": "2026-10-24",
+    "time": "12:10",
+    "home": "Laranjada",
+    "away": "AQA",
+    "hg": 1,
+    "ag": 6
+   },
+   {
+    "id": 3232,
+    "date": "2026-10-24",
+    "time": "13:50",
+    "home": "Purrianos",
+    "away": "Vips",
+    "hg": 1,
+    "ag": 6
+   },
+   {
+    "id": 3233,
+    "date": "2026-10-24",
+    "time": "15:30",
+    "home": "Olímpico",
+    "away": "Leões",
+    "hg": 0,
+    "ag": 3
+   },
+   {
+    "id": 3234,
+    "date": "2026-10-24",
+    "time": "17:10",
+    "home": "Madeirinha",
+    "away": "Pé Leve",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "id": 3235,
+    "date": "2026-10-24",
+    "time": "18:50",
+    "home": "Tigres",
+    "away": "Milionários",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "id": 3236,
+    "date": "2026-10-25",
+    "time": "11:00",
+    "home": "Amigos CDUL",
+    "away": "VDR",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "id": 3237,
+    "date": "2026-10-25",
+    "time": "12:40",
+    "home": "Cosmos",
+    "away": "Briosa",
+    "hg": 4,
+    "ag": 1
+   }
+  ],
+  "7": [
+   {
+    "id": 3238,
+    "date": "2026-10-30",
+    "time": "21:30",
+    "home": "AQA",
+    "away": "Madeirinha",
+    "hg": 3,
+    "ag": 2
+   },
+   {
+    "id": 3239,
+    "date": "2026-10-31",
+    "time": "10:30",
+    "home": "Briosa",
+    "away": "Leões",
+    "hg": 0,
+    "ag": 3
+   },
+   {
+    "id": 3240,
+    "date": "2026-10-31",
+    "time": "12:10",
+    "home": "VDR",
+    "away": "Purrianos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3241,
+    "date": "2026-10-31",
+    "time": "13:50",
+    "home": "Canarinhos",
+    "away": "Pé Leve",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "id": 3242,
+    "date": "2026-10-31",
+    "time": "15:30",
+    "home": "Incríveis",
+    "away": "Cosmos",
+    "hg": 0,
+    "ag": 3
+   },
+   {
+    "id": 3243,
+    "date": "2026-10-31",
+    "time": "17:10",
+    "home": "Amigos CDUL",
+    "away": "SD76",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "id": 3244,
+    "date": "2026-10-31",
+    "time": "18:50",
+    "home": "Tigres",
+    "away": "Olímpico",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "id": 3245,
+    "date": "2026-11-01",
+    "time": "11:00",
+    "home": "Laranjada",
+    "away": "Milionários",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "id": 3246,
+    "date": "2026-11-01",
+    "time": "12:40",
+    "home": "Vips",
+    "away": "Madeira",
+    "hg": 1,
+    "ag": 2
+   }
+  ],
+  "8": [
+   {
+    "id": 3247,
+    "date": "2026-11-06",
+    "time": "21:30",
+    "home": "Leões",
+    "away": "Canarinhos",
+    "hg": 6,
+    "ag": 0
+   },
+   {
+    "id": 3248,
+    "date": "2026-11-07",
+    "time": "10:30",
+    "home": "SD76",
+    "away": "VDR",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "id": 3249,
+    "date": "2026-11-07",
+    "time": "12:10",
+    "home": "Pé Leve",
+    "away": "Incríveis",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "id": 3250,
+    "date": "2026-11-07",
+    "time": "13:50",
+    "home": "Madeira",
+    "away": "Amigos CDUL",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "id": 3251,
+    "date": "2026-11-07",
+    "time": "15:30",
+    "home": "Olímpico",
+    "away": "Laranjada",
+    "hg": 5,
+    "ag": 1
+   },
+   {
+    "id": 3252,
+    "date": "2026-11-07",
+    "time": "17:10",
+    "home": "AQA",
+    "away": "Briosa",
+    "hg": 4,
+    "ag": 0
+   },
+   {
+    "id": 3253,
+    "date": "2026-11-07",
+    "time": "18:50",
+    "home": "Cosmos",
+    "away": "Vips",
+    "hg": 4,
+    "ag": 2
+   },
+   {
+    "id": 3254,
+    "date": "2026-11-08",
+    "time": "11:00",
+    "home": "Madeirinha",
+    "away": "Tigres",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "id": 3255,
+    "date": "2026-11-08",
+    "time": "12:40",
+    "home": "Purrianos",
+    "away": "Milionários",
+    "hg": 2,
+    "ag": 0
+   }
+  ],
+  "9": [
+   {
+    "id": 3256,
+    "date": "2026-11-13",
+    "time": "21:30",
+    "home": "Olímpico",
+    "away": "Milionários",
+    "hg": 3,
+    "ag": 6
+   },
+   {
+    "id": 3257,
+    "date": "2026-11-14",
+    "time": "10:30",
+    "home": "Amigos CDUL",
+    "away": "Cosmos",
+    "hg": 2,
+    "ag": 3
+   },
+   {
+    "id": 3258,
+    "date": "2026-11-14",
+    "time": "12:10",
+    "home": "Purrianos",
+    "away": "SD76",
+    "hg": 1,
+    "ag": 3
+   },
+   {
+    "id": 3259,
+    "date": "2026-11-14",
+    "time": "13:50",
+    "home": "Incríveis",
+    "away": "Leões",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "id": 3260,
+    "date": "2026-11-14",
+    "time": "15:30",
+    "home": "Tigres",
+    "away": "Briosa",
+    "hg": 1,
+    "ag": 3
+   },
+   {
+    "id": 3261,
+    "date": "2026-11-14",
+    "time": "17:10",
+    "home": "Laranjada",
+    "away": "Madeirinha",
+    "hg": 3,
+    "ag": 2
+   },
+   {
+    "id": 3262,
+    "date": "2026-11-14",
+    "time": "18:50",
+    "home": "VDR",
+    "away": "Madeira",
+    "hg": 0,
+    "ag": 5
+   },
+   {
+    "id": 3263,
+    "date": "2026-11-15",
+    "time": "11:00",
+    "home": "Vips",
+    "away": "Pé Leve",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "id": 3264,
+    "date": "2026-11-15",
+    "time": "12:40",
+    "home": "Canarinhos",
+    "away": "AQA",
+    "hg": 3,
+    "ag": 0
+   }
+  ],
+  "10": [
+   {
+    "id": 3265,
+    "date": "2026-11-20",
+    "time": "21:30",
+    "home": "Pé Leve",
+    "away": "Amigos CDUL",
+    "hg": 1,
+    "ag": 3
+   },
+   {
+    "id": 3266,
+    "date": "2026-11-21",
+    "time": "10:30",
+    "home": "Leões",
+    "away": "Vips",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "id": 3267,
+    "date": "2026-11-21",
+    "time": "12:10",
+    "home": "Madeirinha",
+    "away": "Olímpico",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "id": 3268,
+    "date": "2026-11-21",
+    "time": "13:50",
+    "home": "Briosa",
+    "away": "Laranjada",
+    "hg": 4,
+    "ag": 1
+   },
+   {
+    "id": 3269,
+    "date": "2026-11-21",
+    "time": "15:30",
+    "home": "Tigres",
+    "away": "Canarinhos",
+    "hg": 0,
+    "ag": 4
+   },
+   {
+    "id": 3270,
+    "date": "2026-11-21",
+    "time": "17:10",
+    "home": "SD76",
+    "away": "Milionários",
+    "hg": 1,
+    "ag": 4
+   },
+   {
+    "id": 3271,
+    "date": "2026-11-21",
+    "time": "18:50",
+    "home": "AQA",
+    "away": "Incríveis",
+    "hg": 2,
+    "ag": 4
+   },
+   {
+    "id": 3272,
+    "date": "2026-11-22",
+    "time": "11:00",
+    "home": "Madeira",
+    "away": "Purrianos",
+    "hg": 6,
+    "ag": 1
+   },
+   {
+    "id": 3273,
+    "date": "2026-11-22",
+    "time": "12:40",
+    "home": "Cosmos",
+    "away": "VDR",
+    "hg": 7,
+    "ag": 1
+   }
+  ],
+  "11": [
+   {
+    "id": 3274,
+    "date": "2026-11-27",
+    "time": "21:30",
+    "home": "SD76",
+    "away": "Madeira",
+    "hg": 1,
+    "ag": 5
+   },
+   {
+    "id": 3275,
+    "date": "2026-11-28",
+    "time": "10:30",
+    "home": "Purrianos",
+    "away": "Cosmos",
+    "hg": 0,
+    "ag": 5
+   },
+   {
+    "id": 3276,
+    "date": "2026-11-28",
+    "time": "12:10",
+    "home": "Olímpico",
+    "away": "Briosa",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "id": 3277,
+    "date": "2026-11-28",
+    "time": "13:50",
+    "home": "Incríveis",
+    "away": "Tigres",
+    "hg": 4,
+    "ag": 1
+   },
+   {
+    "id": 3278,
+    "date": "2026-11-28",
+    "time": "15:30",
+    "home": "Vips",
+    "away": "AQA",
+    "hg": 2,
+    "ag": 3
+   },
+   {
+    "id": 3279,
+    "date": "2026-11-28",
+    "time": "17:10",
+    "home": "Amigos CDUL",
+    "away": "Leões",
+    "hg": 2,
+    "ag": 3
+   },
+   {
+    "id": 3280,
+    "date": "2026-11-28",
+    "time": "18:50",
+    "home": "VDR",
+    "away": "Pé Leve",
+    "hg": 3,
+    "ag": 3
+   },
+   {
+    "id": 3281,
+    "date": "2026-11-29",
+    "time": "11:00",
+    "home": "Madeirinha",
+    "away": "Milionários",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "id": 3282,
+    "date": "2026-11-29",
+    "time": "12:40",
+    "home": "Laranjada",
+    "away": "Canarinhos",
+    "hg": 2,
+    "ag": 1
+   }
+  ],
+  "12": [
+   {
+    "id": 3283,
+    "date": "2026-12-04",
+    "time": "21:30",
+    "home": "Briosa",
+    "away": "VDR",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "id": 3284,
+    "date": "2026-12-05",
+    "time": "10:30",
+    "home": "Madeira",
+    "away": "Laranjada",
+    "hg": 3,
+    "ag": 3
+   },
+   {
+    "id": 3285,
+    "date": "2026-12-05",
+    "time": "12:10",
+    "home": "Leões",
+    "away": "Milionários",
+    "hg": 5,
+    "ag": 1
+   },
+   {
+    "id": 3286,
+    "date": "2026-12-05",
+    "time": "13:50",
+    "home": "Madeirinha",
+    "away": "Purrianos",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "id": 3287,
+    "date": "2026-12-05",
+    "time": "15:30",
+    "home": "Canarinhos",
+    "away": "Amigos CDUL",
+    "hg": 6,
+    "ag": 1
+   },
+   {
+    "id": 3288,
+    "date": "2026-12-05",
+    "time": "17:10",
+    "home": "Tigres",
+    "away": "Cosmos",
+    "hg": 0,
+    "ag": 6
+   },
+   {
+    "id": 3289,
+    "date": "2026-12-05",
+    "time": "18:50",
+    "home": "Pé Leve",
+    "away": "AQA",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "id": 3290,
+    "date": "2026-12-06",
+    "time": "11:00",
+    "home": "Vips",
+    "away": "Incríveis",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "id": 3291,
+    "date": "2026-12-06",
+    "time": "12:40",
+    "home": "Olímpico",
+    "away": "SD76",
+    "hg": 2,
+    "ag": 0
+   }
+  ],
+  "13": [
+   {
+    "id": 3292,
+    "date": "2026-12-11",
+    "time": "21:30",
+    "home": "Madeira",
+    "away": "Olímpico",
+    "hg": 5,
+    "ag": 1
+   },
+   {
+    "id": 3293,
+    "date": "2026-12-12",
+    "time": "10:30",
+    "home": "VDR",
+    "away": "Canarinhos",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "id": 3294,
+    "date": "2026-12-12",
+    "time": "12:10",
+    "home": "Tigres",
+    "away": "Pé Leve",
+    "hg": 0,
+    "ag": 3
+   },
+   {
+    "id": 3295,
+    "date": "2026-12-12",
+    "time": "13:50",
+    "home": "AQA",
+    "away": "Leões",
+    "hg": 1,
+    "ag": 4
+   },
+   {
+    "id": 3296,
+    "date": "2026-12-12",
+    "time": "15:30",
+    "home": "SD76",
+    "away": "Madeirinha",
+    "hg": 1,
+    "ag": 3
+   },
+   {
+    "id": 3297,
+    "date": "2026-12-12",
+    "time": "17:10",
+    "home": "Vips",
+    "away": "Milionários",
+    "hg": 3,
+    "ag": 0
+   },
+   {
+    "id": 3298,
+    "date": "2026-12-12",
+    "time": "18:50",
+    "home": "Cosmos",
+    "away": "Laranjada",
+    "hg": 6,
+    "ag": 1
+   },
+   {
+    "id": 3299,
+    "date": "2026-12-13",
+    "time": "11:00",
+    "home": "Purrianos",
+    "away": "Briosa",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "id": 3300,
+    "date": "2026-12-13",
+    "time": "12:40",
+    "home": "Amigos CDUL",
+    "away": "Incríveis",
+    "hg": 1,
+    "ag": 1
+   }
+  ],
+  "14": [
+   {
+    "id": 3301,
+    "date": "2026-12-18",
+    "time": "21:30",
+    "home": "Laranjada",
+    "away": "Pé Leve",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3302,
+    "date": "2026-12-19",
+    "time": "10:30",
+    "home": "AQA",
+    "away": "Milionários",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3303,
+    "date": "2026-12-19",
+    "time": "12:10",
+    "home": "Leões",
+    "away": "Tigres",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3304,
+    "date": "2026-12-19",
+    "time": "13:50",
+    "home": "Madeirinha",
+    "away": "Madeira",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3305,
+    "date": "2026-12-19",
+    "time": "15:30",
+    "home": "Vips",
+    "away": "Amigos CDUL",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3306,
+    "date": "2026-12-19",
+    "time": "17:10",
+    "home": "Incríveis",
+    "away": "VDR",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3307,
+    "date": "2026-12-19",
+    "time": "18:50",
+    "home": "Canarinhos",
+    "away": "Purrianos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3308,
+    "date": "2026-12-20",
+    "time": "11:00",
+    "home": "Olímpico",
+    "away": "Cosmos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3309,
+    "date": "2026-12-20",
+    "time": "12:40",
+    "home": "Briosa",
+    "away": "SD76",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "15": [
+   {
+    "id": 3310,
+    "date": "2027-01-08",
+    "time": "21:30",
+    "home": "VDR",
+    "away": "Vips",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3311,
+    "date": "2027-01-09",
+    "time": "10:30",
+    "home": "Pé Leve",
+    "away": "Olímpico",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3312,
+    "date": "2027-01-09",
+    "time": "12:10",
+    "home": "Cosmos",
+    "away": "Madeirinha",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3313,
+    "date": "2027-01-09",
+    "time": "13:50",
+    "home": "Amigos CDUL",
+    "away": "Milionários",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3314,
+    "date": "2027-01-09",
+    "time": "15:30",
+    "home": "Madeira",
+    "away": "Briosa",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3315,
+    "date": "2027-01-09",
+    "time": "17:10",
+    "home": "Purrianos",
+    "away": "Incríveis",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3316,
+    "date": "2027-01-09",
+    "time": "18:50",
+    "home": "Leões",
+    "away": "Laranjada",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3317,
+    "date": "2027-01-10",
+    "time": "11:00",
+    "home": "SD76",
+    "away": "Canarinhos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3318,
+    "date": "2027-01-10",
+    "time": "12:40",
+    "home": "Tigres",
+    "away": "AQA",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "16": [
+   {
+    "id": 3319,
+    "date": "2027-01-15",
+    "time": "21:30",
+    "home": "Cosmos",
+    "away": "Milionários",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3320,
+    "date": "2027-01-16",
+    "time": "10:30",
+    "home": "Incríveis",
+    "away": "Madeirinha",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3321,
+    "date": "2027-01-16",
+    "time": "12:10",
+    "home": "Laranjada",
+    "away": "Amigos CDUL",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3322,
+    "date": "2027-01-16",
+    "time": "13:50",
+    "home": "VDR",
+    "away": "Tigres",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3323,
+    "date": "2027-01-16",
+    "time": "15:30",
+    "home": "AQA",
+    "away": "Purrianos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3324,
+    "date": "2027-01-16",
+    "time": "17:10",
+    "home": "Olímpico",
+    "away": "Vips",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3325,
+    "date": "2027-01-16",
+    "time": "18:50",
+    "home": "SD76",
+    "away": "Leões",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3326,
+    "date": "2027-01-17",
+    "time": "11:00",
+    "home": "Canarinhos",
+    "away": "Briosa",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3327,
+    "date": "2027-01-17",
+    "time": "12:40",
+    "home": "Madeira",
+    "away": "Pé Leve",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "17": [
+   {
+    "id": 3328,
+    "date": "2027-01-22",
+    "time": "21:30",
+    "home": "Madeirinha",
+    "away": "Briosa",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3329,
+    "date": "2027-01-23",
+    "time": "10:30",
+    "home": "Incríveis",
+    "away": "Laranjada",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3330,
+    "date": "2027-01-23",
+    "time": "12:10",
+    "home": "Amigos CDUL",
+    "away": "AQA",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3331,
+    "date": "2027-01-23",
+    "time": "13:50",
+    "home": "Cosmos",
+    "away": "SD76",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3332,
+    "date": "2027-01-23",
+    "time": "15:30",
+    "home": "Purrianos",
+    "away": "Pé Leve",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3333,
+    "date": "2027-01-23",
+    "time": "17:10",
+    "home": "Canarinhos",
+    "away": "Olímpico",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3334,
+    "date": "2027-01-23",
+    "time": "18:50",
+    "home": "Madeira",
+    "away": "Milionários",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3335,
+    "date": "2027-01-24",
+    "time": "11:00",
+    "home": "Leões",
+    "away": "VDR",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3336,
+    "date": "2027-01-24",
+    "time": "12:40",
+    "home": "Vips",
+    "away": "Tigres",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "18": [
+   {
+    "id": 3337,
+    "date": "2027-02-05",
+    "time": "21:30",
+    "home": "Vips",
+    "away": "Laranjada",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3338,
+    "date": "2027-02-06",
+    "time": "10:30",
+    "home": "Amigos CDUL",
+    "away": "Tigres",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3339,
+    "date": "2027-02-06",
+    "time": "12:10",
+    "home": "Cosmos",
+    "away": "Madeira",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3340,
+    "date": "2027-02-06",
+    "time": "13:50",
+    "home": "Milionários",
+    "away": "Briosa",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3341,
+    "date": "2027-02-06",
+    "time": "15:30",
+    "home": "SD76",
+    "away": "Pé Leve",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3342,
+    "date": "2027-02-06",
+    "time": "17:10",
+    "home": "AQA",
+    "away": "VDR",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3343,
+    "date": "2027-02-06",
+    "time": "18:50",
+    "home": "Canarinhos",
+    "away": "Madeirinha",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3344,
+    "date": "2027-02-07",
+    "time": "11:00",
+    "home": "Olímpico",
+    "away": "Incríveis",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3345,
+    "date": "2027-02-07",
+    "time": "12:40",
+    "home": "Purrianos",
+    "away": "Leões",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "19": [
+   {
+    "id": 3346,
+    "date": "2027-02-12",
+    "time": "21:30",
+    "home": "Purrianos",
+    "away": "Amigos CDUL",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3347,
+    "date": "2027-02-13",
+    "time": "10:30",
+    "home": "Pé Leve",
+    "away": "Briosa",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3348,
+    "date": "2027-02-13",
+    "time": "12:10",
+    "home": "Madeira",
+    "away": "Incríveis",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3349,
+    "date": "2027-02-13",
+    "time": "13:50",
+    "home": "AQA",
+    "away": "Olímpico",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3350,
+    "date": "2027-02-13",
+    "time": "15:30",
+    "home": "Milionários",
+    "away": "VDR",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3351,
+    "date": "2027-02-13",
+    "time": "17:10",
+    "home": "Cosmos",
+    "away": "Canarinhos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3352,
+    "date": "2027-02-13",
+    "time": "18:50",
+    "home": "Vips",
+    "away": "SD76",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3353,
+    "date": "2027-02-14",
+    "time": "11:00",
+    "home": "Tigres",
+    "away": "Laranjada",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3354,
+    "date": "2027-02-14",
+    "time": "12:40",
+    "home": "Leões",
+    "away": "Madeirinha",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "20": [
+   {
+    "id": 3355,
+    "date": "2027-02-19",
+    "time": "21:30",
+    "home": "Incríveis",
+    "away": "Canarinhos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3356,
+    "date": "2027-02-20",
+    "time": "10:30",
+    "home": "SD76",
+    "away": "Tigres",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3357,
+    "date": "2027-02-20",
+    "time": "12:10",
+    "home": "Briosa",
+    "away": "Vips",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3358,
+    "date": "2027-02-20",
+    "time": "13:50",
+    "home": "VDR",
+    "away": "Olímpico",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3359,
+    "date": "2027-02-20",
+    "time": "15:30",
+    "home": "Leões",
+    "away": "Cosmos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3360,
+    "date": "2027-02-20",
+    "time": "17:10",
+    "home": "Laranjada",
+    "away": "Purrianos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3361,
+    "date": "2027-02-20",
+    "time": "18:50",
+    "home": "Madeirinha",
+    "away": "Amigos CDUL",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3362,
+    "date": "2027-02-21",
+    "time": "11:00",
+    "home": "Madeira",
+    "away": "AQA",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3363,
+    "date": "2027-02-21",
+    "time": "12:40",
+    "home": "Milionários",
+    "away": "Pé Leve",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "21": [
+   {
+    "id": 3364,
+    "date": "2027-02-26",
+    "time": "21:30",
+    "home": "AQA",
+    "away": "Cosmos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3365,
+    "date": "2027-02-27",
+    "time": "10:30",
+    "home": "Olímpico",
+    "away": "Purrianos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3366,
+    "date": "2027-02-27",
+    "time": "12:10",
+    "home": "Vips",
+    "away": "Canarinhos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3367,
+    "date": "2027-02-27",
+    "time": "13:50",
+    "home": "Laranjada",
+    "away": "SD76",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3368,
+    "date": "2027-02-27",
+    "time": "15:30",
+    "home": "Milionários",
+    "away": "Incríveis",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3369,
+    "date": "2027-02-27",
+    "time": "17:10",
+    "home": "Tigres",
+    "away": "Madeira",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3370,
+    "date": "2027-02-27",
+    "time": "18:50",
+    "home": "Amigos CDUL",
+    "away": "Briosa",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3371,
+    "date": "2027-02-28",
+    "time": "11:00",
+    "home": "Pé Leve",
+    "away": "Leões",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3372,
+    "date": "2027-02-28",
+    "time": "12:40",
+    "home": "VDR",
+    "away": "Madeirinha",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "22": [
+   {
+    "id": 3373,
+    "date": "2027-03-05",
+    "time": "21:30",
+    "home": "Purrianos",
+    "away": "Tigres",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3374,
+    "date": "2027-03-06",
+    "time": "10:30",
+    "home": "Madeirinha",
+    "away": "Vips",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3375,
+    "date": "2027-03-06",
+    "time": "12:10",
+    "home": "Milionários",
+    "away": "Canarinhos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3376,
+    "date": "2027-03-06",
+    "time": "13:50",
+    "home": "Cosmos",
+    "away": "Pé Leve",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3377,
+    "date": "2027-03-06",
+    "time": "15:30",
+    "home": "Laranjada",
+    "away": "VDR",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3378,
+    "date": "2027-03-06",
+    "time": "17:10",
+    "home": "Madeira",
+    "away": "Leões",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3379,
+    "date": "2027-03-06",
+    "time": "18:50",
+    "home": "Briosa",
+    "away": "Incríveis",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3380,
+    "date": "2027-03-07",
+    "time": "11:00",
+    "home": "SD76",
+    "away": "AQA",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3381,
+    "date": "2027-03-07",
+    "time": "12:40",
+    "home": "Amigos CDUL",
+    "away": "Olímpico",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "23": [
+   {
+    "id": 3382,
+    "date": "2027-03-12",
+    "time": "21:30",
+    "home": "Incríveis",
+    "away": "SD76",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3383,
+    "date": "2027-03-13",
+    "time": "10:30",
+    "home": "Canarinhos",
+    "away": "Madeira",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3384,
+    "date": "2027-03-13",
+    "time": "12:10",
+    "home": "AQA",
+    "away": "Laranjada",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3385,
+    "date": "2027-03-13",
+    "time": "13:50",
+    "home": "Vips",
+    "away": "Purrianos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3386,
+    "date": "2027-03-13",
+    "time": "15:30",
+    "home": "Leões",
+    "away": "Olímpico",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3387,
+    "date": "2027-03-13",
+    "time": "17:10",
+    "home": "Pé Leve",
+    "away": "Madeirinha",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3388,
+    "date": "2027-03-13",
+    "time": "18:50",
+    "home": "Milionários",
+    "away": "Tigres",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3389,
+    "date": "2027-03-14",
+    "time": "11:00",
+    "home": "VDR",
+    "away": "Amigos CDUL",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3390,
+    "date": "2027-03-14",
+    "time": "12:40",
+    "home": "Briosa",
+    "away": "Cosmos",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "24": [
+   {
+    "id": 3391,
+    "date": "2027-03-19",
+    "time": "21:30",
+    "home": "Madeirinha",
+    "away": "AQA",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3392,
+    "date": "2027-03-20",
+    "time": "10:30",
+    "home": "Leões",
+    "away": "Briosa",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3393,
+    "date": "2027-03-20",
+    "time": "12:10",
+    "home": "Purrianos",
+    "away": "VDR",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3394,
+    "date": "2027-03-20",
+    "time": "13:50",
+    "home": "Pé Leve",
+    "away": "Canarinhos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3395,
+    "date": "2027-03-20",
+    "time": "15:30",
+    "home": "Cosmos",
+    "away": "Incríveis",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3396,
+    "date": "2027-03-20",
+    "time": "17:10",
+    "home": "SD76",
+    "away": "Amigos CDUL",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3397,
+    "date": "2027-03-20",
+    "time": "18:50",
+    "home": "Olímpico",
+    "away": "Tigres",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3398,
+    "date": "2027-03-21",
+    "time": "11:00",
+    "home": "Milionários",
+    "away": "Laranjada",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3399,
+    "date": "2027-03-21",
+    "time": "12:40",
+    "home": "Madeira",
+    "away": "Vips",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "25": [
+   {
+    "id": 3400,
+    "date": "2027-04-02",
+    "time": "21:30",
+    "home": "Canarinhos",
+    "away": "Leões",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3401,
+    "date": "2027-04-03",
+    "time": "10:30",
+    "home": "VDR",
+    "away": "SD76",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3402,
+    "date": "2027-04-03",
+    "time": "12:10",
+    "home": "Incríveis",
+    "away": "Pé Leve",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3403,
+    "date": "2027-04-03",
+    "time": "13:50",
+    "home": "Amigos CDUL",
+    "away": "Madeira",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3404,
+    "date": "2027-04-03",
+    "time": "15:30",
+    "home": "Laranjada",
+    "away": "Olímpico",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3405,
+    "date": "2027-04-03",
+    "time": "17:10",
+    "home": "Briosa",
+    "away": "AQA",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3406,
+    "date": "2027-04-03",
+    "time": "18:50",
+    "home": "Vips",
+    "away": "Cosmos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3407,
+    "date": "2027-04-04",
+    "time": "11:00",
+    "home": "Tigres",
+    "away": "Madeirinha",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3408,
+    "date": "2027-04-04",
+    "time": "12:40",
+    "home": "Milionários",
+    "away": "Purrianos",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "26": [
+   {
+    "id": 3409,
+    "date": "2027-04-09",
+    "time": "21:30",
+    "home": "Milionários",
+    "away": "Olímpico",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3410,
+    "date": "2027-04-10",
+    "time": "10:30",
+    "home": "Cosmos",
+    "away": "Amigos CDUL",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3411,
+    "date": "2027-04-10",
+    "time": "12:10",
+    "home": "SD76",
+    "away": "Purrianos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3412,
+    "date": "2027-04-10",
+    "time": "13:50",
+    "home": "Leões",
+    "away": "Incríveis",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3413,
+    "date": "2027-04-10",
+    "time": "15:30",
+    "home": "Briosa",
+    "away": "Tigres",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3414,
+    "date": "2027-04-10",
+    "time": "17:10",
+    "home": "Madeirinha",
+    "away": "Laranjada",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3415,
+    "date": "2027-04-10",
+    "time": "18:50",
+    "home": "Madeira",
+    "away": "VDR",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3416,
+    "date": "2027-04-11",
+    "time": "11:00",
+    "home": "Pé Leve",
+    "away": "Vips",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3417,
+    "date": "2027-04-11",
+    "time": "12:40",
+    "home": "AQA",
+    "away": "Canarinhos",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "27": [
+   {
+    "id": 3418,
+    "date": "2027-04-16",
+    "time": "21:30",
+    "home": "Amigos CDUL",
+    "away": "Pé Leve",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3419,
+    "date": "2027-04-17",
+    "time": "10:30",
+    "home": "Vips",
+    "away": "Leões",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3420,
+    "date": "2027-04-17",
+    "time": "12:10",
+    "home": "Olímpico",
+    "away": "Madeirinha",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3421,
+    "date": "2027-04-17",
+    "time": "13:50",
+    "home": "Laranjada",
+    "away": "Briosa",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3422,
+    "date": "2027-04-17",
+    "time": "15:30",
+    "home": "Canarinhos",
+    "away": "Tigres",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3423,
+    "date": "2027-04-17",
+    "time": "17:10",
+    "home": "Milionários",
+    "away": "SD76",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3424,
+    "date": "2027-04-17",
+    "time": "18:50",
+    "home": "Incríveis",
+    "away": "AQA",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3425,
+    "date": "2027-04-18",
+    "time": "11:00",
+    "home": "Purrianos",
+    "away": "Madeira",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3426,
+    "date": "2027-04-18",
+    "time": "12:40",
+    "home": "VDR",
+    "away": "Cosmos",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "28": [
+   {
+    "id": 3427,
+    "date": "2027-04-23",
+    "time": "21:30",
+    "home": "Madeira",
+    "away": "SD76",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3428,
+    "date": "2027-04-24",
+    "time": "10:30",
+    "home": "Cosmos",
+    "away": "Purrianos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3429,
+    "date": "2027-04-24",
+    "time": "12:10",
+    "home": "Briosa",
+    "away": "Olímpico",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3430,
+    "date": "2027-04-24",
+    "time": "13:50",
+    "home": "Tigres",
+    "away": "Incríveis",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3431,
+    "date": "2027-04-24",
+    "time": "15:30",
+    "home": "AQA",
+    "away": "Vips",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3432,
+    "date": "2027-04-24",
+    "time": "17:10",
+    "home": "Leões",
+    "away": "Amigos CDUL",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3433,
+    "date": "2027-04-24",
+    "time": "18:50",
+    "home": "Pé Leve",
+    "away": "VDR",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3434,
+    "date": "2027-04-25",
+    "time": "11:00",
+    "home": "Milionários",
+    "away": "Madeirinha",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3435,
+    "date": "2027-04-25",
+    "time": "12:40",
+    "home": "Canarinhos",
+    "away": "Laranjada",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "29": [
+   {
+    "id": 3436,
+    "date": "2027-05-07",
+    "time": "21:30",
+    "home": "VDR",
+    "away": "Briosa",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3437,
+    "date": "2027-05-08",
+    "time": "10:30",
+    "home": "Laranjada",
+    "away": "Madeira",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3438,
+    "date": "2027-05-08",
+    "time": "12:10",
+    "home": "Milionários",
+    "away": "Leões",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3439,
+    "date": "2027-05-08",
+    "time": "13:50",
+    "home": "Purrianos",
+    "away": "Madeirinha",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3440,
+    "date": "2027-05-08",
+    "time": "15:30",
+    "home": "Amigos CDUL",
+    "away": "Canarinhos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3441,
+    "date": "2027-05-08",
+    "time": "17:10",
+    "home": "Cosmos",
+    "away": "Tigres",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3442,
+    "date": "2027-05-08",
+    "time": "18:50",
+    "home": "AQA",
+    "away": "Pé Leve",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3443,
+    "date": "2027-05-09",
+    "time": "11:00",
+    "home": "Incríveis",
+    "away": "Vips",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3444,
+    "date": "2027-05-09",
+    "time": "12:40",
+    "home": "SD76",
+    "away": "Olímpico",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "30": [
+   {
+    "id": 3445,
+    "date": "2027-05-14",
+    "time": "21:30",
+    "home": "Olímpico",
+    "away": "Madeira",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3446,
+    "date": "2027-05-15",
+    "time": "10:30",
+    "home": "Canarinhos",
+    "away": "VDR",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3447,
+    "date": "2027-05-15",
+    "time": "12:10",
+    "home": "Pé Leve",
+    "away": "Tigres",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3448,
+    "date": "2027-05-15",
+    "time": "13:50",
+    "home": "Leões",
+    "away": "AQA",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3449,
+    "date": "2027-05-15",
+    "time": "15:30",
+    "home": "Madeirinha",
+    "away": "SD76",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3450,
+    "date": "2027-05-15",
+    "time": "17:10",
+    "home": "Milionários",
+    "away": "Vips",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3451,
+    "date": "2027-05-15",
+    "time": "18:50",
+    "home": "Laranjada",
+    "away": "Cosmos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3452,
+    "date": "2027-05-16",
+    "time": "11:00",
+    "home": "Briosa",
+    "away": "Purrianos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3453,
+    "date": "2027-05-16",
+    "time": "12:40",
+    "home": "Incríveis",
+    "away": "Amigos CDUL",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "31": [
+   {
+    "id": 3454,
+    "date": "2027-05-21",
+    "time": "21:30",
+    "home": "Pé Leve",
+    "away": "Laranjada",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3455,
+    "date": "2027-05-22",
+    "time": "10:30",
+    "home": "Milionários",
+    "away": "AQA",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3456,
+    "date": "2027-05-22",
+    "time": "12:10",
+    "home": "Tigres",
+    "away": "Leões",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3457,
+    "date": "2027-05-22",
+    "time": "13:50",
+    "home": "Madeira",
+    "away": "Madeirinha",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3458,
+    "date": "2027-05-22",
+    "time": "15:30",
+    "home": "Amigos CDUL",
+    "away": "Vips",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3459,
+    "date": "2027-05-22",
+    "time": "17:10",
+    "home": "VDR",
+    "away": "Incríveis",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3460,
+    "date": "2027-05-22",
+    "time": "18:50",
+    "home": "Purrianos",
+    "away": "Canarinhos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3461,
+    "date": "2027-05-23",
+    "time": "11:00",
+    "home": "Cosmos",
+    "away": "Olímpico",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3462,
+    "date": "2027-05-23",
+    "time": "12:40",
+    "home": "SD76",
+    "away": "Briosa",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "32": [
+   {
+    "id": 3463,
+    "date": "2027-05-28",
+    "time": "21:30",
+    "home": "Vips",
+    "away": "VDR",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3464,
+    "date": "2027-05-29",
+    "time": "10:30",
+    "home": "Olímpico",
+    "away": "Pé Leve",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3465,
+    "date": "2027-05-29",
+    "time": "12:10",
+    "home": "Madeirinha",
+    "away": "Cosmos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3466,
+    "date": "2027-05-29",
+    "time": "13:50",
+    "home": "Milionários",
+    "away": "Amigos CDUL",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3467,
+    "date": "2027-05-29",
+    "time": "15:30",
+    "home": "Briosa",
+    "away": "Madeira",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3468,
+    "date": "2027-05-29",
+    "time": "17:10",
+    "home": "Incríveis",
+    "away": "Purrianos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3469,
+    "date": "2027-05-29",
+    "time": "18:50",
+    "home": "Laranjada",
+    "away": "Leões",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3470,
+    "date": "2027-05-30",
+    "time": "11:00",
+    "home": "Canarinhos",
+    "away": "SD76",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3471,
+    "date": "2027-05-30",
+    "time": "12:40",
+    "home": "AQA",
+    "away": "Tigres",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "33": [
+   {
+    "id": 3472,
+    "date": "2027-06-04",
+    "time": "21:30",
+    "home": "Milionários",
+    "away": "Cosmos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3473,
+    "date": "2027-06-05",
+    "time": "10:30",
+    "home": "Madeirinha",
+    "away": "Incríveis",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3474,
+    "date": "2027-06-05",
+    "time": "12:10",
+    "home": "Amigos CDUL",
+    "away": "Laranjada",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3475,
+    "date": "2027-06-05",
+    "time": "13:50",
+    "home": "Tigres",
+    "away": "VDR",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3476,
+    "date": "2027-06-05",
+    "time": "15:30",
+    "home": "Purrianos",
+    "away": "AQA",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3477,
+    "date": "2027-06-05",
+    "time": "17:10",
+    "home": "Vips",
+    "away": "Olímpico",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3478,
+    "date": "2027-06-05",
+    "time": "18:50",
+    "home": "Leões",
+    "away": "SD76",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3479,
+    "date": "2027-06-06",
+    "time": "11:00",
+    "home": "Briosa",
+    "away": "Canarinhos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3480,
+    "date": "2027-06-06",
+    "time": "12:40",
+    "home": "Pé Leve",
+    "away": "Madeira",
+    "hg": null,
+    "ag": null
+   }
+  ],
+  "34": [
+   {
+    "id": 3481,
+    "date": "2027-06-11",
+    "time": "21:30",
+    "home": "Briosa",
+    "away": "Madeirinha",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3482,
+    "date": "2027-06-12",
+    "time": "10:30",
+    "home": "Laranjada",
+    "away": "Incríveis",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3483,
+    "date": "2027-06-12",
+    "time": "12:10",
+    "home": "AQA",
+    "away": "Amigos CDUL",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3484,
+    "date": "2027-06-12",
+    "time": "13:50",
+    "home": "SD76",
+    "away": "Cosmos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3485,
+    "date": "2027-06-12",
+    "time": "15:30",
+    "home": "Pé Leve",
+    "away": "Purrianos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3486,
+    "date": "2027-06-12",
+    "time": "17:10",
+    "home": "Olímpico",
+    "away": "Canarinhos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3487,
+    "date": "2027-06-12",
+    "time": "18:50",
+    "home": "Milionários",
+    "away": "Madeira",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3488,
+    "date": "2027-06-13",
+    "time": "11:00",
+    "home": "VDR",
+    "away": "Leões",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3489,
+    "date": "2027-06-13",
+    "time": "12:40",
+    "home": "Tigres",
+    "away": "Vips",
+    "hg": null,
+    "ag": null
+   }
+  ]
+ }
+}

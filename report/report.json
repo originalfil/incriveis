@@ -1,6 +1,6 @@
 {
  "fetched_at": "2026-12-16T11:08:17Z",
- "pending": true,
+ "pending": false,
  "checks_ok": true,
  "table_differences": [],
  "warnings": [],
@@ -18,88 +18,9 @@
   "res": "Н"
  },
  "place_before": 7,
- "new_results_league": 115,
+ "new_results_league": 0,
  "changed_or_removed_results": 0,
- "new_results_team": [
-  {
-   "round": 1,
-   "home": "Incríveis",
-   "away": "Olímpico",
-   "score": "1:0"
-  },
-  {
-   "round": 2,
-   "home": "Incríveis",
-   "away": "Madeira",
-   "score": "2:2"
-  },
-  {
-   "round": 3,
-   "home": "Canarinhos",
-   "away": "Incríveis",
-   "score": "3:1"
-  },
-  {
-   "round": 4,
-   "home": "Incríveis",
-   "away": "Milionários",
-   "score": "0:0"
-  },
-  {
-   "round": 5,
-   "home": "Incríveis",
-   "away": "Briosa",
-   "score": "2:3"
-  },
-  {
-   "round": 6,
-   "home": "SD76",
-   "away": "Incríveis",
-   "score": "0:1"
-  },
-  {
-   "round": 7,
-   "home": "Incríveis",
-   "away": "Cosmos",
-   "score": "0:3"
-  },
-  {
-   "round": 8,
-   "home": "Pé Leve",
-   "away": "Incríveis",
-   "score": "1:1"
-  },
-  {
-   "round": 9,
-   "home": "Incríveis",
-   "away": "Leões",
-   "score": "2:1"
-  },
-  {
-   "round": 10,
-   "home": "AQA",
-   "away": "Incríveis",
-   "score": "2:4"
-  },
-  {
-   "round": 11,
-   "home": "Incríveis",
-   "away": "Tigres",
-   "score": "4:1"
-  },
-  {
-   "round": 12,
-   "home": "Vips",
-   "away": "Incríveis",
-   "score": "1:1"
-  },
-  {
-   "round": 13,
-   "home": "Amigos CDUL",
-   "away": "Incríveis",
-   "score": "1:1"
-  }
- ],
+ "new_results_team": [],
  "next_fixture": {
   "round": 14,
   "date": "2026-12-19",
@@ -107,5 +28,6 @@
   "venue": "дома"
  },
  "preview_url": "https://originalfil.github.io/incriveis/preview/",
- "live_url": "https://originalfil.github.io/incriveis/"
+ "live_url": "https://originalfil.github.io/incriveis/",
+ "published_at": "2026-12-16T11:09:40Z"
 }

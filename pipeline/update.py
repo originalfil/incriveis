@@ -99,7 +99,8 @@ def main():
     published = load(ROOT / 'data/published.json')
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     try:
-        current = fetch_current(config)
+        # --offline rebuilds the draft from the saved snapshot without reading the website
+        current = previous if '--offline' in sys.argv and previous else fetch_current(config)
         teams = [t['team'] for t in current['table']]
         if TEAM not in teams or len(teams) < 10:
             raise ScrapeError(f'unexpected league table: {len(teams)} teams, {TEAM} present: {TEAM in teams}')
