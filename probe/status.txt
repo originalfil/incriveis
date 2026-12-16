@@ -1,0 +1,3 @@
+classificacao 200 43775B 1.414150s
+resultados/13 200 45364B 1.083902s
+resultados/14 200 45273B 0.881467s
