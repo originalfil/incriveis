@@ -26,7 +26,8 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
 body::before{content:"";display:block;height:12px;background:repeating-linear-gradient(90deg,var(--brand-yellow) 0 28px,#ffffff 28px 56px);border-bottom:3px solid var(--brand-black)}
 #dash-root{max-width:1120px;margin:0 auto;padding:10px 16px 12px}
 .site-bar{max-width:1120px;margin:0 auto;padding:12px 16px 0;display:flex;justify-content:flex-end;gap:6px;font:600 13px var(--font-anthropic-sans)}
-.site-bar a,.site-bar span{padding:5px 11px;border-radius:999px;text-decoration:none;color:var(--color-fg-muted);border:1px solid var(--color-border-line);background:var(--color-panel)}
+.site-flag{display:block;border-radius:2px;box-shadow:0 0 0 1px rgba(128,128,128,.45);overflow:hidden}
+.site-bar a,.site-bar span{display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:999px;text-decoration:none;color:var(--color-fg-muted);border:1px solid var(--color-border-line);background:var(--color-panel)}
 .site-bar a:hover{color:var(--color-fg);border-color:var(--color-fg-muted)}
 .site-bar span[aria-current]{color:var(--brand-yellow);background:var(--brand-black);border-color:var(--brand-black)}
 .site-foot{max-width:1120px;margin:0 auto;padding:8px 16px 36px;color:var(--color-fg-muted);font:12.5px/1.5 var(--font-anthropic-sans)}
@@ -48,7 +49,7 @@ body::before{content:"";display:block;height:12px;background:repeating-linear-gr
 <script src="assets/d3.min.js"></script>
 </head>
 <body>
-<nav class="site-bar" aria-label="Língua"><span aria-current="page">PT</span><a href="en/" lang="en-GB">EN</a><a href="ru/" lang="ru">RU</a></nav>
+<nav class="site-bar" aria-label="Língua"><span aria-current="page"><svg class="site-flag" viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="12" height="20" fill="#046a38"/><rect x="12" width="18" height="20" fill="#da291c"/><circle cx="12" cy="10" r="4.2" fill="#ffe900"/><rect x="10.2" y="7.7" width="3.6" height="4.6" rx="1.3" fill="#fff" stroke="#da291c" stroke-width=".9"/></svg>PT</span><a href="en/" lang="en-GB"><svg class="site-flag" viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0l30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0l30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.6"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="4"/></svg>EN</a><a href="ru/" lang="ru"><svg class="site-flag" viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg>RU</a></nav>
 <div id="dash-root"><style>
   .inc { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); font-size: var(--cds-font-size-body); }
   .inc-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-sm); line-height: 1.15; }
