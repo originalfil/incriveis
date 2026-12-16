@@ -66,7 +66,7 @@ def parse_table(page):
     return table
 
 
-TOKEN = re.compile(r'<h1>\s*([^<,]+,\s*\d{1,2}\s+[^\s<]+\s+\d{4})\s*</h1>|<article class="games-list"([^>]*)>(.*?)</article>', re.S)
+TOKEN = re.compile(r'<h1[^>]*>\s*([^<,]+,\s*\d{1,2}\s+[^\s<]+\s+\d{4})\s*</h1>|<article class="games-list"([^>]*)>(.*?)</article>', re.S)
 
 
 def parse_date(label):
@@ -89,8 +89,8 @@ def parse_round(page):
             date = parse_date(tok.group(1))
             continue
         attrs, body = tok.group(2), tok.group(3)
-        teams = [text(t) for t in re.findall(r'<li>\s*<h1>(.*?)</h1>\s*<figure', body, re.S)]
-        scores = [text(s) for s in re.findall(r'<div>\s*<h1>(.*?)</h1>\s*</div>', body, re.S)]
+        teams = [text(t) for t in re.findall(r'<li>\s*<h1[^>]*>(.*?)</h1>\s*<figure', body, re.S)]
+        scores = [text(s) for s in re.findall(r'<div>\s*<h1[^>]*>(.*?)</h1>\s*</div>', body, re.S)]
         clock = re.search(r'<h2>(.*?)</h2>', body, re.S)
         gid = re.search(r'data-game-id="(\d+)"', attrs)
         if len(teams) != 2 or len(scores) != 2:
