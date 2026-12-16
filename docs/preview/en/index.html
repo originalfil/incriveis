@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Incríveis — Torneio CIF</title>
+<meta name="description" content="Incríveis points, league position and goals by matchday in the Torneio CIF, 2021–2027.">
+<meta property="og:title" content="Incríveis — Torneio CIF">
+<meta property="og:description" content="Incríveis points, league position and goals by matchday in the Torneio CIF, 2021–2027.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<meta property="og:image" content="https://originalfil.github.io/incriveis/assets/logo.png">
+<style>
+:root{color-scheme:light dark;--brand-yellow:#ffef00;--brand-black:#0b0b0b;--brand-red:#ed1f23;
+--color-fg:#141413;--color-fg-muted:#5f5e59;--color-bg:#f6f5ef;--color-panel:#ffffff;--color-border-line:#e2e0d5;--color-ok:#1f7a48;--color-warn:#a86a12;--color-bad:#c8161c;
+--font-anthropic-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--font-anthropic-serif:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+--cds-font-size-caption:12.5px;--cds-font-size-body:15px;--cds-font-size-heading:19px;--cds-font-size-title:30px;--cds-font-weight-medium:600;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:16px;--cds-gap-xl:30px;--cds-pad-xs:4px;--cds-pad-sm:8px;--cds-pad-md:12px;--cds-pad-lg:16px;--cds-pad-xl:24px;--cds-radius:10px;
+--cds-chart-muted:#c8c6bc;--cds-chart-grid:#eceae1;--cds-chart-axis:#b5b3a9;--cds-chart-reference:#8f8d85;--cds-chart-status-critical:#c8161c;--cds-text-secondary:#5f5e59;
+--cds-surface-popover:#ffffff;--cds-border:#d8d6cb;--cds-shadow-popover:0 6px 20px rgba(0,0,0,.16);--c0:#111111;--c1:#e01b22;--c2:#b89b00;--c3:#6b6a64;--hl:#fff7a6;}
+@media (prefers-color-scheme: dark){:root{--color-fg:#f3f2ec;--color-fg-muted:#a9a79e;--color-bg:#0e0e0d;--color-panel:#1a1a18;--color-border-line:#35342f;--color-ok:#5fca8e;--color-warn:#e0b05a;--color-bad:#ff7b72;
+--cds-chart-muted:#57564f;--cds-chart-grid:#2b2a26;--cds-chart-axis:#55544d;--cds-text-secondary:#a9a79e;--cds-surface-popover:#262522;--cds-border:#45443d;--cds-shadow-popover:0 6px 20px rgba(0,0,0,.6);--c0:#ffef00;--c1:#ff6166;--c2:#d8c84a;--c3:#9b9a92;--hl:#3a3600;}.site-bar span[aria-current]{border-color:var(--brand-yellow)}}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans)}
+body::before{content:"";display:block;height:12px;background:repeating-linear-gradient(90deg,var(--brand-yellow) 0 28px,#ffffff 28px 56px);border-bottom:3px solid var(--brand-black)}
+#dash-root{max-width:1120px;margin:0 auto;padding:10px 16px 12px}
+.site-bar{max-width:1120px;margin:0 auto;padding:12px 16px 0;display:flex;justify-content:flex-end;gap:6px;font:600 13px var(--font-anthropic-sans)}
+.site-flag{display:block;border-radius:2px;box-shadow:0 0 0 1px rgba(128,128,128,.45);overflow:hidden}
+.site-bar a,.site-bar span{display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:999px;text-decoration:none;color:var(--color-fg-muted);border:1px solid var(--color-border-line);background:var(--color-panel)}
+.site-bar a:hover{color:var(--color-fg);border-color:var(--color-fg-muted)}
+.site-bar span[aria-current]{color:var(--brand-yellow);background:var(--brand-black);border-color:var(--brand-black)}
+.site-foot{max-width:1120px;margin:0 auto;padding:8px 16px 36px;color:var(--color-fg-muted);font:12.5px/1.5 var(--font-anthropic-sans)}
+.site-foot a{color:inherit}
+.dash-select{font:inherit;padding:6px 30px 6px 10px;border:1px solid var(--color-border-line);border-radius:8px;background-color:var(--color-panel);color:var(--color-fg)}
+[hidden]{display:none!important}
+.site-draft{background:var(--brand-red);color:#fff;text-align:center;font:600 13px/1.4 var(--font-anthropic-sans);padding:7px 12px}
+#top{display:grid;grid-template-columns:auto 1fr;column-gap:20px;row-gap:6px;align-items:center}
+#top .site-logo{grid-row:1 / span 2;width:104px;height:auto;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.18))}
+#top .inc-title{margin:0;align-self:end;font-weight:800;letter-spacing:-.02em;font-size:34px}
+#top .inc-lead{align-self:start}
+#dash-root .inc-tile{border-top:4px solid var(--brand-yellow)}
+#dash-root .inc-tile-value{font-weight:750;letter-spacing:-.01em}
+#dash-root .inc-h2{padding-left:10px;border-left:5px solid var(--brand-yellow);line-height:1.2}
+#dash-root .inc-note{border-left-color:var(--brand-yellow)}
+#dash-root .inc-table tr.inc-hl td{background:var(--hl)}
+@media (max-width:560px){#top{column-gap:12px}#top .site-logo{grid-row:1;width:60px}#top .inc-title{align-self:center;font-size:26px}#top .inc-lead{grid-column:1 / -1}
+#table-versus .inc-table th{white-space:normal;vertical-align:bottom}#table-versus .inc-table th,#table-versus .inc-table td{padding:6px 5px}}
+</style>
+<script src="../assets/d3.min.js"></script>
+</head>
+<body>
+<div class="site-draft" role="note">Unpublished draft: it may differ from the public page.</div><nav class="site-bar" aria-label="Language"><a href="../" lang="pt-PT"><svg class="site-flag" viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="12" height="20" fill="#046a38"/><rect x="12" width="18" height="20" fill="#da291c"/><circle cx="12" cy="10" r="4.2" fill="#ffe900"/><rect x="10.2" y="7.7" width="3.6" height="4.6" rx="1.3" fill="#fff" stroke="#da291c" stroke-width=".9"/></svg>PT</a><span aria-current="page"><svg class="site-flag" viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0l30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0l30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.6"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="4"/></svg>EN</span><a href="../ru/" lang="ru"><svg class="site-flag" viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg>RU</a></nav>
+<div id="dash-root"><style>
+  .inc { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); font-size: var(--cds-font-size-body); }
+  .inc-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-sm); line-height: 1.15; }
+  .inc-lead { margin: 0; max-width: 72ch; line-height: 1.5; }
+  .inc-lead b { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+  .inc-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+  .inc-sub { margin: 0 0 var(--cds-gap-md); color: var(--color-fg-muted); max-width: 80ch; line-height: 1.45; }
+  .inc-section { display: flex; flex-direction: column; }
+  .inc-note { margin: 0 0 var(--cds-gap-md); max-width: 80ch; line-height: 1.45; padding-left: var(--cds-pad-md); border-left: 2px solid var(--color-border-line); font-variant-numeric: tabular-nums; }
+  .inc-note b { font-weight: var(--cds-font-weight-medium); }
+  .inc-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-md); }
+  .inc-tile, .inc-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+  .inc-tile-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-xs); }
+  .inc-tile-value { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); line-height: 1.1; margin: 0; font-variant-numeric: tabular-nums; }
+  .inc-tile-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; line-height: 1.4; font-variant-numeric: tabular-nums; }
+  .inc-tile-note b { font-weight: var(--cds-font-weight-medium); color: var(--color-fg); }
+  .inc-good { color: var(--color-ok) !important; }
+  .inc-bad { color: var(--color-bad) !important; }
+  .inc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-md); }
+  .inc-stack { display: flex; flex-direction: column; gap: var(--cds-gap-md); }
+  .inc-card-title { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+  .inc-card-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-sm); line-height: 1.4; }
+  .inc-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs) var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-sm); padding: 0; list-style: none; }
+  .inc-legend li { display: inline-flex; align-items: center; gap: 6px; }
+  .inc-swatch { width: 14px; height: 3px; border-radius: 2px; background: var(--cds-chart-muted); display: inline-block; }
+  .inc-swatch-box { height: 10px; width: 10px; }
+  .inc-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+  .inc-dot-w { background: var(--color-ok); }
+  .inc-dot-d { background: var(--color-fg-muted); }
+  .inc-dot-l { background: var(--color-bad); }
+  .inc-chart { position: relative; min-height: 300px; }
+  .inc-chart-sm { min-height: 220px; }
+  .inc-svg { display: block; max-width: 100%; overflow: visible; }
+  .inc-svg text { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); font-variant-numeric: tabular-nums; }
+  .inc-svg .inc-endlabel { fill: var(--color-fg); paint-order: stroke; stroke: var(--color-panel); stroke-width: 3px; stroke-linejoin: round; }
+  .inc-svg .inc-barlabel { fill: var(--color-fg); }
+  .inc-tip { position: absolute; z-index: 2; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 8px 10px; font-size: var(--cds-font-size-caption); line-height: 1.45; min-width: 120px; max-width: 230px; font-variant-numeric: tabular-nums; }
+  .inc-tip-head { color: var(--cds-text-secondary); margin-bottom: 2px; }
+  .inc-tip-row { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .inc-tip-row span:last-child { margin-left: auto; padding-left: 12px; font-weight: var(--cds-font-weight-medium); }
+  .inc-msg { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); padding: var(--cds-pad-md) 0; margin: 0; }
+  .inc-scroll { overflow-x: auto; }
+  .inc-scroll-y { overflow: auto; max-height: 420px; }
+  .inc-table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .inc-table th { text-align: right; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; position: sticky; top: 0; background: var(--color-panel); }
+  .inc-table td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .inc-table th.inc-l, .inc-table td.inc-l { text-align: left; }
+  .inc-table tr.inc-hl td { font-weight: var(--cds-font-weight-medium); background: color-mix(in srgb, var(--color-fg) 5%, transparent); }
+  .inc-table td.inc-strong { font-weight: var(--cds-font-weight-medium); }
+  .inc-table td.inc-muted { color: var(--color-fg-muted); }
+  .inc-badge { display: inline-block; min-width: 1.5em; text-align: center; border-radius: 4px; padding: 0 4px; font-weight: var(--cds-font-weight-medium); }
+  .inc-badge-w { color: var(--color-ok); }
+  .inc-badge-d { color: var(--color-fg-muted); }
+  .inc-badge-l { color: var(--color-bad); }
+  .inc-picker { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cds-gap-sm); margin: 0 0 var(--cds-gap-md); }
+  .inc-picker label { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .inc-facts { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs) var(--cds-gap-lg); margin: 0 0 var(--cds-gap-md); padding: 0; list-style: none; font-variant-numeric: tabular-nums; }
+  .inc-facts li { color: var(--color-fg-muted); }
+  .inc-facts b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+  .inc-details { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); line-height: 1.5; }
+  .inc-details summary { cursor: pointer; color: var(--color-fg); }
+  .inc-details p { margin: var(--cds-gap-xs) 0 0; max-width: 90ch; }
+</style>
+
+<div class="inc">
+
+  <header id="top">
+    <img class="site-logo" src="../assets/logo.png" width="192" height="192" alt="Incríveis crest">
+    <h1 class="inc-title">Incríveis in the Torneio CIF</h1>
+    <p class="inc-lead">Season <b data-draw="hv" data-source="headline" data-field="season" data-row="0">—</b>: after <b data-draw="hv" data-source="headline" data-field="games" data-row="0">—</b> games the team has <b data-draw="hv" data-source="headline" data-field="pts" data-row="0">—</b> points and is in position <b data-draw="hv" data-source="headline" data-field="place" data-row="0">—</b> of <b data-draw="hv" data-source="headline" data-field="teams" data-row="0">—</b>. In the best previous season by final points (<b data-draw="hv" data-source="headline" data-field="best_season" data-row="0">—</b>), it had <b data-draw="hv" data-source="headline" data-field="best_stage_pts" data-row="0">—</b> points at the same stage and finished that season with <b data-draw="hv" data-source="headline" data-field="best_final_pts" data-row="0">—</b>.</p>
+  </header>
+
+  <section id="now" class="inc-tiles" aria-label="Current season">
+    <div class="inc-tile" id="tile-place" data-embeddable>
+      <p class="inc-tile-label">League position</p>
+      <p class="inc-tile-value"><span data-draw="hv" data-source="headline" data-field="place" data-row="0" class="dash-skeleton">—</span></p>
+      <p class="inc-tile-note">of <span data-draw="hv" data-source="headline" data-field="teams" data-row="0">—</span> teams; best finish in five years: position <b data-draw="hv" data-source="headline" data-field="best_final_place" data-row="0">—</b></p>
+    </div>
+    <div class="inc-tile" id="tile-points" data-embeddable>
+      <p class="inc-tile-label">Points</p>
+      <p class="inc-tile-value"><span data-draw="hv" data-source="headline" data-field="pts" data-row="0" class="dash-skeleton">—</span></p>
+      <p class="inc-tile-note"><b data-draw="hv" data-fmt="signed" data-tone="1" data-source="headline" data-field="delta_pts" data-row="0">—</b> vs season <span data-draw="hv" data-source="headline" data-field="best_season" data-row="0">—</span> after the same number of games</p>
+    </div>
+    <div class="inc-tile" id="tile-ppg" data-embeddable>
+      <p class="inc-tile-label">Points per game</p>
+      <p class="inc-tile-value"><span data-draw="hv" data-fmt="dec" data-source="headline" data-field="ppg" data-row="0" class="dash-skeleton">—</span></p>
+      <p class="inc-tile-note">best full season: <b data-draw="hv" data-fmt="dec" data-source="headline" data-field="best_ppg" data-row="0">—</b></p>
+    </div>
+    <div class="inc-tile" id="tile-gd" data-embeddable>
+      <p class="inc-tile-label">Goal difference</p>
+      <p class="inc-tile-value"><span data-draw="hv" data-fmt="signed" data-source="headline" data-field="gd" data-row="0" class="dash-skeleton">—</span></p>
+      <p class="inc-tile-note">scored <b data-draw="hv" data-source="headline" data-field="gf" data-row="0">—</b>, conceded <b data-draw="hv" data-source="headline" data-field="ga" data-row="0">—</b></p>
+    </div>
+    <div class="inc-tile" id="tile-pace" data-embeddable>
+      <p class="inc-tile-label">Full-season pace</p>
+      <p class="inc-tile-value"><span data-draw="hv" data-source="headline" data-field="pace" data-row="0" class="dash-skeleton">—</span></p>
+      <p class="inc-tile-note">points by the end of a <span data-draw="hv" data-source="headline" data-field="season_games" data-row="0">—</span>-game season at the current rate; five-year record: <b data-draw="hv" data-source="headline" data-field="best_final_pts" data-row="0">—</b></p>
+    </div>
+  </section>
+
+  <section id="race" class="inc-section">
+    <h2 class="inc-h2">Points and position by matchday</h2>
+    <p class="inc-sub">The five previous seasons and the current one on the same scale. Points are cumulative after each matchday; on a matchday when the team had a bye, the line stays flat.</p>
+    <div class="inc-stack">
+      <div class="inc-card" id="chart-points" data-embeddable>
+        <h3 class="inc-card-title">Cumulative points</h3>
+        <ul class="inc-legend">
+          <li><span class="inc-swatch" data-swatch="0"></span>current season</li>
+          <li><span class="inc-swatch" data-swatch="1"></span>best previous season</li>
+          <li><span class="inc-swatch"></span>other seasons</li>
+        </ul>
+        <div class="inc-chart" data-draw="race-points" data-source="rounds stage"></div>
+      </div>
+      <div class="inc-card" id="chart-places" data-embeddable>
+        <h3 class="inc-card-title">League position after each matchday</h3>
+        <ul class="inc-legend">
+          <li><span class="inc-swatch" data-swatch="0"></span>current season</li>
+          <li><span class="inc-swatch" data-swatch="1"></span>best previous season</li>
+          <li><span class="inc-swatch"></span>other seasons</li>
+        </ul>
+        <div class="inc-chart" data-draw="race-places" data-source="rounds stage"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="versus" class="inc-section">
+    <h2 class="inc-h2">Current season vs the best previous one</h2>
+    <p class="inc-sub">Seasons <span data-draw="hv" data-source="headline" data-field="season" data-row="0">—</span> and <span data-draw="hv" data-source="headline" data-field="best_season" data-row="0">—</span> after <span data-draw="hv" data-source="headline" data-field="games" data-row="0">—</span> games. The difference is coloured by meaning: green where the current season is better.</p>
+    <p class="inc-note" data-note="ahead">We treat as best the previous season with the most points at the end: that is <b data-draw="hv" data-source="headline" data-field="best_season" data-row="0">—</b>. At this stage, other previous seasons had more points (<span data-draw="stage-ahead" data-source="stage">—</span>), but over the full season the best one is still <b data-draw="hv" data-source="headline" data-field="best_season" data-row="0">—</b>.</p>
+    <p class="inc-note" data-note="level" hidden>We treat as best the previous season with the most points at the end: that is <b data-draw="hv" data-source="headline" data-field="best_season" data-row="0">—</b>. At this stage it also had no fewer points than the other previous seasons.</p>
+    <div class="inc-card" id="table-versus" data-embeddable>
+      <div class="inc-scroll">
+        <table class="inc-table" data-source="versus" data-row-key="metric">
+          <thead>
+            <tr>
+              <th class="inc-l" data-field="metric">Metric</th>
+              <th data-field="current">Current season</th>
+              <th data-field="best">Best previous at the same stage</th>
+              <th data-field="diff">Difference</th>
+              <th data-field="best_final">Best previous, full season</th>
+            </tr>
+          </thead>
+          <tbody data-draw="versus-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="seasons" class="inc-section">
+    <h2 class="inc-h2">Season summary</h2>
+    <p class="inc-sub">Official CIF tables. The current season is still under way, so goals are compared per game.</p>
+    <div class="inc-stack">
+      <div class="inc-card" id="table-seasons" data-embeddable>
+        <div class="inc-scroll">
+          <table class="inc-table" data-source="seasons" data-row-key="season">
+            <thead>
+              <tr>
+                <th class="inc-l" data-field="season">Season</th>
+                <th data-field="place">Position</th>
+                <th data-field="teams">Teams</th>
+                <th data-field="games">Games</th>
+                <th data-field="w">W</th>
+                <th data-field="d">D</th>
+                <th data-field="l">L</th>
+                <th data-field="gf">Scored</th>
+                <th data-field="ga">Conceded</th>
+                <th data-field="gd">Difference</th>
+                <th data-field="pts">Points</th>
+                <th data-field="ppg">Points per game</th>
+                <th class="inc-l" data-field="leader">Champion / leader</th>
+                <th data-field="leader_pts">Leader's points</th>
+              </tr>
+            </thead>
+            <tbody data-draw="season-rows"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="inc-card" id="table-stage" data-embeddable>
+        <h3 class="inc-card-title">Each season after <span data-draw="hv" data-source="headline" data-field="games" data-row="0">—</span> games</h3>
+        <p class="inc-card-note">How each season looked with the same number of games played as now. The position at that point is calculated; the last two columns show how the season ended.</p>
+        <div class="inc-scroll">
+          <table class="inc-table" data-source="stage" data-row-key="season">
+            <thead>
+              <tr>
+                <th class="inc-l" data-field="season">Season</th>
+                <th data-field="pos">Position</th>
+                <th data-field="games">Games</th>
+                <th data-field="w">W</th>
+                <th data-field="d">D</th>
+                <th data-field="l">L</th>
+                <th data-field="gf">Scored</th>
+                <th data-field="ga">Conceded</th>
+                <th data-field="gd">Difference</th>
+                <th data-field="pts">Points</th>
+                <th data-field="ppg">Points per game</th>
+                <th data-field="final_pts">Full season, points</th>
+                <th data-field="final_place">Full season, position</th>
+              </tr>
+            </thead>
+            <tbody data-draw="stage-rows"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="inc-card" id="chart-goals" data-embeddable>
+        <h3 class="inc-card-title">Goals per game by season</h3>
+        <ul class="inc-legend">
+          <li><span class="inc-swatch inc-swatch-box" data-swatch="0"></span>scored per game</li>
+          <li><span class="inc-swatch inc-swatch-box" data-swatch="1"></span>conceded per game</li>
+        </ul>
+        <div class="inc-chart inc-chart-sm" data-draw="goals-seasons" data-source="seasons"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="season" class="inc-section">
+    <h2 class="inc-h2">Season in detail</h2>
+    <p class="inc-sub">Choose a season: the charts and the match list below will update.</p>
+    <div class="inc-picker">
+      <label for="inc-season">Season</label>
+      <select id="inc-season" class="dash-select" data-draw="season-select" aria-label="Season" data-source="seasons"></select>
+    </div>
+    <ul class="inc-facts">
+      <li>Tournament: <b data-draw="sv" data-f="tournament">—</b></li>
+      <li>Position: <b data-draw="sv" data-f="place">—</b> of <b data-draw="sv" data-f="teams">—</b></li>
+      <li>Points: <b data-draw="sv" data-f="pts">—</b></li>
+      <li>Games: <b data-draw="sv" data-f="games">—</b></li>
+      <li>Wins: <b data-draw="sv" data-f="w">—</b></li>
+      <li>Draws: <b data-draw="sv" data-f="d">—</b></li>
+      <li>Losses: <b data-draw="sv" data-f="l">—</b></li>
+      <li>Scored: <b data-draw="sv" data-f="gf">—</b></li>
+      <li>Conceded: <b data-draw="sv" data-f="ga">—</b></li>
+    </ul>
+    <div class="inc-grid">
+      <div class="inc-card" id="chart-season-points">
+        <h3 class="inc-card-title">Points by matchday</h3>
+        <ul class="inc-legend">
+          <li><span class="inc-dot inc-dot-w"></span>win</li>
+          <li><span class="inc-dot inc-dot-d"></span>draw</li>
+          <li><span class="inc-dot inc-dot-l"></span>loss</li>
+        </ul>
+        <div class="inc-chart inc-chart-sm" data-draw="season-points" data-source="rounds"></div>
+      </div>
+      <div class="inc-card" id="chart-season-goals">
+        <h3 class="inc-card-title">Goals in each match</h3>
+        <ul class="inc-legend">
+          <li><span class="inc-swatch inc-swatch-box" data-swatch="0"></span>scored (up)</li>
+          <li><span class="inc-swatch inc-swatch-box" data-swatch="1"></span>conceded (down)</li>
+        </ul>
+        <div class="inc-chart inc-chart-sm" data-draw="season-goals" data-source="rounds"></div>
+      </div>
+      <div class="inc-card" id="chart-season-place">
+        <h3 class="inc-card-title">League position by matchday</h3>
+        <p class="inc-card-note">The higher the line, the better the position.</p>
+        <div class="inc-chart inc-chart-sm" data-draw="season-place" data-source="rounds"></div>
+      </div>
+    </div>
+    <div class="inc-card" id="table-matches" style="margin-top: var(--cds-gap-md)">
+      <h3 class="inc-card-title">Season matches</h3>
+      <div class="inc-scroll-y">
+        <table class="inc-table" data-source="rounds" data-row-key="key">
+          <thead>
+            <tr>
+              <th data-field="round">Matchday</th>
+              <th class="inc-l" data-field="opp">Opponent</th>
+              <th class="inc-l" data-field="venue">Venue</th>
+              <th data-field="gf">Scored</th>
+              <th data-field="ga">Conceded</th>
+              <th data-field="res">Result</th>
+              <th data-field="pts">Total points</th>
+              <th data-field="pos">Position</th>
+            </tr>
+          </thead>
+          <tbody data-draw="match-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="next" class="inc-section">
+    <h2 class="inc-h2">Upcoming matches</h2>
+    <p class="inc-sub">Current-season fixtures and the head-to-head record against each opponent across all six seasons.</p>
+    <div class="inc-card" id="table-next" data-embeddable>
+      <div class="inc-scroll">
+        <table class="inc-table" data-source="upcoming" data-row-key="round">
+          <thead>
+            <tr>
+              <th data-field="round">Matchday</th>
+              <th class="inc-l" data-field="date">Date</th>
+              <th class="inc-l" data-field="opp">Opponent</th>
+              <th class="inc-l" data-field="venue">Venue</th>
+              <th data-field="opp_pos">Opponent's position</th>
+              <th data-field="games">Meetings</th>
+              <th data-field="w">W</th>
+              <th data-field="d">D</th>
+              <th data-field="l">L</th>
+              <th data-field="gf">Scored</th>
+              <th data-field="ga">Conceded</th>
+            </tr>
+          </thead>
+          <tbody data-draw="next-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="rivals" class="inc-section">
+    <h2 class="inc-h2">Opponents over six seasons</h2>
+    <p class="inc-sub">Every match played against each team, from the most favourable opponents to the toughest (by points per game).</p>
+    <div class="inc-card" id="table-rivals" data-embeddable>
+      <div class="inc-scroll">
+        <table class="inc-table" data-source="rivals" data-row-key="opp">
+          <thead>
+            <tr>
+              <th class="inc-l" data-field="opp">Opponent</th>
+              <th data-field="games">Games</th>
+              <th data-field="w">W</th>
+              <th data-field="d">D</th>
+              <th data-field="l">L</th>
+              <th data-field="gf">Scored</th>
+              <th data-field="ga">Conceded</th>
+              <th data-field="ppg">Points per game</th>
+            </tr>
+          </thead>
+          <tbody data-draw="rival-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <details class="inc-details" id="notes">
+    <summary>How this was calculated and what the source lacks</summary>
+    <p>Results come from the tournament's history and results pages on the CIF website. Points by matchday are points won on the pitch (3 for a win, 1 for a draw). Final points and positions in the season table are official; in 2021/22 the official total is one point lower than the points won on the pitch.</p>
+    <p>The position after each matchday is calculated from the results of all league matches: points first, then goal difference, then goals scored. CIF rules may separate teams level on points differently, so with equal points a mid-season position can differ by one place; the final position is always the official one.</p>
+    <p>For 2022/23 the website lacks the results of some matches from matchdays 24, 26 and 27, including two Incríveis matches (matchdays 26 and 27: one win and one loss, 3 goals scored and 3 conceded in total). They are added as a single adjustment at matchday 27 based on the official final table, so those two matches are missing from the match list and positions on matchdays 24–26 of that season are approximate.</p>
+  </details>
+
+</div>
+
+</div>
+<footer class="site-foot">Updated on 16 December 2026. Source: CIF website (<a href="https://www.cif.org.pt/futebol/torneio-cif-2026-2027/classificacao" rel="noopener">table</a>, <a href="https://www.cif.org.pt/futebol/torneio-cif-2026-2027/resultados" rel="noopener">results</a>, <a href="https://www.cif.org.pt/futebol/torneio-cif-2025-2026/historico" rel="noopener">history</a>). Data: <a href="../data/seasons.csv">seasons.csv</a>, <a href="../data/rounds.csv">rounds.csv</a>, <a href="../data/fixtures.csv">fixtures.csv</a>, <a href="../data/standings.csv">standings.csv</a>. Unofficial page made by the team.</footer>
+<script>
+(function(){
+  var RAW = {"seasons": [{"season": "2021/22", "tournament": "Torneio Carlos Dinis", "status": "finished", "teams": 17, "place": 15, "games": 32, "w": 5, "d": 1, "l": 26, "gf": 15, "ga": 107, "gd": -92, "pts": 15, "pts_field": 16, "ppg": 0.47, "gf_pg": 0.47, "ga_pg": 3.34, "leader": "Cosmos", "leader_pts": 77}, {"season": "2022/23", "tournament": "Torneio 120º Aniversário do CIF", "status": "finished", "teams": 17, "place": 13, "games": 32, "w": 5, "d": 8, "l": 19, "gf": 24, "ga": 66, "gd": -42, "pts": 23, "pts_field": 23, "ppg": 0.72, "gf_pg": 0.75, "ga_pg": 2.06, "leader": "Pé Leve", "leader_pts": 69}, {"season": "2023/24", "tournament": "Torneio Luís Barroso", "status": "finished", "teams": 17, "place": 11, "games": 32, "w": 10, "d": 5, "l": 17, "gf": 33, "ga": 72, "gd": -39, "pts": 35, "pts_field": 35, "ppg": 1.09, "gf_pg": 1.03, "ga_pg": 2.25, "leader": "AQA", "leader_pts": 80}, {"season": "2024/25", "tournament": "Torneio Centenário", "status": "finished", "teams": 17, "place": 13, "games": 32, "w": 6, "d": 7, "l": 19, "gf": 34, "ga": 71, "gd": -37, "pts": 25, "pts_field": 25, "ppg": 0.78, "gf_pg": 1.06, "ga_pg": 2.22, "leader": "Leões", "leader_pts": 81}, {"season": "2025/26", "tournament": "Torneio Rui Cabral", "status": "finished", "teams": 17, "place": 11, "games": 32, "w": 8, "d": 5, "l": 19, "gf": 35, "ga": 66, "gd": -31, "pts": 29, "pts_field": 29, "ppg": 0.91, "gf_pg": 1.09, "ga_pg": 2.06, "leader": "Cosmos", "leader_pts": 83}, {"season": "2026/27", "tournament": "Torneio Rui Cabral", "status": "ongoing", "teams": 18, "place": 8, "games": 13, "w": 5, "d": 5, "l": 3, "gf": 20, "ga": 18, "gd": 2, "pts": 20, "pts_field": 20, "ppg": 1.54, "gf_pg": 1.54, "ga_pg": 1.38, "leader": "Leões", "leader_pts": 36}], "rounds": [{"key": "2021/22-01", "season": "2021/22", "round": 1, "opp": "Vips", "venue": "home", "gf": 1, "ga": 3, "res": "L", "games": 1, "pts": 0, "gf_cum": 1, "ga_cum": 3, "pos": 16, "note": null}, {"key": "2021/22-02", "season": "2021/22", "round": 2, "opp": null, "venue": null, "gf": null, "ga": null, "res": null, "games": 1, "pts": 0, "gf_cum": 1, "ga_cum": 3, "pos": 15, "note": null}, {"key": "2021/22-03", "season": "2021/22", "round": 3, "opp": "Madeirinha", "venue": "away", "gf": 0, "ga": 2, "res": "L", "games": 2, "pts": 0, "gf_cum": 1, "ga_cum": 5, "pos": 15, "note": null}, {"key": "2021/22-04", "season": "2021/22", "round": 4, "opp": "Briosa", "venue": "away", "gf": 1, "ga": 0, "res": "W", "games": 3, "pts": 3, "gf_cum": 2, "ga_cum": 5, "pos": 11, "note": null}, {"key": "2021/22-05", "season": "2021/22", "round": 5, "opp": "Purrianos", "venue": "home", "gf": 0, "ga": 5, "res": "L", "games": 4, "pts": 3, "gf_cum": 2, "ga_cum": 10, "pos": 12, "note": null}, {"key": "2021/22-06", "season": "2021/22", "round": 6, "opp": "SD76", "venue": "away", "gf": 1, "ga": 0, "res": "W", "games": 5, "pts": 6, "gf_cum": 3, "ga_cum": 10, "pos": 11, "note": null}, {"key": "2021/22-07", "season": "2021/22", "round": 7, "opp": "Olímpico", "venue": "home", "gf": 0, "ga": 1, "res": "L", "games": 6, "pts": 6, "gf_cum": 3, "ga_cum": 11, "pos": 12, "note": null}, {"key": "2021/22-08", "season": "2021/22", "round": 8, "opp": "Pé Leve", "venue": "away", "gf": 0, "ga": 5, "res": "L", "games": 7, "pts": 6, "gf_cum": 3, "ga_cum": 16, "pos": 14, "note": null}, {"key": "2021/22-09", "season": "2021/22", "round": 9, "opp": "Madeira", "venue": "home", "gf": 1, "ga": 0, "res": "W", "games": 8, "pts": 9, "gf_cum": 4, "ga_cum": 16, "pos": 12, "note": null}, {"key": "2021/22-10", "season": "2021/22", "round": 10, "opp": "Cosmos", "venue": "away", "gf": 0, "ga": 5, "res": "L", "games": 9, "pts": 9, "gf_cum": 4, "ga_cum": 21, "pos": 12, "note": null}, {"key": "2021/22-11", "season": "2021/22", "round": 11, "opp": "AQA", "venue": "home", "gf": 1, "ga": 7, "res": "L", "games": 10, "pts": 9, "gf_cum": 5, "ga_cum": 28, "pos": 13, "note": null}, {"key": "2021/22-12", "season": "2021/22", "round": 12, "opp": "Leões", "venue": "away", "gf": 0, "ga": 5, "res": "L", "games": 11, "pts": 9, "gf_cum": 5, "ga_cum": 33, "pos": 13, "note": null}, {"key": "2021/22-13", "season": "2021/22", "round": 13, "opp": "Milionários", "venue": "home", "gf": 1, "ga": 7, "res": "L", "games": 12, "pts": 9, "gf_cum": 6, "ga_cum": 40, "pos": 13, "note": null}, {"key": "2021/22-14", "season": "2021/22", "round": 14, "opp": "Amigos CDUL", "venue": "away", "gf": 0, "ga": 2, "res": "L", "games": 13, "pts": 9, "gf_cum": 6, "ga_cum": 42, "pos": 15, "note": null}, {"key": "2021/22-15", "season": "2021/22", "round": 15, "opp": "Laranjada", "venue": "home", "gf": 1, "ga": 0, "res": "W", "games": 14, "pts": 12, "gf_cum": 7, "ga_cum": 42, "pos": 13, "note": null}, {"key": "2021/22-16", "season": "2021/22", "round": 16, "opp": "Canarinhos", "venue": "home", "gf": 0, "ga": 0, "res": "D", "games": 15, "pts": 13, "gf_cum": 7, "ga_cum": 42, "pos": 13, "note": null}, {"key": "2021/22-17", "season": "2021/22", "round": 17, "opp": "Tigres", "venue": "away", "gf": 0, "ga": 5, "res": "L", "games": 16, "pts": 13, "gf_cum": 7, "ga_cum": 47, "pos": 13, "note": null}, {"key": "2021/22-18", "season": "2021/22", "round": 18, "opp": "Vips", "venue": "away", "gf": 0, "ga": 3, "res": "L", "games": 17, "pts": 13, "gf_cum": 7, "ga_cum": 50, "pos": 13, "note": null}, {"key": "2021/22-19", "season": "2021/22", "round": 19, "opp": null, "venue": null, "gf": null, "ga": null, "res": null, "games": 17, "pts": 13, "gf_cum": 7, "ga_cum": 50, "pos": 14, "note": null}, {"key": "2021/22-20", "season": "2021/22", "round": 20, "opp": "Madeirinha", "venue": "home", "gf": 0, "ga": 6, "res": "L", "games": 18, "pts": 13, "gf_cum": 7, "ga_cum": 56, "pos": 14, "note": null}, {"key": "2021/22-21", "season": "2021/22", "round": 21, "opp": "Briosa", "venue": "home", "gf": 1, "ga": 5, "res": "L", "games": 19, "pts": 13, "gf_cum": 8, "ga_cum": 61, "pos": 14, "note": null}, {"key": "2021/22-22", "season": "2021/22", "round": 22, "opp": "Purrianos", "venue": "away", "gf": 1, "ga": 2, "res": "L", "games": 20, "pts": 13, "gf_cum": 9, "ga_cum": 63, "pos": 15, "note": null}, {"key": "2021/22-23", "season": "2021/22", "round": 23, "opp": "SD76", "venue": "home", "gf": 1, "ga": 0, "res": "W", "games": 21, "pts": 16, "gf_cum": 10, "ga_cum": 63, "pos": 14, "note": null}, {"key": "2021/22-24", "season": "2021/22", "round": 24, "opp": "Olímpico", "venue": "away", "gf": 0, "ga": 1, "res": "L", "games": 22, "pts": 16, "gf_cum": 10, "ga_cum": 64, "pos": 14, "note": null}, {"key": "2021/22-25", "season": "2021/22", "round": 25, "opp": "Pé Leve", "venue": "home", "gf": 0, "ga": 9, "res": "L", "games": 23, "pts": 16, "gf_cum": 10, "ga_cum": 73, "pos": 14, "note": null}, {"key": "2021/22-26", "season": "2021/22", "round": 26, "opp": "Madeira", "venue": "away", "gf": 1, "ga": 2, "res": "L", "games": 24, "pts": 16, "gf_cum": 11, "ga_cum": 75, "pos": 14, "note": null}, {"key": "2021/22-27", "season": "2021/22", "round": 27, "opp": "Cosmos", "venue": "home", "gf": 0, "ga": 5, "res": "L", "games": 25, "pts": 16, "gf_cum": 11, "ga_cum": 80, "pos": 14, "note": null}, {"key": "2021/22-28", "season": "2021/22", "round": 28, "opp": "AQA", "venue": "away", "gf": 0, "ga": 1, "res": "L", "games": 26, "pts": 16, "gf_cum": 11, "ga_cum": 81, "pos": 14, "note": null}, {"key": "2021/22-29", "season": "2021/22", "round": 29, "opp": "Leões", "venue": "home", "gf": 0, "ga": 1, "res": "L", "games": 27, "pts": 16, "gf_cum": 11, "ga_cum": 82, "pos": 14, "note": null}, {"key": "2021/22-30", "season": "2021/22", "round": 30, "opp": "Milionários", "venue": "away", "gf": 4, "ga": 7, "res": "L", "games": 28, "pts": 16, "gf_cum": 15, "ga_cum": 89, "pos": 15, "note": null}, {"key": "2021/22-31", "season": "2021/22", "round": 31, "opp": "Amigos CDUL", "venue": "home", "gf": 0, "ga": 3, "res": "L", "games": 29, "pts": 16, "gf_cum": 15, "ga_cum": 92, "pos": 15, "note": null}, {"key": "2021/22-32", "season": "2021/22", "round": 32, "opp": "Laranjada", "venue": "away", "gf": 0, "ga": 5, "res": "L", "games": 30, "pts": 16, "gf_cum": 15, "ga_cum": 97, "pos": 15, "note": null}, {"key": "2021/22-33", "season": "2021/22", "round": 33, "opp": "Canarinhos", "venue": "away", "gf": 0, "ga": 4, "res": "L", "games": 31, "pts": 16, "gf_cum": 15, "ga_cum": 101, "pos": 15, "note": null}, {"key": "2021/22-34", "season": "2021/22", "round": 34, "opp": "Tigres", "venue": "home", "gf": 0, "ga": 6, "res": "L", "games": 32, "pts": 16, "gf_cum": 15, "ga_cum": 107, "pos": 15, "note": null}, {"key": "2022/23-01", "season": "2022/23", "round": 1, "opp": "Tigres", "venue": "home", "gf": 2, "ga": 1, "res": "W", "games": 1, "pts": 3, "gf_cum": 2, "ga_cum": 1, "pos": 4, "note": null}, {"key": "2022/23-02", "season": "2022/23", "round": 2, "opp": "Laranjada", "venue": "home", "gf": 3, "ga": 0, "res": "W", "games": 2, "pts": 6, "gf_cum": 5, "ga_cum": 1, "pos": 3, "note": null}, {"key": "2022/23-03", "season": "2022/23", "round": 3, "opp": "Amigos CDUL", "venue": "home", "gf": 1, "ga": 3, "res": "L", "games": 3, "pts": 6, "gf_cum": 6, "ga_cum": 4, "pos": 5, "note": null}, {"key": "2022/23-04", "season": "2022/23", "round": 4, "opp": "Olímpico", "venue": "away", "gf": 0, "ga": 1, "res": "L", "games": 4, "pts": 6, "gf_cum": 6, "ga_cum": 5, "pos": 9, "note": null}, {"key": "2022/23-05", "season": "2022/23", "round": 5, "opp": "Madeira", "venue": "away", "gf": 1, "ga": 4, "res": "L", "games": 5, "pts": 6, "gf_cum": 7, "ga_cum": 9, "pos": 10, "note": null}, {"key": "2022/23-06", "season": "2022/23", "round": 6, "opp": "Canarinhos", "venue": "home", "gf": 2, "ga": 7, "res": "L", "games": 6, "pts": 6, "gf_cum": 9, "ga_cum": 16, "pos": 12, "note": null}, {"key": "2022/23-07", "season": "2022/23", "round": 7, "opp": "Vips", "venue": "away", "gf": 1, "ga": 2, "res": "L", "games": 7, "pts": 6, "gf_cum": 10, "ga_cum": 18, "pos": 13, "note": null}, {"key": "2022/23-08", "season": "2022/23", "round": 8, "opp": "AQA", "venue": "away", "gf": 0, "ga": 1, "res": "L", "games": 8, "pts": 6, "gf_cum": 10, "ga_cum": 19, "pos": 14, "note": null}, {"key": "2022/23-09", "season": "2022/23", "round": 9, "opp": "Pé Leve", "venue": "away", "gf": 0, "ga": 1, "res": "L", "games": 9, "pts": 6, "gf_cum": 10, "ga_cum": 20, "pos": 14, "note": null}, {"key": "2022/23-10", "season": "2022/23", "round": 10, "opp": "SD76", "venue": "home", "gf": 0, "ga": 2, "res": "L", "games": 10, "pts": 6, "gf_cum": 10, "ga_cum": 22, "pos": 14, "note": null}, {"key": "2022/23-11", "season": "2022/23", "round": 11, "opp": "Leões", "venue": "home", "gf": 0, "ga": 0, "res": "D", "games": 11, "pts": 7, "gf_cum": 10, "ga_cum": 22, "pos": 14, "note": null}, {"key": "2022/23-12", "season": "2022/23", "round": 12, "opp": "Milionários", "venue": "away", "gf": 0, "ga": 1, "res": "L", "games": 12, "pts": 7, "gf_cum": 10, "ga_cum": 23, "pos": 14, "note": null}, {"key": "2022/23-13", "season": "2022/23", "round": 13, "opp": "Madeirinha", "venue": "home", "gf": 0, "ga": 3, "res": "L", "games": 13, "pts": 7, "gf_cum": 10, "ga_cum": 26, "pos": 14, "note": null}, {"key": "2022/23-14", "season": "2022/23", "round": 14, "opp": "Purrianos", "venue": "away", "gf": 0, "ga": 5, "res": "L", "games": 14, "pts": 7, "gf_cum": 10, "ga_cum": 31, "pos": 15, "note": null}, {"key": "2022/23-15", "season": "2022/23", "round": 15, "opp": null, "venue": null, "gf": null, "ga": null, "res": null, "games": 14, "pts": 7, "gf_cum": 10, "ga_cum": 31, "pos": 16, "note": null}, {"key": "2022/23-16", "season": "2022/23", "round": 16, "opp": "Cosmos", "venue": "away", "gf": 1, "ga": 4, "res": "L", "games": 15, "pts": 7, "gf_cum": 11, "ga_cum": 35, "pos": 16, "note": null}, {"key": "2022/23-17", "season": "2022/23", "round": 17, "opp": "Briosa", "venue": "home", "gf": 1, "ga": 0, "res": "W", "games": 16, "pts": 10, "gf_cum": 12, "ga_cum": 35, "pos": 13, "note": null}, {"key": "2022/23-18", "season": "2022/23", "round": 18, "opp": "Tigres", "venue": "away", "gf": 1, "ga": 1, "res": "D", "games": 17, "pts": 11, "gf_cum": 13, "ga_cum": 36, "pos": 14, "note": null}, {"key": "2022/23-19", "season": "2022/23", "round": 19, "opp": "Laranjada", "venue": "away", "gf": 0, "ga": 2, "res": "L", "games": 18, "pts": 11, "gf_cum": 13, "ga_cum": 38, "pos": 15, "note": null}, {"key": "2022/23-20", "season": "2022/23", "round": 20, "opp": "Amigos CDUL", "venue": "away", "gf": 3, "ga": 2, "res": "W", "games": 19, "pts": 14, "gf_cum": 16, "ga_cum": 40, "pos": 13, "note": null}, {"key": "2022/23-21", "season": "2022/23", "round": 21, "opp": "Olímpico", "venue": "home", "gf": 0, "ga": 0, "res": "D", "games": 20, "pts": 15, "gf_cum": 16, "ga_cum": 40, "pos": 13, "note": null}, {"key": "2022/23-22", "season": "2022/23", "round": 22, "opp": "Madeira", "venue": "home", "gf": 2, "ga": 2, "res": "D", "games": 21, "pts": 16, "gf_cum": 18, "ga_cum": 42, "pos": 13, "note": null}, {"key": "2022/23-23", "season": "2022/23", "round": 23, "opp": "Canarinhos", "venue": "away", "gf": 1, "ga": 3, "res": "L", "games": 22, "pts": 16, "gf_cum": 19, "ga_cum": 45, "pos": 13, "note": null}, {"key": "2022/23-24", "season": "2022/23", "round": 24, "opp": "Vips", "venue": "home", "gf": 0, "ga": 0, "res": "D", "games": 23, "pts": 17, "gf_cum": 19, "ga_cum": 45, "pos": 13, "note": null}, {"key": "2022/23-25", "season": "2022/23", "round": 25, "opp": "AQA", "venue": "home", "gf": 0, "ga": 6, "res": "L", "games": 24, "pts": 17, "gf_cum": 19, "ga_cum": 51, "pos": 13, "note": null}, {"key": "2022/23-26", "season": "2022/23", "round": 26, "opp": null, "venue": null, "gf": null, "ga": null, "res": null, "games": 24, "pts": 17, "gf_cum": 19, "ga_cum": 51, "pos": 13, "note": "no result on the CIF website"}, {"key": "2022/23-27", "season": "2022/23", "round": 27, "opp": null, "venue": null, "gf": null, "ga": null, "res": null, "games": 26, "pts": 20, "gf_cum": 22, "ga_cum": 54, "pos": 13, "note": "no result on the CIF website"}, {"key": "2022/23-28", "season": "2022/23", "round": 28, "opp": "Leões", "venue": "away", "gf": 0, "ga": 6, "res": "L", "games": 27, "pts": 20, "gf_cum": 22, "ga_cum": 60, "pos": 13, "note": null}, {"key": "2022/23-29", "season": "2022/23", "round": 29, "opp": "Milionários", "venue": "home", "gf": 0, "ga": 1, "res": "L", "games": 28, "pts": 20, "gf_cum": 22, "ga_cum": 61, "pos": 13, "note": null}, {"key": "2022/23-30", "season": "2022/23", "round": 30, "opp": "Madeirinha", "venue": "away", "gf": 0, "ga": 3, "res": "L", "games": 29, "pts": 20, "gf_cum": 22, "ga_cum": 64, "pos": 13, "note": null}, {"key": "2022/23-31", "season": "2022/23", "round": 31, "opp": "Purrianos", "venue": "home", "gf": 1, "ga": 1, "res": "D", "games": 30, "pts": 21, "gf_cum": 23, "ga_cum": 65, "pos": 13, "note": null}, {"key": "2022/23-32", "season": "2022/23", "round": 32, "opp": null, "venue": null, "gf": null, "ga": null, "res": null, "games": 30, "pts": 21, "gf_cum": 23, "ga_cum": 65, "pos": 14, "note": null}, {"key": "2022/23-33", "season": "2022/23", "round": 33, "opp": "Cosmos", "venue": "home", "gf": 1, "ga": 1, "res": "D", "games": 31, "pts": 22, "gf_cum": 24, "ga_cum": 66, "pos": 14, "note": null}, {"key": "2022/23-34", "season": "2022/23", "round": 34, "opp": "Briosa", "venue": "away", "gf": 0, "ga": 0, "res": "D", "games": 32, "pts": 23, "gf_cum": 24, "ga_cum": 66, "pos": 13, "note": null}, {"key": "2023/24-01", "season": "2023/24", "round": 1, "opp": "Canarinhos", "venue": "home", "gf": 0, "ga": 1, "res": "L", "games": 1, "pts": 0, "gf_cum": 0, "ga_cum": 1, "pos": 15, "note": null}, {"key": "2023/24-02", "season": "2023/24", "round": 2, "opp": "Purrianos", "venue": "away", "gf": 2, "ga": 1, "res": "W", "games": 2, "pts": 3, "gf_cum": 2, "ga_cum": 2, "pos": 8, "note": null}, {"key": "2023/24-03", "season": "2023/24", "round": 3, "opp": "Vips", "venue": "home", "gf": 0, "ga": 1, "res": "L", "games": 3, "pts": 3, "gf_cum": 2, "ga_cum": 3, "pos": 12, "note": null}, {"key": "2023/24-04", "season": "2023/24", "round": 4, "opp": "Briosa", "venue": "away", "gf": 1, "ga": 0, "res": "W", "games": 4, "pts": 6, "gf_cum": 3, "ga_cum": 3, "pos": 7, "note": null}, {"key": "2023/24-05", "season": "2023/24", "round": 5, "opp": "Madeirinha", "venue": "home", "gf": 1, "ga": 1, "res": "D", "games": 5, "pts": 7, "gf_cum": 4, "ga_cum": 4, "pos": 10, "note": null}, {"key": "2023/24-06", "season": "2023/24", "round": 6, "opp": "Olímpico", "venue": "away", "gf": 1, "ga": 1, "res": "D", "games": 6, "pts": 8, "gf_cum": 5, "ga_cum": 5, "pos": 9, "note": null}, {"key": "2023/24-07", "season": "2023/24", "round": 7, "opp": "Madeira", "venue": "home", "gf": 0, "ga": 0, "res": "D", "games": 7, "pts": 9, "gf_cum": 5, "ga_cum": 5, "pos": 9, "note": null}, {"key": "2023/24-08", "season": "2023/24", "round": 8, "opp": "Cosmos", "venue": "away", "gf": 1, "ga": 5, "res": "L", "games": 8, "pts": 9, "gf_cum": 6, "ga_cum": 10, "pos": 10, "note": null}, {"key": "2023/24-09", "season": "2023/24", "round": 9, "opp": "AQA", "venue": "home", "gf": 0, "ga": 7, "res": "L", "games": 9, "pts": 9, "gf_cum": 6, "ga_cum": 17, "pos": 12, "note": null}, {"key": "2023/24-10", "season": "2023/24", "round": 10, "opp": "Laranjada", "venue": "away", "gf": 0, "ga": 4, "res": "L", "games": 10, "pts": 9, "gf_cum": 6, "ga_cum": 21, "pos": 14, "note": null}, {"key": "2023/24-11", "season": "2023/24", "round": 11, "opp": "Tigres", "venue": "away", "gf": 1, "ga": 1, "res": "D", "games": 11, "pts": 10, "gf_cum": 7, "ga_cum": 22, "pos": 14, "note": null}, {"key": "2023/24-12", "season": "2023/24", "round": 12, "opp": "Amigos CDUL", "venue": "home", "gf": 1, "ga": 2, "res": "L", "games": 12, "pts": 10, "gf_cum": 8, "ga_cum": 24, "pos": 14, "note": null}, {"key": "2023/24-13", "season": "2023/24", "round": 13, "opp": null, "venue": null, "gf": null, "ga": null, "res": null, "games": 12, "pts": 10, "gf_cum": 8, "ga_cum": 24, "pos": 15, "note": null}, {"key": "2023/24-14", "season": "2023/24", "round": 14, "opp": "Leões", "venue": "home", "gf": 0, "ga": 3, "res": "L", "games": 13, "pts": 10, "gf_cum": 8, "ga_cum": 27, "pos": 16, "note": null}, {"key": "2023/24-15", "season": "2023/24", "round": 15, "opp": "Milionários", "venue": "away", "gf": 6, "ga": 4, "res": "W", "games": 14, "pts": 13, "gf_cum": 14, "ga_cum": 31, "pos": 14, "note": null}, {"key": "2023/24-16", "season": "2023/24", "round": 16, "opp": "SD76", "venue": "away", "gf": 4, "ga": 1, "res": "W", "games": 15, "pts": 16, "gf_cum": 18, "ga_cum": 32, "pos": 13, "note": null}, {"key": "2023/24-17", "season": "2023/24", "round": 17, "opp": "Pé Leve", "venue": "home", "gf": 1, "ga": 3, "res": "L", "games": 16, "pts": 16, "gf_cum": 19, "ga_cum": 35, "pos": 13, "note": null}, {"key": "2023/24-18", "season": "2023/24", "round": 18, "opp": "Canarinhos", "venue": "away", "gf": 0, "ga": 6, "res": "L", "games": 17, "pts": 16, "gf_cum": 19, "ga_cum": 41, "pos": 13, "note": null}, {"key": "2023/24-19", "season": "2023/24", "round": 19, "opp": "Purrianos", "venue": "home", "gf": 0, "ga": 1, "res": "L", "games": 18, "pts": 16, "gf_cum": 19, "ga_cum": 42, "pos": 13, "note": null}, {"key": "2023/24-20", "season": "2023/24", "round": 20, "opp": "Vips", "venue": "away", "gf": 1, "ga": 0, "res": "W", "games": 19, "pts": 19, "gf_cum": 20, "ga_cum": 42, "pos": 12, "note": null}, {"key": "2023/24-21", "season": "2023/24", "round": 21, "opp": "Briosa", "venue": "home", "gf": 0, "ga": 7, "res": "L", "games": 20, "pts": 19, "gf_cum": 20, "ga_cum": 49, "pos": 12, "note": null}, {"key": "2023/24-22", "season": "2023/24", "round": 22, "opp": "Madeirinha", "venue": "away", "gf": 1, "ga": 3, "res": "L", "games": 21, "pts": 19, "gf_cum": 21, "ga_cum": 52, "pos": 12, "note": null}, {"key": "2023/24-23", "season": "2023/24", "round": 23, "opp": "Olímpico", "venue": "home", "gf": 0, "ga": 5, "res": "L", "games": 22, "pts": 19, "gf_cum": 21, "ga_cum": 57, "pos": 13, "note": null}, {"key": "2023/24-24", "season": "2023/24", "round": 24, "opp": "Madeira", "venue": "away", "gf": 0, "ga": 1, "res": "L", "games": 23, "pts": 19, "gf_cum": 21, "ga_cum": 58, "pos": 14, "note": null}, {"key": "2023/24-25", "season": "2023/24", "round": 25, "opp": "Cosmos", "venue": "home", "gf": 0, "ga": 5, "res": "L", "games": 24, "pts": 19, "gf_cum": 21, "ga_cum": 63, "pos": 15, "note": null}, {"key": "2023/24-26", "season": "2023/24", "round": 26, "opp": "AQA", "venue": "away", "gf": 0, "ga": 2, "res": "L", "games": 25, "pts": 19, "gf_cum": 21, "ga_cum": 65, "pos": 15, "note": null}, {"key": "2023/24-27", "season": "2023/24", "round": 27, "opp": "Laranjada", "venue": "home", "gf": 1, "ga": 0, "res": "W", "games": 26, "pts": 22, "gf_cum": 22, "ga_cum": 65, "pos": 12, "note": null}, {"key": "2023/24-28", "season": "2023/24", "round": 28, "opp": "Tigres", "venue": "home", "gf": 2, "ga": 1, "res": "W", "games": 27, "pts": 25, "gf_cum": 24, "ga_cum": 66, "pos": 12, "note": null}, {"key": "2023/24-29", "season": "2023/24", "round": 29, "opp": "Amigos CDUL", "venue": "away", "gf": 3, "ga": 1, "res": "W", "games": 28, "pts": 28, "gf_cum": 27, "ga_cum": 67, "pos": 12, "note": null}, {"key": "2023/24-30", "season": "2023/24", "round": 30, "opp": null, "venue": null, "gf": null, "ga": null, "res": null, "games": 28, "pts": 28, "gf_cum": 27, "ga_cum": 67, "pos": 12, "note": null}, {"key": "2023/24-31", "season": "2023/24", "round": 31, "opp": "Leões", "venue": "away", "gf": 1, "ga": 1, "res": "D", "games": 29, "pts": 29, "gf_cum": 28, "ga_cum": 68, "pos": 12, "note": null}, {"key": "2023/24-32", "season": "2023/24", "round": 32, "opp": "Milionários", "venue": "home", "gf": 0, "ga": 2, "res": "L", "games": 30, "pts": 29, "gf_cum": 28, "ga_cum": 70, "pos": 12, "note": null}, {"key": "2023/24-33", "season": "2023/24", "round": 33, "opp": "SD76", "venue": "home", "gf": 3, "ga": 1, "res": "W", "games": 31, "pts": 32, "gf_cum": 31, "ga_cum": 71, "pos": 12, "note": null}, {"key": "2023/24-34", "season": "2023/24", "round": 34, "opp": "Pé Leve", "venue": "away", "gf": 2, "ga": 1, "res": "W", "games": 32, "pts": 35, "gf_cum": 33, "ga_cum": 72, "pos": 11, "note": null}, {"key": "2024/25-01", "season": "2024/25", "round": 1, "opp": "Purrianos", "venue": "home", "gf": 3, "ga": 1, "res": "W", "games": 1, "pts": 3, "gf_cum": 3, "ga_cum": 1, "pos": 4, "note": null}, {"key": "2024/25-02", "season": "2024/25", "round": 2, "opp": null, "venue": null, "gf": null, "ga": null, "res": null, "games": 1, "pts": 3, "gf_cum": 3, "ga_cum": 1, "pos": 8, "note": null}, {"key": "2024/25-03", "season": "2024/25", "round": 3, "opp": "Milionários", "venue": "away", "gf": 1, "ga": 1, "res": "D", "games": 2, "pts": 4, "gf_cum": 4, "ga_cum": 2, "pos": 8, "note": null}, {"key": "2024/25-04", "season": "2024/25", "round": 4, "opp": "Amigos CDUL", "venue": "away", "gf": 2, "ga": 1, "res": "W", "games": 3, "pts": 7, "gf_cum": 6, "ga_cum": 3, "pos": 7, "note": null}, {"key": "2024/25-05", "season": "2024/25", "round": 5, "opp": "Leões", "venue": "home", "gf": 3, "ga": 3, "res": "D", "games": 4, "pts": 8, "gf_cum": 9, "ga_cum": 6, "pos": 8, "note": null}, {"key": "2024/25-06", "season": "2024/25", "round": 6, "opp": "Pé Leve", "venue": "away", "gf": 1, "ga": 4, "res": "L", "games": 5, "pts": 8, "gf_cum": 10, "ga_cum": 10, "pos": 8, "note": null}, {"key": "2024/25-07", "season": "2024/25", "round": 7, "opp": "Tigres", "venue": "home", "gf": 2, "ga": 0, "res": "W", "games": 6, "pts": 11, "gf_cum": 12, "ga_cum": 10, "pos": 8, "note": null}, {"key": "2024/25-08", "season": "2024/25", "round": 8, "opp": "Cosmos", "venue": "away", "gf": 0, "ga": 5, "res": "L", "games": 7, "pts": 11, "gf_cum": 12, "ga_cum": 15, "pos": 8, "note": null}, {"key": "2024/25-09", "season": "2024/25", "round": 9, "opp": "AQA", "venue": "home", "gf": 0, "ga": 2, "res": "L", "games": 8, "pts": 11, "gf_cum": 12, "ga_cum": 17, "pos": 9, "note": null}, {"key": "2024/25-10", "season": "2024/25", "round": 10, "opp": "Olímpico", "venue": "away", "gf": 1, "ga": 1, "res": "D", "games": 9, "pts": 12, "gf_cum": 13, "ga_cum": 18, "pos": 10, "note": null}, {"key": "2024/25-11", "season": "2024/25", "round": 11, "opp": "Canarinhos", "venue": "home", "gf": 1, "ga": 1, "res": "D", "games": 10, "pts": 13, "gf_cum": 14, "ga_cum": 19, "pos": 10, "note": null}, {"key": "2024/25-12", "season": "2024/25", "round": 12, "opp": "SD76", "venue": "away", "gf": 0, "ga": 1, "res": "L", "games": 11, "pts": 13, "gf_cum": 14, "ga_cum": 20, "pos": 11, "note": null}, {"key": "2024/25-13", "season": "2024/25", "round": 13, "opp": "Vips", "venue": "home", "gf": 0, "ga": 3, "res": "L", "games": 12, "pts": 13, "gf_cum": 14, "ga_cum": 23, "pos": 11, "note": null}, {"key": "2024/25-14", "season": "2024/25", "round": 14, "opp": "Madeira", "venue": "away", "gf": 0, "ga": 2, "res": "L", "games": 13, "pts": 13, "gf_cum": 14, "ga_cum": 25, "pos": 11, "note": null}, {"key": "2024/25-15", "season": "2024/25", "round": 15, "opp": "Laranjada", "venue": "home", "gf": 0, "ga": 2, "res": "L", "games": 14, "pts": 13, "gf_cum": 14, "ga_cum": 27, "pos": 12, "note": null}, {"key": "2024/25-16", "season": "2024/25", "round": 16, "opp": "Briosa", "venue": "home", "gf": 0, "ga": 4, "res": "L", "games": 15, "pts": 13, "gf_cum": 14, "ga_cum": 31, "pos": 13, "note": null}, {"key": "2024/25-17", "season": "2024/25", "round": 17, "opp": "Madeirinha", "venue": "away", "gf": 1, "ga": 5, "res": "L", "games": 16, "pts": 13, "gf_cum": 15, "ga_cum": 36, "pos": 13, "note": null}, {"key": "2024/25-18", "season": "2024/25", "round": 18, "opp": "Purrianos", "venue": "away", "gf": 0, "ga": 2, "res": "L", "games": 17, "pts": 13, "gf_cum": 15, "ga_cum": 38, "pos": 13, "note": null}, {"key": "2024/25-19", "season": "2024/25", "round": 19, "opp": null, "venue": null, "gf": null, "ga": null, "res": null, "games": 17, "pts": 13, "gf_cum": 15, "ga_cum": 38, "pos": 13, "note": null}, {"key": "2024/25-20", "season": "2024/25", "round": 20, "opp": "Milionários", "venue": "home", "gf": 0, "ga": 2, "res": "L", "games": 18, "pts": 13, "gf_cum": 15, "ga_cum": 40, "pos": 14, "note": null}, {"key": "2024/25-21", "season": "2024/25", "round": 21, "opp": "Amigos CDUL", "venue": "home", "gf": 0, "ga": 5, "res": "L", "games": 19, "pts": 13, "gf_cum": 15, "ga_cum": 45, "pos": 14, "note": null}, {"key": "2024/25-22", "season": "2024/25", "round": 22, "opp": "Leões", "venue": "away", "gf": 1, "ga": 3, "res": "L", "games": 20, "pts": 13, "gf_cum": 16, "ga_cum": 48, "pos": 14, "note": null}, {"key": "2024/25-23", "season": "2024/25", "round": 23, "opp": "Pé Leve", "venue": "home", "gf": 0, "ga": 2, "res": "L", "games": 21, "pts": 13, "gf_cum": 16, "ga_cum": 50, "pos": 16, "note": null}, {"key": "2024/25-24", "season": "2024/25", "round": 24, "opp": "Tigres", "venue": "away", "gf": 1, "ga": 1, "res": "D", "games": 22, "pts": 14, "gf_cum": 17, "ga_cum": 51, "pos": 13, "note": null}, {"key": "2024/25-25", "season": "2024/25", "round": 25, "opp": "Cosmos", "venue": "home", "gf": 1, "ga": 4, "res": "L", "games": 23, "pts": 14, "gf_cum": 18, "ga_cum": 55, "pos": 15, "note": null}, {"key": "2024/25-26", "season": "2024/25", "round": 26, "opp": "AQA", "venue": "away", "gf": 1, "ga": 0, "res": "W", "games": 24, "pts": 17, "gf_cum": 19, "ga_cum": 55, "pos": 13, "note": null}, {"key": "2024/25-27", "season": "2024/25", "round": 27, "opp": "Olímpico", "venue": "home", "gf": 1, "ga": 1, "res": "D", "games": 25, "pts": 18, "gf_cum": 20, "ga_cum": 56, "pos": 13, "note": null}, {"key": "2024/25-28", "season": "2024/25", "round": 28, "opp": "Canarinhos", "venue": "away", "gf": 1, "ga": 3, "res": "L", "games": 26, "pts": 18, "gf_cum": 21, "ga_cum": 59, "pos": 13, "note": null}, {"key": "2024/25-29", "season": "2024/25", "round": 29, "opp": "SD76", "venue": "home", "gf": 3, "ga": 0, "res": "W", "games": 27, "pts": 21, "gf_cum": 24, "ga_cum": 59, "pos": 13, "note": null}, {"key": "2024/25-30", "season": "2024/25", "round": 30, "opp": "Vips", "venue": "away", "gf": 2, "ga": 0, "res": "W", "games": 28, "pts": 24, "gf_cum": 26, "ga_cum": 59, "pos": 13, "note": null}, {"key": "2024/25-31", "season": "2024/25", "round": 31, "opp": "Madeira", "venue": "home", "gf": 2, "ga": 3, "res": "L", "games": 29, "pts": 24, "gf_cum": 28, "ga_cum": 62, "pos": 13, "note": null}, {"key": "2024/25-32", "season": "2024/25", "round": 32, "opp": "Laranjada", "venue": "away", "gf": 3, "ga": 3, "res": "D", "games": 30, "pts": 25, "gf_cum": 31, "ga_cum": 65, "pos": 13, "note": null}, {"key": "2024/25-33", "season": "2024/25", "round": 33, "opp": "Briosa", "venue": "away", "gf": 1, "ga": 3, "res": "L", "games": 31, "pts": 25, "gf_cum": 32, "ga_cum": 68, "pos": 13, "note": null}, {"key": "2024/25-34", "season": "2024/25", "round": 34, "opp": "Madeirinha", "venue": "home", "gf": 2, "ga": 3, "res": "L", "games": 32, "pts": 25, "gf_cum": 34, "ga_cum": 71, "pos": 13, "note": null}, {"key": "2025/26-01", "season": "2025/26", "round": 1, "opp": "Madeira", "venue": "home", "gf": 0, "ga": 6, "res": "L", "games": 1, "pts": 0, "gf_cum": 0, "ga_cum": 6, "pos": 17, "note": null}, {"key": "2025/26-02", "season": "2025/26", "round": 2, "opp": "Canarinhos", "venue": "away", "gf": 1, "ga": 1, "res": "D", "games": 2, "pts": 1, "gf_cum": 1, "ga_cum": 7, "pos": 14, "note": null}, {"key": "2025/26-03", "season": "2025/26", "round": 3, "opp": "Purrianos", "venue": "away", "gf": 1, "ga": 0, "res": "W", "games": 3, "pts": 4, "gf_cum": 2, "ga_cum": 7, "pos": 10, "note": null}, {"key": "2025/26-04", "season": "2025/26", "round": 4, "opp": "Briosa", "venue": "home", "gf": 3, "ga": 2, "res": "W", "games": 4, "pts": 7, "gf_cum": 5, "ga_cum": 9, "pos": 6, "note": null}, {"key": "2025/26-05", "season": "2025/26", "round": 5, "opp": "Vips", "venue": "home", "gf": 1, "ga": 0, "res": "W", "games": 5, "pts": 10, "gf_cum": 6, "ga_cum": 9, "pos": 4, "note": null}, {"key": "2025/26-06", "season": "2025/26", "round": 6, "opp": "Laranjada", "venue": "away", "gf": 0, "ga": 1, "res": "L", "games": 6, "pts": 10, "gf_cum": 6, "ga_cum": 10, "pos": 8, "note": null}, {"key": "2025/26-07", "season": "2025/26", "round": 7, "opp": "Tigres", "venue": "away", "gf": 1, "ga": 1, "res": "D", "games": 7, "pts": 11, "gf_cum": 7, "ga_cum": 11, "pos": 9, "note": null}, {"key": "2025/26-08", "season": "2025/26", "round": 8, "opp": "Pé Leve", "venue": "home", "gf": 1, "ga": 2, "res": "L", "games": 8, "pts": 11, "gf_cum": 8, "ga_cum": 13, "pos": 10, "note": null}, {"key": "2025/26-09", "season": "2025/26", "round": 9, "opp": "Leões", "venue": "away", "gf": 1, "ga": 3, "res": "L", "games": 9, "pts": 11, "gf_cum": 9, "ga_cum": 16, "pos": 10, "note": null}, {"key": "2025/26-10", "season": "2025/26", "round": 10, "opp": "AQA", "venue": "home", "gf": 1, "ga": 2, "res": "L", "games": 10, "pts": 11, "gf_cum": 10, "ga_cum": 18, "pos": 11, "note": null}, {"key": "2025/26-11", "season": "2025/26", "round": 11, "opp": "Cosmos", "venue": "away", "gf": 0, "ga": 7, "res": "L", "games": 11, "pts": 11, "gf_cum": 10, "ga_cum": 25, "pos": 12, "note": null}, {"key": "2025/26-12", "season": "2025/26", "round": 12, "opp": null, "venue": null, "gf": null, "ga": null, "res": null, "games": 11, "pts": 11, "gf_cum": 10, "ga_cum": 25, "pos": 12, "note": null}, {"key": "2025/26-13", "season": "2025/26", "round": 13, "opp": "Olímpico", "venue": "away", "gf": 0, "ga": 3, "res": "L", "games": 12, "pts": 11, "gf_cum": 10, "ga_cum": 28, "pos": 13, "note": null}, {"key": "2025/26-14", "season": "2025/26", "round": 14, "opp": "Milionários", "venue": "home", "gf": 1, "ga": 0, "res": "W", "games": 13, "pts": 14, "gf_cum": 11, "ga_cum": 28, "pos": 11, "note": null}, {"key": "2025/26-15", "season": "2025/26", "round": 15, "opp": "SD76", "venue": "home", "gf": 2, "ga": 0, "res": "W", "games": 14, "pts": 17, "gf_cum": 13, "ga_cum": 28, "pos": 11, "note": null}, {"key": "2025/26-16", "season": "2025/26", "round": 16, "opp": "Amigos CDUL", "venue": "away", "gf": 0, "ga": 2, "res": "L", "games": 15, "pts": 17, "gf_cum": 13, "ga_cum": 30, "pos": 11, "note": null}, {"key": "2025/26-17", "season": "2025/26", "round": 17, "opp": "Madeirinha", "venue": "home", "gf": 0, "ga": 3, "res": "L", "games": 16, "pts": 17, "gf_cum": 13, "ga_cum": 33, "pos": 11, "note": null}, {"key": "2025/26-18", "season": "2025/26", "round": 18, "opp": "Madeira", "venue": "away", "gf": 2, "ga": 1, "res": "W", "games": 17, "pts": 20, "gf_cum": 15, "ga_cum": 34, "pos": 11, "note": null}, {"key": "2025/26-19", "season": "2025/26", "round": 19, "opp": "Canarinhos", "venue": "home", "gf": 2, "ga": 3, "res": "L", "games": 18, "pts": 20, "gf_cum": 17, "ga_cum": 37, "pos": 11, "note": null}, {"key": "2025/26-20", "season": "2025/26", "round": 20, "opp": "Purrianos", "venue": "home", "gf": 0, "ga": 3, "res": "L", "games": 19, "pts": 20, "gf_cum": 17, "ga_cum": 40, "pos": 11, "note": null}, {"key": "2025/26-21", "season": "2025/26", "round": 21, "opp": "Briosa", "venue": "away", "gf": 3, "ga": 3, "res": "D", "games": 20, "pts": 21, "gf_cum": 20, "ga_cum": 43, "pos": 11, "note": null}, {"key": "2025/26-22", "season": "2025/26", "round": 22, "opp": "Vips", "venue": "away", "gf": 0, "ga": 1, "res": "L", "games": 21, "pts": 21, "gf_cum": 20, "ga_cum": 44, "pos": 11, "note": null}, {"key": "2025/26-23", "season": "2025/26", "round": 23, "opp": "Laranjada", "venue": "home", "gf": 2, "ga": 2, "res": "D", "games": 22, "pts": 22, "gf_cum": 22, "ga_cum": 46, "pos": 12, "note": null}, {"key": "2025/26-24", "season": "2025/26", "round": 24, "opp": "Tigres", "venue": "home", "gf": 3, "ga": 0, "res": "W", "games": 23, "pts": 25, "gf_cum": 25, "ga_cum": 46, "pos": 11, "note": null}, {"key": "2025/26-25", "season": "2025/26", "round": 25, "opp": "Pé Leve", "venue": "away", "gf": 0, "ga": 2, "res": "L", "games": 24, "pts": 25, "gf_cum": 25, "ga_cum": 48, "pos": 11, "note": null}, {"key": "2025/26-26", "season": "2025/26", "round": 26, "opp": "Leões", "venue": "home", "gf": 1, "ga": 2, "res": "L", "games": 25, "pts": 25, "gf_cum": 26, "ga_cum": 50, "pos": 11, "note": null}, {"key": "2025/26-27", "season": "2025/26", "round": 27, "opp": "AQA", "venue": "away", "gf": 1, "ga": 3, "res": "L", "games": 26, "pts": 25, "gf_cum": 27, "ga_cum": 53, "pos": 11, "note": null}, {"key": "2025/26-28", "season": "2025/26", "round": 28, "opp": "Cosmos", "venue": "home", "gf": 0, "ga": 4, "res": "L", "games": 27, "pts": 25, "gf_cum": 27, "ga_cum": 57, "pos": 12, "note": null}, {"key": "2025/26-29", "season": "2025/26", "round": 29, "opp": null, "venue": null, "gf": null, "ga": null, "res": null, "games": 27, "pts": 25, "gf_cum": 27, "ga_cum": 57, "pos": 13, "note": null}, {"key": "2025/26-30", "season": "2025/26", "round": 30, "opp": "Olímpico", "venue": "home", "gf": 1, "ga": 1, "res": "D", "games": 28, "pts": 26, "gf_cum": 28, "ga_cum": 58, "pos": 12, "note": null}, {"key": "2025/26-31", "season": "2025/26", "round": 31, "opp": "Milionários", "venue": "away", "gf": 1, "ga": 2, "res": "L", "games": 29, "pts": 26, "gf_cum": 29, "ga_cum": 60, "pos": 13, "note": null}, {"key": "2025/26-32", "season": "2025/26", "round": 32, "opp": "SD76", "venue": "away", "gf": 5, "ga": 0, "res": "W", "games": 30, "pts": 29, "gf_cum": 34, "ga_cum": 60, "pos": 11, "note": null}, {"key": "2025/26-33", "season": "2025/26", "round": 33, "opp": "Amigos CDUL", "venue": "home", "gf": 1, "ga": 5, "res": "L", "games": 31, "pts": 29, "gf_cum": 35, "ga_cum": 65, "pos": 11, "note": null}, {"key": "2025/26-34", "season": "2025/26", "round": 34, "opp": "Madeirinha", "venue": "away", "gf": 0, "ga": 1, "res": "L", "games": 32, "pts": 29, "gf_cum": 35, "ga_cum": 66, "pos": 11, "note": null}, {"key": "2026/27-01", "season": "2026/27", "round": 1, "opp": "Olímpico", "venue": "home", "gf": 1, "ga": 0, "res": "W", "games": 1, "pts": 3, "gf_cum": 1, "ga_cum": 0, "pos": 8, "note": null}, {"key": "2026/27-02", "season": "2026/27", "round": 2, "opp": "Madeira", "venue": "home", "gf": 2, "ga": 2, "res": "D", "games": 2, "pts": 4, "gf_cum": 3, "ga_cum": 2, "pos": 7, "note": null}, {"key": "2026/27-03", "season": "2026/27", "round": 3, "opp": "Canarinhos", "venue": "away", "gf": 1, "ga": 3, "res": "L", "games": 3, "pts": 4, "gf_cum": 4, "ga_cum": 5, "pos": 9, "note": null}, {"key": "2026/27-04", "season": "2026/27", "round": 4, "opp": "Milionários", "venue": "home", "gf": 0, "ga": 0, "res": "D", "games": 4, "pts": 5, "gf_cum": 4, "ga_cum": 5, "pos": 8, "note": null}, {"key": "2026/27-05", "season": "2026/27", "round": 5, "opp": "Briosa", "venue": "home", "gf": 2, "ga": 3, "res": "L", "games": 5, "pts": 5, "gf_cum": 6, "ga_cum": 8, "pos": 12, "note": null}, {"key": "2026/27-06", "season": "2026/27", "round": 6, "opp": "SD76", "venue": "away", "gf": 1, "ga": 0, "res": "W", "games": 6, "pts": 8, "gf_cum": 7, "ga_cum": 8, "pos": 8, "note": null}, {"key": "2026/27-07", "season": "2026/27", "round": 7, "opp": "Cosmos", "venue": "home", "gf": 0, "ga": 3, "res": "L", "games": 7, "pts": 8, "gf_cum": 7, "ga_cum": 11, "pos": 10, "note": null}, {"key": "2026/27-08", "season": "2026/27", "round": 8, "opp": "Pé Leve", "venue": "away", "gf": 1, "ga": 1, "res": "D", "games": 8, "pts": 9, "gf_cum": 8, "ga_cum": 12, "pos": 11, "note": null}, {"key": "2026/27-09", "season": "2026/27", "round": 9, "opp": "Leões", "venue": "home", "gf": 2, "ga": 1, "res": "W", "games": 9, "pts": 12, "gf_cum": 10, "ga_cum": 13, "pos": 8, "note": null}, {"key": "2026/27-10", "season": "2026/27", "round": 10, "opp": "AQA", "venue": "away", "gf": 4, "ga": 2, "res": "W", "games": 10, "pts": 15, "gf_cum": 14, "ga_cum": 15, "pos": 7, "note": null}, {"key": "2026/27-11", "season": "2026/27", "round": 11, "opp": "Tigres", "venue": "home", "gf": 4, "ga": 1, "res": "W", "games": 11, "pts": 18, "gf_cum": 18, "ga_cum": 16, "pos": 6, "note": null}, {"key": "2026/27-12", "season": "2026/27", "round": 12, "opp": "Vips", "venue": "away", "gf": 1, "ga": 1, "res": "D", "games": 12, "pts": 19, "gf_cum": 19, "ga_cum": 17, "pos": 7, "note": null}, {"key": "2026/27-13", "season": "2026/27", "round": 13, "opp": "Amigos CDUL", "venue": "away", "gf": 1, "ga": 1, "res": "D", "games": 13, "pts": 20, "gf_cum": 20, "ga_cum": 18, "pos": 8, "note": null}], "fixtures": [{"round": 14, "date": "2026-12-19", "opp": "VDR", "venue": "home"}, {"round": 15, "date": "2027-01-09", "opp": "Purrianos", "venue": "away"}, {"round": 16, "date": "2027-01-16", "opp": "Madeirinha", "venue": "home"}, {"round": 17, "date": "2027-01-23", "opp": "Laranjada", "venue": "home"}, {"round": 18, "date": "2027-02-07", "opp": "Olímpico", "venue": "away"}, {"round": 19, "date": "2027-02-13", "opp": "Madeira", "venue": "away"}, {"round": 20, "date": "2027-02-19", "opp": "Canarinhos", "venue": "home"}, {"round": 21, "date": "2027-02-27", "opp": "Milionários", "venue": "away"}, {"round": 22, "date": "2027-03-06", "opp": "Briosa", "venue": "away"}, {"round": 23, "date": "2027-03-12", "opp": "SD76", "venue": "home"}, {"round": 24, "date": "2027-03-20", "opp": "Cosmos", "venue": "away"}, {"round": 25, "date": "2027-04-03", "opp": "Pé Leve", "venue": "home"}, {"round": 26, "date": "2027-04-10", "opp": "Leões", "venue": "away"}, {"round": 27, "date": "2027-04-17", "opp": "AQA", "venue": "home"}, {"round": 28, "date": "2027-04-24", "opp": "Tigres", "venue": "away"}, {"round": 29, "date": "2027-05-09", "opp": "Vips", "venue": "home"}, {"round": 30, "date": "2027-05-16", "opp": "Amigos CDUL", "venue": "home"}, {"round": 31, "date": "2027-05-22", "opp": "VDR", "venue": "away"}, {"round": 32, "date": "2027-05-29", "opp": "Purrianos", "venue": "home"}, {"round": 33, "date": "2027-06-05", "opp": "Madeirinha", "venue": "away"}, {"round": 34, "date": "2027-06-12", "opp": "Laranjada", "venue": "away"}], "standings": [{"pos": 1, "team": "Leões", "games": 13, "pts": 36, "w": 12, "d": 0, "l": 1, "gf": 42, "ga": 7, "gd": 35}, {"pos": 2, "team": "Cosmos", "games": 13, "pts": 28, "w": 9, "d": 1, "l": 3, "gf": 44, "ga": 16, "gd": 28}, {"pos": 3, "team": "Madeira", "games": 13, "pts": 27, "w": 8, "d": 3, "l": 2, "gf": 40, "ga": 16, "gd": 24}, {"pos": 4, "team": "AQA", "games": 13, "pts": 26, "w": 8, "d": 2, "l": 3, "gf": 34, "ga": 24, "gd": 10}, {"pos": 5, "team": "Amigos CDUL", "games": 13, "pts": 22, "w": 6, "d": 4, "l": 3, "gf": 26, "ga": 20, "gd": 6}, {"pos": 6, "team": "Madeirinha", "games": 12, "pts": 22, "w": 7, "d": 1, "l": 4, "gf": 22, "ga": 17, "gd": 5}, {"pos": 7, "team": "Pé Leve", "games": 13, "pts": 21, "w": 6, "d": 3, "l": 4, "gf": 20, "ga": 19, "gd": 1}, {"pos": 8, "team": "Incríveis", "games": 13, "pts": 20, "w": 5, "d": 5, "l": 3, "gf": 20, "ga": 18, "gd": 2}, {"pos": 9, "team": "Briosa", "games": 13, "pts": 19, "w": 6, "d": 1, "l": 6, "gf": 21, "ga": 26, "gd": -5}, {"pos": 10, "team": "Vips", "games": 13, "pts": 18, "w": 5, "d": 3, "l": 5, "gf": 34, "ga": 22, "gd": 12}, {"pos": 11, "team": "Canarinhos", "games": 12, "pts": 18, "w": 6, "d": 0, "l": 6, "gf": 23, "ga": 24, "gd": -1}, {"pos": 12, "team": "Olímpico", "games": 13, "pts": 14, "w": 4, "d": 2, "l": 7, "gf": 20, "ga": 24, "gd": -4}, {"pos": 13, "team": "Laranjada", "games": 13, "pts": 14, "w": 4, "d": 2, "l": 7, "gf": 23, "ga": 39, "gd": -16}, {"pos": 14, "team": "Milionários", "games": 13, "pts": 11, "w": 3, "d": 2, "l": 8, "gf": 20, "ga": 29, "gd": -9}, {"pos": 15, "team": "Tigres", "games": 13, "pts": 10, "w": 3, "d": 1, "l": 9, "gf": 10, "ga": 36, "gd": -26}, {"pos": 16, "team": "VDR", "games": 12, "pts": 9, "w": 2, "d": 3, "l": 7, "gf": 13, "ga": 35, "gd": -22}, {"pos": 17, "team": "Purrianos", "games": 12, "pts": 7, "w": 2, "d": 1, "l": 9, "gf": 14, "ga": 37, "gd": -23}, {"pos": 18, "team": "SD76", "games": 13, "pts": 6, "w": 2, "d": 0, "l": 11, "gf": 15, "ga": 32, "gd": -17}]}, calcs = {}, cache = {}, draws = {}, watchers = [];
+  function run(name){ document.querySelectorAll('[data-draw="' + name + '"]').forEach(function(el){ try { draws[name](el); } catch (e) { console.error(name, e); } }); }
+  var dash = window.dash = {
+    colors: ['var(--c0)', 'var(--c1)', 'var(--c2)', 'var(--c3)'],
+    data: function(id){
+      if (calcs[id]) {
+        if (!(id in cache)) { try { cache[id] = calcs[id].fn.apply(null, calcs[id].inputs.map(function(i){ return dash.data(i).data; })); } catch (e) { console.error(id, e); return {status: 'error', data: null}; } }
+        return {status: 'ok', data: cache[id]};
+      }
+      if (RAW[id]) return {status: 'ok', data: RAW[id], columns: Object.keys(RAW[id][0] || {})};
+      return {status: 'missing', data: []};
+    },
+    calc: function(id, def){ calcs[id] = def; }, loader: function(){},
+    draw: function(name, fn){ if (fn) draws[name] = fn; else run(name); },
+    onData: function(fn){ watchers.push(fn); try { fn(); } catch (e) { console.error(e); } },
+    params: function(){ return {}; }, setParams: function(){}, resetParams: function(){}, setLink: function(){}, refresh: function(){},
+    renderAll: function(){ watchers.forEach(function(f){ try { f(); } catch (e) { console.error(e); } }); Object.keys(draws).forEach(run); }
+  };
+})();
+</script>
+<script>(function(){
+
+  const num = (v) => (v === null || v === undefined || v === '' ? null : +v);
+  const fmtInt = (v) => (v === null || Number.isNaN(+v) ? '—' : (+v).toLocaleString('en-GB', { maximumFractionDigits: 0 }).replace('-', '−'));
+  const fmtDec = (v) => (v === null || Number.isNaN(+v) ? '—' : (+v).toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).replace('-', '−'));
+  const fmtSigned = (v, dec) => (v === null || Number.isNaN(+v) ? '—' : (+v > 0 ? '+' : '') + (dec ? fmtDec(v) : fmtInt(v)));
+  const round2 = (v) => Math.round(v * 100) / 100;
+  const ord = (n) => { const t = ['th', 'st', 'nd', 'rd']; const v = n % 100; return n + (t[(v - 20) % 10] || t[v] || t[0]); };
+  const TOTAL_ROUNDS = 34;
+  const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const RES_WORD = { 'W': 'win', 'D': 'draw', 'L': 'loss' };
+  const RES_CLASS = { 'W': 'w', 'D': 'd', 'L': 'l' };
+  const RES_COLOR = { 'W': 'var(--color-ok)', 'D': 'var(--color-fg-muted)', 'L': 'var(--color-bad)' };
+  const color = (i) => dash.colors[i] || dash.colors[0];
+
+  // ---------- values worked out from the files ----------
+  dash.calc('stage', {
+    inputs: ['seasons', 'rounds'],
+    title: 'Seasons at the same stage',
+    description: 'Each season after the same number of games as played so far in the current one. Best previous season: the one with the most points at the end.',
+    fn: (seasons, rounds) => {
+      const current = seasons.find((s) => s.status === 'ongoing') || seasons[seasons.length - 1];
+      if (!current) return [];
+      const games = +current.games;
+      const best = seasons.filter((s) => s !== current).reduce((a, b) => (!a || +b.pts > +a.pts ? b : a), null);
+      return seasons.map((s) => {
+        const played = rounds.filter((r) => r.season === s.season && r.res && +r.games <= games);
+        const last = played[played.length - 1];
+        if (!last) return null;
+        const count = (res) => played.filter((r) => r.res === res).length;
+        return {
+          season: s.season,
+          role: s === current ? 'current' : s === best ? 'best previous' : 'previous',
+          games: +last.games, pts: +last.pts, w: count('W'), d: count('D'), l: count('L'),
+          gf: +last.gf_cum, ga: +last.ga_cum, gd: +last.gf_cum - +last.ga_cum, pos: +last.pos,
+          ppg: Math.round((+last.pts / +last.games) * 100) / 100,
+          final_pts: s === current ? null : +s.pts, final_place: s === current ? null : +s.place,
+        };
+      }).filter(Boolean);
+    },
+  });
+
+  dash.calc('versus', {
+    inputs: ['stage', 'seasons'],
+    title: 'Current season vs the best previous one',
+    description: 'Figures for the current season and the best previous one after the same number of games, the difference between them and the best season\'s full-season total.',
+    fn: (stage, seasons) => {
+      const current = stage.find((s) => s.role === 'current');
+      const best = stage.find((s) => s.role === 'best previous');
+      const final = best && seasons.find((s) => s.season === best.season);
+      if (!current || !best || !final) return [];
+      const row = (metric, field, finalField, higherIsBetter) => {
+        const diff = Math.round((current[field] - best[field]) * 100) / 100;
+        return { metric, current: current[field], best: best[field], diff, best_final: +final[finalField], tone: diff === 0 ? 0 : (diff > 0) === higherIsBetter ? 1 : -1 };
+      };
+      return [
+        row('Points', 'pts', 'pts', true),
+        row('League position', 'pos', 'place', false),
+        row('Wins', 'w', 'w', true),
+        row('Draws', 'd', 'd', true),
+        row('Losses', 'l', 'l', false),
+        row('Goals scored', 'gf', 'gf', true),
+        row('Goals conceded', 'ga', 'ga', false),
+        row('Goal difference', 'gd', 'gd', true),
+        row('Points per game', 'ppg', 'ppg', true),
+      ];
+    },
+  });
+
+  dash.calc('headline', {
+    inputs: ['seasons', 'stage'],
+    title: 'Headline figures for the current season',
+    description: 'Official figures for the current season, the comparison with the best previous season, and pace: points per game multiplied by the number of games in the season.',
+    fn: (seasons, stage) => {
+      const current = seasons.find((s) => s.status === 'ongoing') || seasons[seasons.length - 1];
+      const bestStage = stage.find((s) => s.role === 'best previous');
+      const best = bestStage && seasons.find((s) => s.season === bestStage.season);
+      if (!current || !best) return [];
+      const seasonGames = (+current.teams - 1) * 2;
+      return [{
+        season: current.season, place: +current.place, teams: +current.teams, games: +current.games,
+        pts: +current.pts, ppg: +current.ppg, gf: +current.gf, ga: +current.ga, gd: +current.gd,
+        best_season: best.season, best_stage_pts: bestStage.pts, delta_pts: +current.pts - bestStage.pts,
+        best_ppg: +best.ppg, best_final_pts: +best.pts, best_final_place: +best.place,
+        season_games: seasonGames, pace: Math.round((+current.pts / +current.games) * seasonGames),
+      }];
+    },
+  });
+
+  dash.calc('rivals', {
+    inputs: ['rounds'],
+    title: 'Head-to-head record',
+    description: 'Every match Incríveis played against each team over six seasons; points per game: 3 for a win, 1 for a draw.',
+    fn: (rounds) => {
+      const byOpp = new Map();
+      rounds.filter((r) => r.res).forEach((r) => {
+        const o = byOpp.get(r.opp) || { opp: r.opp, games: 0, w: 0, d: 0, l: 0, gf: 0, ga: 0 };
+        o.games += 1; o.gf += +r.gf; o.ga += +r.ga;
+        if (r.res === 'W') o.w += 1; else if (r.res === 'D') o.d += 1; else o.l += 1;
+        byOpp.set(r.opp, o);
+      });
+      return [...byOpp.values()]
+        .map((o) => ({ ...o, ppg: Math.round(((o.w * 3 + o.d) / o.games) * 100) / 100 }))
+        .sort((a, b) => b.ppg - a.ppg || (b.gf - b.ga) - (a.gf - a.ga) || a.opp.localeCompare(b.opp));
+    },
+  });
+
+  dash.calc('upcoming', {
+    inputs: ['fixtures', 'rivals', 'standings'],
+    title: 'Upcoming matches with head-to-head record',
+    description: 'Fixtures for the published matchdays still to be played, the opponent\'s current position and the record of past meetings.',
+    fn: (fixtures, rivals, standings) => fixtures.map((f) => {
+      const h = rivals.find((r) => r.opp === f.opp) || { games: 0, w: 0, d: 0, l: 0, gf: 0, ga: 0 };
+      const t = standings.find((s) => s.team === f.opp);
+      return { round: +f.round, date: f.date, opp: f.opp, venue: f.venue, opp_pos: t ? +t.pos : null, games: h.games, w: h.w, d: h.d, l: h.l, gf: h.gf, ga: h.ga };
+    }),
+  });
+
+  // ---------- helpers ----------
+  const statusOf = (...ids) => {
+    const all = ids.map((id) => dash.data(id).status);
+    if (all.every((s) => s === 'ok')) return 'ok';
+    if (all.includes('loading')) return 'loading';
+    if (all.includes('error') || all.includes('missing')) return 'error';
+    return 'wait';
+  };
+  const message = (text) => { const p = document.createElement('p'); p.className = 'inc-msg'; p.textContent = text; return p; };
+  // true when the drawing has to stop: puts the placeholder (or a failure note) back
+  const hold = (el, status, isTable) => {
+    el.classList.toggle('dash-skeleton', status === 'loading');
+    if (status === 'ok') return false;
+    if (isTable) {
+      el.replaceChildren();
+      if (status === 'error') { const tr = el.insertRow(); const td = tr.insertCell(); td.colSpan = 20; td.className = 'inc-l inc-muted'; td.textContent = 'The data for this table could not be loaded.'; }
+    } else if (status === 'error') el.replaceChildren(message('The data for this block could not be loaded.'));
+    else el.replaceChildren('—');
+    return true;
+  };
+  const roundRows = () => dash.data('rounds').data.map((r) => ({
+    ...r, round: +r.round, gf: num(r.gf), ga: num(r.ga), games: +r.games, pts: +r.pts, gf_cum: +r.gf_cum, ga_cum: +r.ga_cum, pos: +r.pos,
+  }));
+  const shortSeason = (s) => String(s).slice(2);
+  const widthOf = (el) => Math.max(260, Math.floor(el.clientWidth || 600));
+
+  let pickedSeason = null;
+  const selectedSeason = () => {
+    const seasons = dash.data('seasons').data;
+    if (pickedSeason && seasons.some((s) => s.season === pickedSeason)) return pickedSeason;
+    const current = seasons.find((s) => s.status === 'ongoing') || seasons[seasons.length - 1];
+    return current ? current.season : null;
+  };
+
+  const makeSvg = (W, H, label) => d3.create('svg').attr('class', 'inc-svg').attr('width', W).attr('height', H)
+    .attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', label);
+  const xTicks = (W) => (W < 430 ? [1, 10, 20, 30, 34] : [1, 5, 10, 15, 20, 25, 30, 34]);
+  const drawAxes = (svg, x, y, W, H, m, yTicks, yFmt) => {
+    const g = svg.append('g');
+    g.selectAll('line.h').data(yTicks).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (d) => y(d)).attr('y2', (d) => y(d))
+      .style('stroke', 'var(--cds-chart-grid)').style('stroke-width', 1);
+    g.selectAll('text.y').data(yTicks).join('text').attr('x', m.l - 6).attr('y', (d) => y(d)).attr('dy', '0.32em').attr('text-anchor', 'end').text((d) => (yFmt ? yFmt(d) : d));
+    g.selectAll('text.x').data(xTicks(W)).join('text').attr('x', (d) => x(d)).attr('y', H - m.b + 16).attr('text-anchor', 'middle').text((d) => d);
+    g.append('text').attr('x', W - m.r).attr('y', H - 2).attr('text-anchor', 'end').text('matchday');
+  };
+  const tipRow = (swatch, label, value) => {
+    const row = document.createElement('div'); row.className = 'inc-tip-row';
+    if (swatch) { const s = document.createElement('span'); s.className = 'inc-swatch'; s.style.background = swatch; row.append(s); }
+    const a = document.createElement('span'); a.textContent = label; row.append(a);
+    const b = document.createElement('span'); b.textContent = value; row.append(b);
+    return row;
+  };
+  // hover by round: a rule, and a tooltip that stays inside the chart's box
+  const addRoundHover = (el, svg, x, W, H, m, fill) => {
+    const tip = document.createElement('div'); tip.className = 'inc-tip'; tip.hidden = true;
+    const rule = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-axis)').style('stroke-width', 1).style('display', 'none');
+    const show = (event) => {
+      const [px] = d3.pointer(event, svg.node());
+      const r = Math.max(1, Math.min(TOTAL_ROUNDS, Math.round(x.invert(px))));
+      tip.replaceChildren();
+      const head = document.createElement('div'); head.className = 'inc-tip-head'; head.textContent = `Matchday ${r}`; tip.append(head);
+      if (fill(r, tip) === false) { tip.hidden = true; rule.style('display', 'none'); return; }
+      rule.attr('x1', x(r)).attr('x2', x(r)).style('display', null);
+      tip.hidden = false;
+      const tw = tip.offsetWidth || 150;
+      const left = x(r) + 12 + tw > W ? Math.max(0, x(r) - 12 - tw) : x(r) + 12;
+      tip.style.left = `${left}px`; tip.style.top = `${m.t}px`;
+    };
+    const hide = () => { tip.hidden = true; rule.style('display', 'none'); };
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', Math.max(0, W - m.l - m.r)).attr('height', Math.max(0, H - m.t - m.b))
+      .style('fill', 'transparent').on('pointermove', show).on('pointerdown', show).on('pointerleave', hide);
+    return tip;
+  };
+
+  // ---------- headline values ----------
+  dash.draw('hv', (el) => {
+    const d = dash.data('headline');
+    if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+    const row = d.status === 'ok' && d.data ? d.data[0] : null;
+    if (!row) { el.textContent = '—'; el.classList.remove('inc-good', 'inc-bad'); return; }
+    const v = row[el.dataset.field];
+    const f = el.dataset.fmt;
+    el.textContent = typeof v !== 'number' ? String(v) : f === 'dec' ? fmtDec(v) : f === 'signed' ? fmtSigned(v) : fmtInt(v);
+    if (el.dataset.tone) { el.classList.toggle('inc-good', v > 0); el.classList.toggle('inc-bad', v < 0); }
+  });
+
+  // past seasons that had more points at this mark than the best season (best = most points at the end)
+  dash.draw('stage-ahead', (el) => {
+    const d = dash.data('stage');
+    if (d.status !== 'ok' || !d.data) { el.replaceChildren('—'); return; }
+    const best = d.data.find((s) => s.role === 'best previous');
+    const ahead = d.data.filter((s) => best && s.role === 'previous' && s.pts > best.pts).sort((a, b) => b.pts - a.pts);
+    if (!ahead.length) { el.replaceChildren('—'); return; }
+    el.replaceChildren();
+    ahead.forEach((s, i) => {
+      const mark = document.createElement('b');
+      mark.dataset.source = 'stage'; mark.dataset.field = 'pts'; mark.dataset.where = `season=${s.season}`;
+      mark.textContent = fmtInt(s.pts);
+      el.append(`${i ? ', ' : ''}${s.season}: `, mark);
+    });
+  });
+
+  // ---------- all seasons on one scale ----------
+  const raceChart = (el, field, opt) => {
+    if (hold(el, statusOf('rounds', 'stage'))) return;
+    const rows = roundRows();
+    const roles = new Map(dash.data('stage').data.map((s) => [s.season, s.role]));
+    const rank = { 'previous': 0, 'best previous': 1, 'current': 2 };
+    const groups = d3.groups(rows, (r) => r.season).map(([season, v]) => ({ season, role: roles.get(season) || 'previous', v }))
+      .sort((a, b) => rank[a.role] - rank[b.role]);
+    const strokeOf = (g) => (g.role === 'current' ? color(0) : g.role === 'best previous' ? color(1) : 'var(--cds-chart-muted)');
+    const W = widthOf(el); const H = 320; const m = { t: 12, r: 74, b: 34, l: 34 };
+    const x = d3.scaleLinear([1, TOTAL_ROUNDS], [m.l, W - m.r]);
+    const top = d3.max(rows, (r) => r[field]);
+    const y = opt.invert ? d3.scaleLinear([1, Math.max(18, top)], [m.t, H - m.b]) : d3.scaleLinear([0, top], [H - m.b, m.t]).nice();
+    const svg = makeSvg(W, H, opt.label);
+    drawAxes(svg, x, y, W, H, m, opt.invert ? [1, 5, 10, 15, 18] : y.ticks(5));
+    const line = d3.line().x((r) => x(r.round)).y((r) => y(r[field]));
+    svg.append('g').selectAll('path').data(groups).join('path').attr('d', (g) => line(g.v)).style('fill', 'none')
+      .style('stroke', strokeOf).style('stroke-width', (g) => (g.role === 'previous' ? 1.5 : 2.5)).style('stroke-linejoin', 'round').style('stroke-linecap', 'round');
+    const ends = groups.map((g) => { const last = g.v[g.v.length - 1]; return { g, last, x: x(last.round), y: y(last[field]) }; });
+    svg.append('g').selectAll('circle').data(ends).join('circle').attr('cx', (e) => e.x).attr('cy', (e) => e.y).attr('r', (e) => (e.g.role === 'previous' ? 2.5 : 3.5)).style('fill', (e) => strokeOf(e.g));
+    // end labels, pushed apart where seasons finish close together
+    const right = ends.filter((e) => e.last.round >= TOTAL_ROUNDS - 1).sort((a, b) => a.y - b.y);
+    right.forEach((e, i) => { e.ly = i && e.y - right[i - 1].ly < 13 ? right[i - 1].ly + 13 : e.y; });
+    const overflow = right.length ? Math.max(0, right[right.length - 1].ly - (H - m.b)) : 0;
+    right.forEach((e) => { e.ly -= overflow; });
+    ends.filter((e) => !right.includes(e)).forEach((e) => { e.ly = e.y - 10; });
+    svg.append('g').selectAll('text').data(ends).join('text').attr('class', 'inc-endlabel')
+      .attr('x', (e) => e.x + 7).attr('y', (e) => e.ly).attr('dy', '0.32em')
+      .style('font-weight', (e) => (e.g.role === 'previous' ? null : 'var(--cds-font-weight-medium)'))
+      .text((e) => `${shortSeason(e.g.season)} · ${e.last[field]}`);
+    const tip = addRoundHover(el, svg, x, W, H, m, (r, box) => {
+      const at = groups.map((g) => ({ g, row: g.v.find((v) => v.round === r) })).filter((a) => a.row);
+      if (!at.length) return false;
+      at.sort((a, b) => (opt.invert ? a.row[field] - b.row[field] : b.row[field] - a.row[field]) || b.g.season.localeCompare(a.g.season));
+      at.forEach((a) => box.append(tipRow(strokeOf(a.g), a.g.season, opt.tip(a.row))));
+      return true;
+    });
+    el.replaceChildren(svg.node(), tip);
+  };
+  dash.draw('race-points', (el) => raceChart(el, 'pts', { label: 'Incríveis cumulative points by matchday, six seasons', tip: (r) => `${r.pts} pts` }));
+  dash.draw('race-places', (el) => raceChart(el, 'pos', { invert: true, label: 'Incríveis league position after each matchday, six seasons', tip: (r) => ord(r.pos) }));
+
+  // ---------- tables ----------
+  const cell = (tr, text, cls) => { const td = tr.insertCell(); td.textContent = text; if (cls) td.className = cls; return td; };
+
+  dash.draw('versus-rows', (body) => {
+    if (hold(body, statusOf('versus'), true)) return;
+    body.replaceChildren();
+    dash.data('versus').data.forEach((r) => {
+      const dec = !Number.isInteger(r.current) || !Number.isInteger(r.best);
+      const f = dec ? fmtDec : fmtInt;
+      const tr = body.insertRow(); tr.dataset.key = r.metric;
+      cell(tr, r.metric, 'inc-l');
+      cell(tr, f(r.current), 'inc-strong');
+      cell(tr, f(r.best));
+      cell(tr, fmtSigned(r.diff, dec), r.tone > 0 ? 'inc-good inc-strong' : r.tone < 0 ? 'inc-bad inc-strong' : 'inc-muted');
+      cell(tr, Number.isInteger(r.best_final) ? fmtInt(r.best_final) : fmtDec(r.best_final), 'inc-muted');
+    });
+  });
+
+  dash.draw('season-rows', (body) => {
+    if (hold(body, statusOf('seasons'), true)) return;
+    body.replaceChildren();
+    [...dash.data('seasons').data].reverse().forEach((s) => {
+      const tr = body.insertRow(); tr.dataset.key = s.season;
+      if (s.status === 'ongoing') tr.className = 'inc-hl';
+      cell(tr, s.season, 'inc-l');
+      cell(tr, fmtInt(s.place), 'inc-strong'); cell(tr, fmtInt(s.teams), 'inc-muted'); cell(tr, fmtInt(s.games));
+      cell(tr, fmtInt(s.w)); cell(tr, fmtInt(s.d)); cell(tr, fmtInt(s.l));
+      cell(tr, fmtInt(s.gf)); cell(tr, fmtInt(s.ga)); cell(tr, fmtSigned(+s.gd));
+      cell(tr, fmtInt(s.pts), 'inc-strong'); cell(tr, fmtDec(s.ppg));
+      cell(tr, s.leader, 'inc-l inc-muted'); cell(tr, fmtInt(s.leader_pts), 'inc-muted');
+    });
+  });
+
+  dash.draw('stage-rows', (body) => {
+    if (hold(body, statusOf('stage'), true)) return;
+    body.replaceChildren();
+    [...dash.data('stage').data].reverse().forEach((s) => {
+      const tr = body.insertRow(); tr.dataset.key = s.season;
+      if (s.role === 'current') tr.className = 'inc-hl';
+      cell(tr, s.season, 'inc-l');
+      cell(tr, fmtInt(s.pos), 'inc-strong'); cell(tr, fmtInt(s.games), 'inc-muted');
+      cell(tr, fmtInt(s.w)); cell(tr, fmtInt(s.d)); cell(tr, fmtInt(s.l));
+      cell(tr, fmtInt(s.gf)); cell(tr, fmtInt(s.ga)); cell(tr, fmtSigned(s.gd));
+      cell(tr, fmtInt(s.pts), 'inc-strong'); cell(tr, fmtDec(s.ppg));
+      cell(tr, fmtInt(s.final_pts), 'inc-muted'); cell(tr, fmtInt(s.final_place), 'inc-muted');
+    });
+  });
+
+  dash.draw('rival-rows', (body) => {
+    if (hold(body, statusOf('rivals'), true)) return;
+    body.replaceChildren();
+    dash.data('rivals').data.forEach((r) => {
+      const tr = body.insertRow(); tr.dataset.key = r.opp;
+      cell(tr, r.opp, 'inc-l');
+      cell(tr, fmtInt(r.games), 'inc-muted'); cell(tr, fmtInt(r.w)); cell(tr, fmtInt(r.d)); cell(tr, fmtInt(r.l));
+      cell(tr, fmtInt(r.gf)); cell(tr, fmtInt(r.ga)); cell(tr, fmtDec(r.ppg), 'inc-strong');
+    });
+  });
+
+  dash.draw('next-rows', (body) => {
+    if (hold(body, statusOf('upcoming'), true)) return;
+    body.replaceChildren();
+    const rows = dash.data('upcoming').data;
+    if (!rows.length) { const tr = body.insertRow(); const td = cell(tr, 'There are no unplayed matches in the calendar yet.', 'inc-l inc-muted'); td.colSpan = 11; return; }
+    rows.forEach((r) => {
+      const tr = body.insertRow(); tr.dataset.key = String(r.round);
+      const [yy, mm, dd] = String(r.date).split('-');
+      cell(tr, fmtInt(r.round));
+      cell(tr, `${+dd} ${MONTHS[+mm - 1]} ${yy}`, 'inc-l');
+      cell(tr, r.opp, 'inc-l inc-strong'); cell(tr, r.venue, 'inc-l inc-muted');
+      cell(tr, r.opp_pos === null ? '—' : fmtInt(r.opp_pos));
+      cell(tr, fmtInt(r.games), 'inc-muted'); cell(tr, fmtInt(r.w)); cell(tr, fmtInt(r.d)); cell(tr, fmtInt(r.l)); cell(tr, fmtInt(r.gf)); cell(tr, fmtInt(r.ga));
+    });
+  });
+
+  // ---------- goals per game by season ----------
+  dash.draw('goals-seasons', (el) => {
+    if (hold(el, statusOf('seasons'))) return;
+    const rows = dash.data('seasons').data.map((s) => ({ season: s.season, games: +s.games, gf: +s.gf, ga: +s.ga, values: [+s.gf_pg, +s.ga_pg] }));
+    const W = widthOf(el); const H = 240; const m = { t: 18, r: 8, b: 26, l: 30 };
+    const x0 = d3.scaleBand(rows.map((r) => r.season), [m.l, W - m.r]).paddingInner(0.22).paddingOuter(0.08);
+    const x1 = d3.scaleBand([0, 1], [0, x0.bandwidth()]).paddingInner(0.14);
+    const y = d3.scaleLinear([0, d3.max(rows, (r) => Math.max(...r.values))], [H - m.b, m.t]).nice();
+    const svg = makeSvg(W, H, 'Incríveis goals scored and conceded per game by season');
+    const g = svg.append('g');
+    g.selectAll('line').data(y.ticks(4)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (d) => y(d)).attr('y2', (d) => y(d)).style('stroke', 'var(--cds-chart-grid)');
+    g.selectAll('text.y').data(y.ticks(4)).join('text').attr('x', m.l - 6).attr('y', (d) => y(d)).attr('dy', '0.32em').attr('text-anchor', 'end').text((d) => d);
+    g.selectAll('text.x').data(rows).join('text').attr('x', (r) => x0(r.season) + x0.bandwidth() / 2).attr('y', H - m.b + 16).attr('text-anchor', 'middle')
+      .text((r) => (W < 430 ? shortSeason(r.season) : r.season));
+    const narrow = x1.bandwidth() < 30;
+    const label = (v) => v.toLocaleString('en-GB', { minimumFractionDigits: 1, maximumFractionDigits: narrow ? 1 : 2 });
+    const tip = document.createElement('div'); tip.className = 'inc-tip'; tip.hidden = true;
+    const groups = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (r) => `translate(${x0(r.season)},0)`);
+    groups.selectAll('rect.bar').data((r) => r.values).join('rect').attr('x', (v, i) => x1(i)).attr('width', x1.bandwidth())
+      .attr('y', (v) => y(v)).attr('height', (v) => y(0) - y(v)).attr('rx', 2).style('fill', (v, i) => color(i));
+    groups.selectAll('text').data((r) => r.values).join('text').attr('class', 'inc-barlabel').attr('x', (v, i) => x1(i) + x1.bandwidth() / 2)
+      .attr('y', (v) => y(v) - 4).attr('text-anchor', 'middle').text(label);
+    const show = (event, r) => {
+      tip.replaceChildren();
+      const head = document.createElement('div'); head.className = 'inc-tip-head'; head.textContent = `${r.season} · games: ${r.games}`; tip.append(head);
+      tip.append(tipRow(color(0), 'scored', `${fmtDec(r.values[0])} per game · total ${r.gf}`));
+      tip.append(tipRow(color(1), 'conceded', `${fmtDec(r.values[1])} per game · total ${r.ga}`));
+      tip.hidden = false;
+      const tw = tip.offsetWidth || 200;
+      tip.style.left = `${Math.max(0, Math.min(W - tw, x0(r.season) + x0.bandwidth() / 2 - tw / 2))}px`; tip.style.top = '0px';
+    };
+    groups.append('rect').attr('x', 0).attr('y', m.t).attr('width', x0.bandwidth()).attr('height', H - m.t - m.b).style('fill', 'transparent')
+      .on('pointermove', show).on('pointerdown', show).on('pointerleave', () => { tip.hidden = true; });
+    el.replaceChildren(svg.node(), tip);
+  });
+
+  // ---------- one season in detail ----------
+  const SEASON_DRAWINGS = ['sv', 'season-points', 'season-goals', 'season-place', 'match-rows'];
+  dash.draw('season-select', (sel) => {
+    const d = dash.data('seasons');
+    const seasons = d.status === 'ok' ? [...d.data].reverse() : [];
+    sel.replaceChildren(...seasons.map((s) => new Option(s.status === 'ongoing' ? `${s.season} (ongoing)` : s.season, s.season)));
+    if (seasons.length) sel.value = selectedSeason();
+    sel.onchange = () => { pickedSeason = sel.value; SEASON_DRAWINGS.forEach((name) => dash.draw(name)); };
+  });
+
+  dash.draw('sv', (el) => {
+    const d = dash.data('seasons');
+    const season = d.status === 'ok' ? selectedSeason() : null;
+    const row = season && d.data.find((s) => s.season === season);
+    if (!row) { el.replaceChildren('—'); return; }
+    const field = el.dataset.f;
+    const mark = document.createElement('span');
+    mark.dataset.source = 'seasons'; mark.dataset.field = field; mark.dataset.where = `season=${season}`;
+    mark.textContent = field === 'tournament' ? row[field] : fmtInt(row[field]);
+    el.replaceChildren(mark);
+  });
+
+  const seasonRows = () => { const season = selectedSeason(); return roundRows().filter((r) => r.season === season); };
+  const matchLine = (r) => (r.res ? `${r.opp}, ${r.venue}: ${r.gf}:${r.ga} (${RES_WORD[r.res]})` : r.note ? r.note : 'the team had a bye');
+
+  dash.draw('season-points', (el) => {
+    if (hold(el, statusOf('rounds', 'seasons'))) return;
+    const rows = seasonRows();
+    const W = widthOf(el); const H = 240; const m = { t: 12, r: 12, b: 34, l: 30 };
+    const x = d3.scaleLinear([1, TOTAL_ROUNDS], [m.l + 8, W - m.r - 8]);
+    const y = d3.scaleLinear([0, Math.max(10, d3.max(rows, (r) => r.pts) || 0)], [H - m.b, m.t]).nice();
+    const svg = makeSvg(W, H, `Incríveis points by matchday, season ${selectedSeason()}`);
+    drawAxes(svg, x, y, W, H, m, y.ticks(5));
+    svg.append('path').attr('d', d3.line().x((r) => x(r.round)).y((r) => y(r.pts))(rows)).style('fill', 'none').style('stroke', color(0)).style('stroke-width', 2).style('stroke-linejoin', 'round');
+    svg.append('g').selectAll('circle').data(rows.filter((r) => r.res)).join('circle').attr('cx', (r) => x(r.round)).attr('cy', (r) => y(r.pts)).attr('r', W < 430 ? 3 : 4)
+      .style('fill', (r) => RES_COLOR[r.res]).style('stroke', 'var(--color-panel)').style('stroke-width', 1);
+    const tip = addRoundHover(el, svg, x, W, H, m, (r, box) => {
+      const row = rows.find((v) => v.round === r); if (!row) return false;
+      const line = document.createElement('div'); line.textContent = matchLine(row); line.style.whiteSpace = 'normal'; box.append(line);
+      box.append(tipRow(null, 'total points', String(row.pts)));
+      return true;
+    });
+    el.replaceChildren(svg.node(), tip);
+  });
+
+  dash.draw('season-goals', (el) => {
+    if (hold(el, statusOf('rounds', 'seasons'))) return;
+    const rows = seasonRows(); const played = rows.filter((r) => r.res);
+    const W = widthOf(el); const H = 240; const m = { t: 12, r: 12, b: 34, l: 30 };
+    const x = d3.scaleLinear([1, TOTAL_ROUNDS], [m.l + 8, W - m.r - 8]);
+    const up = Math.max(3, d3.max(played, (r) => r.gf) || 0); const down = Math.max(3, d3.max(played, (r) => r.ga) || 0);
+    const y = d3.scaleLinear([-down, up], [H - m.b, m.t]);
+    const bw = Math.max(2, Math.min(12, (x(2) - x(1)) * 0.62));
+    const svg = makeSvg(W, H, `Incríveis goals scored and conceded in each match, season ${selectedSeason()}`);
+    const ticks = d3.ticks(-down, up, 6).filter(Number.isInteger);
+    drawAxes(svg, x, y, W, H, m, ticks, (d) => Math.abs(d));
+    svg.append('g').selectAll('rect').data(played).join('rect').attr('x', (r) => x(r.round) - bw / 2).attr('width', bw).attr('y', (r) => y(r.gf)).attr('height', (r) => y(0) - y(r.gf)).style('fill', color(0));
+    svg.append('g').selectAll('rect').data(played).join('rect').attr('x', (r) => x(r.round) - bw / 2).attr('width', bw).attr('y', y(0)).attr('height', (r) => y(-r.ga) - y(0)).style('fill', color(1));
+    svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-axis)');
+    const tip = addRoundHover(el, svg, x, W, H, m, (r, box) => {
+      const row = rows.find((v) => v.round === r); if (!row) return false;
+      const line = document.createElement('div'); line.textContent = matchLine(row); line.style.whiteSpace = 'normal'; box.append(line);
+      if (row.res) { box.append(tipRow(color(0), 'scored', String(row.gf))); box.append(tipRow(color(1), 'conceded', String(row.ga))); }
+      return true;
+    });
+    el.replaceChildren(svg.node(), tip);
+  });
+
+  dash.draw('season-place', (el) => {
+    if (hold(el, statusOf('rounds', 'seasons'))) return;
+    const rows = seasonRows();
+    const season = dash.data('seasons').data.find((s) => s.season === selectedSeason());
+    const teams = season ? +season.teams : 18;
+    const W = widthOf(el); const H = 240; const m = { t: 12, r: 12, b: 34, l: 30 };
+    const x = d3.scaleLinear([1, TOTAL_ROUNDS], [m.l + 8, W - m.r - 8]);
+    const y = d3.scaleLinear([1, teams], [m.t, H - m.b]);
+    const svg = makeSvg(W, H, `Incríveis league position by matchday, season ${selectedSeason()}`);
+    drawAxes(svg, x, y, W, H, m, [1, 5, 10, 15, teams]);
+    svg.append('path').attr('d', d3.line().x((r) => x(r.round)).y((r) => y(r.pos))(rows)).style('fill', 'none').style('stroke', color(0)).style('stroke-width', 2).style('stroke-linejoin', 'round');
+    const last = rows[rows.length - 1];
+    if (last) {
+      svg.append('circle').attr('cx', x(last.round)).attr('cy', y(last.pos)).attr('r', 3.5).style('fill', color(0));
+      svg.append('text').attr('class', 'inc-endlabel').attr('x', x(last.round)).attr('y', y(last.pos) - 9).attr('text-anchor', last.round > 30 ? 'end' : 'start').text(ord(last.pos));
+    }
+    const tip = addRoundHover(el, svg, x, W, H, m, (r, box) => {
+      const row = rows.find((v) => v.round === r); if (!row) return false;
+      box.append(tipRow(null, 'position', `${ord(row.pos)} of ${teams}`));
+      box.append(tipRow(null, 'points', String(row.pts)));
+      return true;
+    });
+    el.replaceChildren(svg.node(), tip);
+  });
+
+  dash.draw('match-rows', (body) => {
+    if (hold(body, statusOf('rounds', 'seasons'), true)) return;
+    body.replaceChildren();
+    seasonRows().forEach((r) => {
+      const tr = body.insertRow(); tr.dataset.key = r.key;
+      cell(tr, fmtInt(r.round), 'inc-muted');
+      if (r.res) {
+        cell(tr, r.opp, 'inc-l'); cell(tr, r.venue, 'inc-l inc-muted'); cell(tr, fmtInt(r.gf)); cell(tr, fmtInt(r.ga));
+        const td = tr.insertCell(); const b = document.createElement('span'); b.className = `inc-badge inc-badge-${RES_CLASS[r.res]}`; b.textContent = r.res; b.title = RES_WORD[r.res]; td.append(b);
+      } else {
+        cell(tr, r.note || 'bye', 'inc-l inc-muted'); cell(tr, '', 'inc-l'); cell(tr, '—', 'inc-muted'); cell(tr, '—', 'inc-muted'); cell(tr, '', '');
+      }
+      cell(tr, fmtInt(r.pts), 'inc-strong'); cell(tr, fmtInt(r.pos));
+    });
+  });
+
+  // legend swatches take the series colors; the note on the best season shows the sentence the data supports
+  dash.onData(() => {
+    document.querySelectorAll('#dash-root [data-swatch]').forEach((s) => { s.style.background = color(+s.dataset.swatch); });
+    const d = dash.data('stage');
+    if (d.status !== 'ok' || !d.data) return;
+    const best = d.data.find((s) => s.role === 'best previous');
+    const ahead = !!best && d.data.some((s) => s.role === 'previous' && s.pts > best.pts);
+    document.querySelectorAll('#dash-root [data-note]').forEach((p) => { p.hidden = (p.dataset.note === 'ahead') !== ahead; });
+  });
+
+})();</script>
+<script>
+dash.renderAll();
+(function(){ var w = window.innerWidth, t; window.addEventListener('resize', function(){ if (window.innerWidth === w) return; w = window.innerWidth; clearTimeout(t); t = setTimeout(dash.renderAll, 150); }); })();
+</script>
+</body>
+</html>
