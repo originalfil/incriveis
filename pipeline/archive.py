@@ -55,19 +55,49 @@ def parse_history(page, season):
     return {'name': html.unescape(stated.group(3)).strip(), 'table': table, 'rounds': league, 'cup': cup}
 
 
+def collect(season, max_tries=12):
+    """A history page can leave out a varying part of a season's matches, so it is read several
+    times and the answers are merged until the number of league matches agrees with the table."""
+    merged, seen_league, seen_cup, tries = None, set(), set(), 0
+    while tries < max_tries:
+        tries += 1
+        data = parse_history(get(f'https://www.cif.org.pt/futebol/torneio-cif-{season}/historico'), season)
+        if not data:
+            return None, tries
+        if merged is None:
+            merged = {'name': data['name'], 'table': data['table'], 'rounds': {}, 'cup': {}}
+        for n, matches in data['rounds'].items():
+            for m in matches:
+                key = (n, m['home'], m['away'])
+                if key not in seen_league:
+                    seen_league.add(key); merged['rounds'].setdefault(n, []).append(m)
+        for stage, matches in data['cup'].items():
+            for m in matches:
+                key = (stage, m['home'], m['away'])
+                if key not in seen_cup:
+                    seen_cup.add(key); merged['cup'].setdefault(stage, []).append(m)
+        expected = sum(t['games'] for t in merged['table']) // 2
+        if len(seen_league) >= expected:
+            break
+        time.sleep(1.5)
+    merged['rounds'] = {n: merged['rounds'][n] for n in sorted(merged['rounds'], key=int)}
+    return merged, tries
+
+
 def main(first, last):
     out = {}
     for year in range(first, last + 1):
         season = f'{year}-{year + 1}'
         try:
-            data = parse_history(get(f'https://www.cif.org.pt/futebol/torneio-cif-{season}/historico'), season)
+            data, tries = collect(season)
         except ScrapeError as exc:
             print(f'{season}: {exc}'); continue
         if not data:
             print(f'{season}: no history page'); continue
         out[season] = data
         n = sum(len(v) for v in data['rounds'].values()); c = sum(len(v) for v in data['cup'].values())
-        print(f"{season}: {data['name']}; teams {len(data['table'])}; league matches {n} in {len(data['rounds'])} matchdays; cup matches {c} in stages {list(data['cup'])}")
+        expected = sum(t['games'] for t in data['table']) // 2
+        print(f"{season}: {data['name']}; teams {len(data['table'])}; league matches {n} of {expected} in {len(data['rounds'])} matchdays after {tries} read(s); cup matches {c} in stages {list(data['cup'])}")
         time.sleep(0.5)
     (HERE / 'archive.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
     return 0

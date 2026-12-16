@@ -16,14 +16,7 @@ jobs:
           python-version: '3.12'
       - run: python pipeline/archive.py 2014 2025 | tee report/archive.log
       - run: |
-          curl -sS -m 40 -A "Mozilla/5.0 (incriveis-page updater)" https://www.cif.org.pt/futebol/torneio-cif-2022-2023/historico -o /tmp/h.html
-          python - <<'PY'
-          t = open('/tmp/h.html', encoding='utf-8', errors='replace').read()
-          i = t.find('17ª Jornada'); j = t.find('19ª Jornada'); k = t.find('23ª Jornada'); l = t.find('28ª Jornada')
-          open('report/archive_sample.txt', 'w', encoding='utf-8').write(t[i-200:j+300] + '\n=====\n' + t[k-200:l+300])
-          PY
-      - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A pipeline/archive.json report/archive.log report/archive_sample.txt
+          git add -A pipeline/archive.json report/archive.log
           if git diff --cached --quiet; then echo "nothing to commit"; else git commit -m "archive: finished seasons from the CIF history pages" && git pull --rebase -q origin main && git push; fi
