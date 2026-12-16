@@ -1,7 +1,7 @@
 {
  "season": "2026-2027",
  "name": "Torneio Rui Cabral",
- "fetched_at": "2026-12-16T11:08:17Z",
+ "fetched_at": "2026-12-16T17:11:19Z",
  "table": [
   {
    "pos": 1,
@@ -3039,6 +3039,102 @@
     "time": "12:40",
     "home": "Tigres",
     "away": "Vips",
+    "hg": null,
+    "ag": null
+   }
+  ]
+ },
+ "cup": {
+  "Pré-eliminatória": [
+   {
+    "id": 3490,
+    "date": "2026-10-05",
+    "time": "10:30",
+    "home": "Incríveis",
+    "away": "VDR",
+    "hg": 2,
+    "ag": 3
+   },
+   {
+    "id": 3491,
+    "date": "2026-10-05",
+    "time": "12:10",
+    "home": "Vips",
+    "away": "SD76",
+    "hg": 4,
+    "ag": 0
+   }
+  ],
+  "Primeira eliminatória": [
+   {
+    "id": 3498,
+    "date": "2027-01-30",
+    "time": "10:30",
+    "home": "VDR",
+    "away": "Olímpico",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3492,
+    "date": "2027-01-30",
+    "time": "12:10",
+    "home": "Cosmos",
+    "away": "Leões",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3493,
+    "date": "2027-01-30",
+    "time": "13:50",
+    "home": "Madeirinha",
+    "away": "Purrianos",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3494,
+    "date": "2027-01-30",
+    "time": "15:30",
+    "home": "Briosa",
+    "away": "AQA",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3499,
+    "date": "2027-01-30",
+    "time": "17:10",
+    "home": "Madeira",
+    "away": "Vips",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3495,
+    "date": "2027-01-30",
+    "time": "18:50",
+    "home": "Canarinhos",
+    "away": "Milionários",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3496,
+    "date": "2027-01-31",
+    "time": "11:00",
+    "home": "Pé Leve",
+    "away": "Laranjada",
+    "hg": null,
+    "ag": null
+   },
+   {
+    "id": 3497,
+    "date": "2027-01-31",
+    "time": "12:40",
+    "home": "Amigos CDUL",
+    "away": "Tigres",
     "hg": null,
     "ag": null
    }
