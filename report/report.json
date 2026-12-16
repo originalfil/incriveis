@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-16T11:08:17Z",
- "pending": false,
+ "fetched_at": "2026-12-16T17:11:19Z",
+ "pending": true,
  "checks_ok": true,
  "table_differences": [],
  "warnings": [],
@@ -18,9 +18,16 @@
   "res": "Н"
  },
  "place_before": 7,
- "new_results_league": 0,
+ "new_results_league": 2,
  "changed_or_removed_results": 0,
- "new_results_team": [],
+ "new_results_team": [
+  {
+   "stage": "кубок, Pré-eliminatória",
+   "home": "Incríveis",
+   "away": "VDR",
+   "score": "2:3"
+  }
+ ],
  "next_fixture": {
   "round": 14,
   "date": "2026-12-19",
@@ -28,6 +35,5 @@
   "venue": "дома"
  },
  "preview_url": "https://originalfil.github.io/incriveis/preview/",
- "live_url": "https://originalfil.github.io/incriveis/",
- "published_at": "2026-12-16T11:09:40Z"
+ "live_url": "https://originalfil.github.io/incriveis/"
 }

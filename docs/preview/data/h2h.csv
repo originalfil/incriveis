@@ -1,0 +1,357 @@
+key,season,comp,stage,opp,venue,gf,ga,res
+2014/15-001,2014/15,league,1,Leões,away,2,1,W
+2014/15-002,2014/15,league,2,Laranjada,away,1,1,D
+2014/15-003,2014/15,league,3,Vips,home,0,0,D
+2014/15-004,2014/15,league,4,Cosmos,away,0,1,L
+2014/15-005,2014/15,league,5,Purrianos,home,0,0,D
+2014/15-006,2014/15,league,6,Briosa,away,0,0,D
+2014/15-007,2014/15,league,7,Milionários,home,1,4,L
+2014/15-008,2014/15,league,8,Tigres,away,0,3,L
+2014/15-009,2014/15,league,9,Canarinhos,home,0,4,L
+2014/15-010,2014/15,league,10,Pé Leve,away,0,5,L
+2014/15-011,2014/15,league,11,Madeirinha,home,1,1,D
+2014/15-012,2014/15,league,12,SD76,away,3,1,W
+2014/15-013,2014/15,league,13,Olímpico,home,2,3,L
+2014/15-014,2014/15,league,14,Amigos CDUL,away,2,2,D
+2014/15-015,2014/15,league,15,Madeira,home,0,4,L
+2014/15-016,2014/15,league,16,Leões,home,2,1,W
+2014/15-017,2014/15,league,17,Laranjada,home,0,3,L
+2014/15-018,2014/15,league,18,Vips,away,1,2,L
+2014/15-019,2014/15,league,19,Cosmos,home,1,3,L
+2014/15-020,2014/15,league,20,Purrianos,away,0,4,L
+2014/15-021,2014/15,league,21,Briosa,home,2,3,L
+2014/15-022,2014/15,league,22,Milionários,away,4,1,W
+2014/15-023,2014/15,league,23,Tigres,home,1,2,L
+2014/15-024,2014/15,league,24,Canarinhos,away,0,1,L
+2014/15-025,2014/15,league,25,Pé Leve,home,0,6,L
+2014/15-026,2014/15,league,26,Madeirinha,away,4,2,W
+2014/15-027,2014/15,league,27,SD76,home,4,0,W
+2014/15-028,2014/15,league,28,Olímpico,away,2,1,W
+2014/15-029,2014/15,league,29,Amigos CDUL,home,0,6,L
+2014/15-030,2014/15,league,30,Madeira,away,0,7,L
+2014/15-031,2014/15,cup,Primeira eliminatória,Briosa,home,0,1,L
+2015/16-032,2015/16,league,1,Canarinhos,away,0,2,L
+2015/16-033,2015/16,league,2,Olímpico,away,1,0,W
+2015/16-034,2015/16,league,3,Vips,home,2,0,W
+2015/16-035,2015/16,league,4,Leões,away,0,1,L
+2015/16-036,2015/16,league,5,Laranjada,home,0,4,L
+2015/16-037,2015/16,league,6,SD76,away,5,1,W
+2015/16-038,2015/16,league,7,Pé Leve,home,0,6,L
+2015/16-039,2015/16,league,8,Purrianos,away,0,5,L
+2015/16-040,2015/16,league,9,Amigos CDUL,home,2,2,D
+2015/16-041,2015/16,league,10,Milionários,away,1,3,L
+2015/16-042,2015/16,league,11,Madeirinha,home,1,3,L
+2015/16-043,2015/16,league,12,Madeira,away,2,3,L
+2015/16-044,2015/16,league,13,Briosa,home,1,2,L
+2015/16-045,2015/16,league,14,Tigres,away,0,4,L
+2015/16-046,2015/16,league,15,Cosmos,home,2,3,L
+2015/16-047,2015/16,league,16,Canarinhos,home,0,6,L
+2015/16-048,2015/16,league,17,Olímpico,home,0,2,L
+2015/16-049,2015/16,league,18,Vips,away,2,3,L
+2015/16-050,2015/16,league,19,Leões,home,0,1,L
+2015/16-051,2015/16,league,20,Laranjada,away,0,2,L
+2015/16-052,2015/16,league,21,SD76,home,2,1,W
+2015/16-053,2015/16,league,22,Pé Leve,away,0,1,L
+2015/16-054,2015/16,league,23,Purrianos,home,2,3,L
+2015/16-055,2015/16,league,24,Amigos CDUL,away,1,8,L
+2015/16-056,2015/16,league,25,Milionários,home,1,3,L
+2015/16-057,2015/16,league,26,Madeirinha,away,1,1,D
+2015/16-058,2015/16,league,27,Madeira,home,1,2,L
+2015/16-059,2015/16,league,28,Briosa,away,1,0,W
+2015/16-060,2015/16,league,29,Tigres,home,1,11,L
+2015/16-061,2015/16,league,30,Cosmos,away,0,5,L
+2015/16-062,2015/16,cup,Primeira eliminatória,Laranjada,home,0,0,D
+2016/17-063,2016/17,league,1,Purrianos,away,1,2,L
+2016/17-064,2016/17,league,2,Madeirinha,away,0,3,L
+2016/17-065,2016/17,league,3,Pé Leve,home,0,5,L
+2016/17-066,2016/17,league,4,Vips,away,1,0,W
+2016/17-067,2016/17,league,5,Milionários,home,4,1,W
+2016/17-068,2016/17,league,6,Canarinhos,away,1,1,D
+2016/17-069,2016/17,league,7,Tigres,home,1,4,L
+2016/17-070,2016/17,league,8,Amigos CDUL,away,1,4,L
+2016/17-071,2016/17,league,9,Cosmos,home,0,4,L
+2016/17-072,2016/17,league,10,SD76,away,1,0,W
+2016/17-073,2016/17,league,11,Briosa,home,1,2,L
+2016/17-074,2016/17,league,12,Olímpico,away,4,2,W
+2016/17-075,2016/17,league,13,Madeira,home,0,3,L
+2016/17-076,2016/17,league,14,Leões,away,6,1,W
+2016/17-077,2016/17,league,15,Laranjada,home,2,2,D
+2016/17-078,2016/17,league,16,Purrianos,home,2,5,L
+2016/17-079,2016/17,league,17,Madeirinha,home,0,1,L
+2016/17-080,2016/17,league,18,Pé Leve,away,0,5,L
+2016/17-081,2016/17,league,19,Vips,home,2,1,W
+2016/17-082,2016/17,league,20,Milionários,away,0,4,L
+2016/17-083,2016/17,league,21,Canarinhos,home,0,5,L
+2016/17-084,2016/17,league,22,Tigres,away,0,2,L
+2016/17-085,2016/17,league,23,Amigos CDUL,home,0,5,L
+2016/17-086,2016/17,league,24,Cosmos,away,2,1,W
+2016/17-087,2016/17,league,25,SD76,home,2,0,W
+2016/17-088,2016/17,league,26,Briosa,away,0,1,L
+2016/17-089,2016/17,league,27,Olímpico,home,3,1,W
+2016/17-090,2016/17,league,28,Madeira,away,0,4,L
+2016/17-091,2016/17,league,29,Leões,home,0,2,L
+2016/17-092,2016/17,league,30,Laranjada,away,7,2,W
+2016/17-093,2016/17,cup,Primeira eliminatória,Madeira,home,0,3,L
+2017/18-094,2017/18,league,1,Amigos CDUL,home,0,1,L
+2017/18-095,2017/18,league,2,Pé Leve,away,0,2,L
+2017/18-096,2017/18,league,3,Leões,home,1,0,W
+2017/18-097,2017/18,league,4,Purrianos,away,0,2,L
+2017/18-098,2017/18,league,5,Milionários,home,1,1,D
+2017/18-099,2017/18,league,6,Tigres,away,1,4,L
+2017/18-100,2017/18,league,7,Olímpico,home,2,1,W
+2017/18-101,2017/18,league,8,SD76,away,3,1,W
+2017/18-102,2017/18,league,9,Vips,home,1,3,L
+2017/18-103,2017/18,league,10,Laranjada,away,0,4,L
+2017/18-104,2017/18,league,11,Madeira,home,1,3,L
+2017/18-105,2017/18,league,12,Briosa,away,2,3,L
+2017/18-106,2017/18,league,13,Cosmos,home,2,1,W
+2017/18-107,2017/18,league,14,Canarinhos,home,1,4,L
+2017/18-108,2017/18,league,15,Madeirinha,away,1,1,D
+2017/18-109,2017/18,league,16,Amigos CDUL,away,2,6,L
+2017/18-110,2017/18,league,17,Pé Leve,home,0,3,L
+2017/18-111,2017/18,league,18,Leões,away,1,0,W
+2017/18-112,2017/18,league,19,Purrianos,home,1,6,L
+2017/18-113,2017/18,league,20,Milionários,away,1,1,D
+2017/18-114,2017/18,league,21,Tigres,home,1,1,D
+2017/18-115,2017/18,league,22,Olímpico,away,1,0,W
+2017/18-116,2017/18,league,23,SD76,home,5,0,W
+2017/18-117,2017/18,league,24,Vips,away,0,0,D
+2017/18-118,2017/18,league,25,Laranjada,home,0,0,D
+2017/18-119,2017/18,league,26,Madeira,away,0,3,L
+2017/18-120,2017/18,league,27,Briosa,home,2,1,W
+2017/18-121,2017/18,league,28,Cosmos,away,2,1,W
+2017/18-122,2017/18,league,29,Canarinhos,away,3,0,W
+2017/18-123,2017/18,league,30,Madeirinha,home,3,0,W
+2017/18-124,2017/18,cup,Primeira eliminatória,Madeira,away,0,4,L
+2018/19-125,2018/19,league,1,Amigos CDUL,home,2,1,W
+2018/19-126,2018/19,league,2,Madeira,away,3,0,W
+2018/19-127,2018/19,league,3,Pé Leve,home,1,0,W
+2018/19-128,2018/19,league,4,Laranjada,away,0,1,L
+2018/19-129,2018/19,league,5,Vips,home,1,3,L
+2018/19-130,2018/19,league,6,SD76,away,3,2,W
+2018/19-131,2018/19,league,7,Briosa,home,0,3,L
+2018/19-132,2018/19,league,8,Cosmos,away,3,3,D
+2018/19-133,2018/19,league,9,Purrianos,home,3,0,W
+2018/19-134,2018/19,league,10,Tigres,away,2,2,D
+2018/19-135,2018/19,league,11,Milionários,home,1,1,D
+2018/19-136,2018/19,league,12,Leões,away,0,2,L
+2018/19-137,2018/19,league,13,Madeirinha,home,0,3,L
+2018/19-138,2018/19,league,14,Olímpico,home,3,0,W
+2018/19-139,2018/19,league,15,Canarinhos,away,0,2,L
+2018/19-140,2018/19,league,16,Amigos CDUL,away,0,2,L
+2018/19-141,2018/19,league,17,Madeira,home,0,1,L
+2018/19-142,2018/19,league,18,Pé Leve,away,0,2,L
+2018/19-143,2018/19,league,19,Laranjada,home,2,0,W
+2018/19-144,2018/19,league,20,Vips,away,4,1,W
+2018/19-145,2018/19,league,21,SD76,home,3,0,W
+2018/19-146,2018/19,league,22,Briosa,away,0,0,D
+2018/19-147,2018/19,league,23,Cosmos,home,0,0,D
+2018/19-148,2018/19,league,24,Purrianos,away,0,2,L
+2018/19-149,2018/19,league,25,Tigres,home,0,1,L
+2018/19-150,2018/19,league,26,Milionários,away,1,0,W
+2018/19-151,2018/19,league,27,Leões,home,0,3,L
+2018/19-152,2018/19,league,28,Madeirinha,away,1,0,W
+2018/19-153,2018/19,league,29,Olímpico,away,1,1,D
+2018/19-154,2018/19,league,30,Canarinhos,home,2,4,L
+2018/19-155,2018/19,cup,Primeira eliminatória,Madeira,home,2,4,L
+2019/20-156,2019/20,league,1,Leões,home,3,1,W
+2019/20-157,2019/20,league,2,Madeira,away,0,2,L
+2019/20-158,2019/20,league,3,Milionários,home,2,0,W
+2019/20-159,2019/20,league,4,Canarinhos,away,0,2,L
+2019/20-160,2019/20,league,5,Olímpico,home,0,0,D
+2019/20-161,2019/20,league,6,Laranjada,away,0,1,L
+2019/20-162,2019/20,league,7,Purrianos,home,1,2,L
+2019/20-163,2019/20,league,8,Pé Leve,away,1,8,L
+2019/20-164,2019/20,league,9,Vips,home,0,4,L
+2019/20-165,2019/20,league,10,Tigres,away,1,0,W
+2019/20-166,2019/20,league,11,Cosmos,home,0,2,L
+2019/20-167,2019/20,league,12,Madeirinha,away,1,6,L
+2019/20-168,2019/20,league,13,Amigos CDUL,home,0,2,L
+2019/20-169,2019/20,league,14,SD76,home,0,1,L
+2019/20-170,2019/20,league,15,Briosa,away,2,1,W
+2019/20-171,2019/20,league,16,Leões,away,0,1,L
+2019/20-172,2019/20,league,17,Madeira,home,0,5,L
+2019/20-173,2019/20,league,18,Milionários,away,2,1,W
+2019/20-174,2019/20,league,19,Canarinhos,home,1,3,L
+2019/20-175,2019/20,league,20,Olímpico,away,3,1,W
+2019/20-176,2019/20,cup,Primeira eliminatória,Vips,home,0,0,D
+2021/22-177,2021/22,league,1,Vips,home,1,3,L
+2021/22-178,2021/22,league,3,Madeirinha,away,0,2,L
+2021/22-179,2021/22,league,4,Briosa,away,1,0,W
+2021/22-180,2021/22,league,5,Purrianos,home,0,5,L
+2021/22-181,2021/22,league,6,SD76,away,1,0,W
+2021/22-182,2021/22,league,7,Olímpico,home,0,1,L
+2021/22-183,2021/22,league,8,Pé Leve,away,0,5,L
+2021/22-184,2021/22,league,9,Madeira,home,1,0,W
+2021/22-185,2021/22,league,10,Cosmos,away,0,5,L
+2021/22-186,2021/22,league,11,AQA,home,1,7,L
+2021/22-187,2021/22,league,12,Leões,away,0,5,L
+2021/22-188,2021/22,league,13,Milionários,home,1,7,L
+2021/22-189,2021/22,league,14,Amigos CDUL,away,0,2,L
+2021/22-190,2021/22,league,15,Laranjada,home,1,0,W
+2021/22-191,2021/22,league,16,Canarinhos,home,0,0,D
+2021/22-192,2021/22,league,17,Tigres,away,0,5,L
+2021/22-193,2021/22,league,18,Vips,away,0,3,L
+2021/22-194,2021/22,league,20,Madeirinha,home,0,6,L
+2021/22-195,2021/22,league,21,Briosa,home,1,5,L
+2021/22-196,2021/22,league,22,Purrianos,away,1,2,L
+2021/22-197,2021/22,league,23,SD76,home,1,0,W
+2021/22-198,2021/22,league,24,Olímpico,away,0,1,L
+2021/22-199,2021/22,league,25,Pé Leve,home,0,9,L
+2021/22-200,2021/22,league,26,Madeira,away,1,2,L
+2021/22-201,2021/22,league,27,Cosmos,home,0,5,L
+2021/22-202,2021/22,league,28,AQA,away,0,1,L
+2021/22-203,2021/22,league,29,Leões,home,0,1,L
+2021/22-204,2021/22,league,30,Milionários,away,4,7,L
+2021/22-205,2021/22,league,31,Amigos CDUL,home,0,3,L
+2021/22-206,2021/22,league,32,Laranjada,away,0,5,L
+2021/22-207,2021/22,league,33,Canarinhos,away,0,4,L
+2021/22-208,2021/22,league,34,Tigres,home,0,6,L
+2021/22-209,2021/22,cup,Pré-eliminatória,Olímpico,away,2,1,W
+2021/22-210,2021/22,cup,Primeira eliminatória,Amigos CDUL,away,0,2,L
+2022/23-211,2022/23,league,1,Tigres,home,2,1,W
+2022/23-212,2022/23,league,2,Laranjada,home,3,0,W
+2022/23-213,2022/23,league,3,Amigos CDUL,home,1,3,L
+2022/23-214,2022/23,league,4,Olímpico,away,0,1,L
+2022/23-215,2022/23,league,5,Madeira,away,1,4,L
+2022/23-216,2022/23,league,6,Canarinhos,home,2,7,L
+2022/23-217,2022/23,league,7,Vips,away,1,2,L
+2022/23-218,2022/23,league,8,AQA,away,0,1,L
+2022/23-219,2022/23,league,9,Pé Leve,away,0,1,L
+2022/23-220,2022/23,league,10,SD76,home,0,2,L
+2022/23-221,2022/23,league,11,Leões,home,0,0,D
+2022/23-222,2022/23,league,12,Milionários,away,0,1,L
+2022/23-223,2022/23,league,13,Madeirinha,home,0,3,L
+2022/23-224,2022/23,league,14,Purrianos,away,0,5,L
+2022/23-225,2022/23,league,16,Cosmos,away,1,4,L
+2022/23-226,2022/23,league,17,Briosa,home,1,0,W
+2022/23-227,2022/23,league,18,Tigres,away,1,1,D
+2022/23-228,2022/23,league,19,Laranjada,away,0,2,L
+2022/23-229,2022/23,league,20,Amigos CDUL,away,3,2,W
+2022/23-230,2022/23,league,21,Olímpico,home,0,0,D
+2022/23-231,2022/23,league,22,Madeira,home,2,2,D
+2022/23-232,2022/23,league,23,Canarinhos,away,1,3,L
+2022/23-233,2022/23,league,24,Vips,home,0,0,D
+2022/23-234,2022/23,league,25,AQA,home,0,6,L
+2022/23-235,2022/23,league,26,Pé Leve,home,0,1,L
+2022/23-236,2022/23,league,27,SD76,away,3,2,W
+2022/23-237,2022/23,league,28,Leões,away,0,6,L
+2022/23-238,2022/23,league,29,Milionários,home,0,1,L
+2022/23-239,2022/23,league,30,Madeirinha,away,0,3,L
+2022/23-240,2022/23,league,31,Purrianos,home,1,1,D
+2022/23-241,2022/23,league,33,Cosmos,home,1,1,D
+2022/23-242,2022/23,league,34,Briosa,away,0,0,D
+2022/23-243,2022/23,cup,Primeira eliminatória,Olímpico,home,0,3,L
+2023/24-244,2023/24,league,1,Canarinhos,home,0,1,L
+2023/24-245,2023/24,league,2,Purrianos,away,2,1,W
+2023/24-246,2023/24,league,3,Vips,home,0,1,L
+2023/24-247,2023/24,league,4,Briosa,away,1,0,W
+2023/24-248,2023/24,league,5,Madeirinha,home,1,1,D
+2023/24-249,2023/24,league,6,Olímpico,away,1,1,D
+2023/24-250,2023/24,league,7,Madeira,home,0,0,D
+2023/24-251,2023/24,league,8,Cosmos,away,1,5,L
+2023/24-252,2023/24,league,9,AQA,home,0,7,L
+2023/24-253,2023/24,league,10,Laranjada,away,0,4,L
+2023/24-254,2023/24,league,11,Tigres,away,1,1,D
+2023/24-255,2023/24,league,12,Amigos CDUL,home,1,2,L
+2023/24-256,2023/24,league,14,Leões,home,0,3,L
+2023/24-257,2023/24,league,15,Milionários,away,6,4,W
+2023/24-258,2023/24,league,16,SD76,away,4,1,W
+2023/24-259,2023/24,league,17,Pé Leve,home,1,3,L
+2023/24-260,2023/24,league,18,Canarinhos,away,0,6,L
+2023/24-261,2023/24,league,19,Purrianos,home,0,1,L
+2023/24-262,2023/24,league,20,Vips,away,1,0,W
+2023/24-263,2023/24,league,21,Briosa,home,0,7,L
+2023/24-264,2023/24,league,22,Madeirinha,away,1,3,L
+2023/24-265,2023/24,league,23,Olímpico,home,0,5,L
+2023/24-266,2023/24,league,24,Madeira,away,0,1,L
+2023/24-267,2023/24,league,25,Cosmos,home,0,5,L
+2023/24-268,2023/24,league,26,AQA,away,0,2,L
+2023/24-269,2023/24,league,27,Laranjada,home,1,0,W
+2023/24-270,2023/24,league,28,Tigres,home,2,1,W
+2023/24-271,2023/24,league,29,Amigos CDUL,away,3,1,W
+2023/24-272,2023/24,league,31,Leões,away,1,1,D
+2023/24-273,2023/24,league,32,Milionários,home,0,2,L
+2023/24-274,2023/24,league,33,SD76,home,3,1,W
+2023/24-275,2023/24,league,34,Pé Leve,away,2,1,W
+2023/24-276,2023/24,cup,Primeira eliminatória,Olímpico,away,3,4,L
+2024/25-277,2024/25,league,1,Purrianos,home,3,1,W
+2024/25-278,2024/25,league,3,Milionários,away,1,1,D
+2024/25-279,2024/25,league,4,Amigos CDUL,away,2,1,W
+2024/25-280,2024/25,league,5,Leões,home,3,3,D
+2024/25-281,2024/25,league,6,Pé Leve,away,1,4,L
+2024/25-282,2024/25,league,7,Tigres,home,2,0,W
+2024/25-283,2024/25,league,8,Cosmos,away,0,5,L
+2024/25-284,2024/25,league,9,AQA,home,0,2,L
+2024/25-285,2024/25,league,10,Olímpico,away,1,1,D
+2024/25-286,2024/25,league,11,Canarinhos,home,1,1,D
+2024/25-287,2024/25,league,12,SD76,away,0,1,L
+2024/25-288,2024/25,league,13,Vips,home,0,3,L
+2024/25-289,2024/25,league,14,Madeira,away,0,2,L
+2024/25-290,2024/25,league,15,Laranjada,home,0,2,L
+2024/25-291,2024/25,league,16,Briosa,home,0,4,L
+2024/25-292,2024/25,league,17,Madeirinha,away,1,5,L
+2024/25-293,2024/25,league,18,Purrianos,away,0,2,L
+2024/25-294,2024/25,league,20,Milionários,home,0,2,L
+2024/25-295,2024/25,league,21,Amigos CDUL,home,0,5,L
+2024/25-296,2024/25,league,22,Leões,away,1,3,L
+2024/25-297,2024/25,league,23,Pé Leve,home,0,2,L
+2024/25-298,2024/25,league,24,Tigres,away,1,1,D
+2024/25-299,2024/25,league,25,Cosmos,home,1,4,L
+2024/25-300,2024/25,league,26,AQA,away,1,0,W
+2024/25-301,2024/25,league,27,Olímpico,home,1,1,D
+2024/25-302,2024/25,league,28,Canarinhos,away,1,3,L
+2024/25-303,2024/25,league,29,SD76,home,3,0,W
+2024/25-304,2024/25,league,30,Vips,away,2,0,W
+2024/25-305,2024/25,league,31,Madeira,home,2,3,L
+2024/25-306,2024/25,league,32,Laranjada,away,3,3,D
+2024/25-307,2024/25,league,33,Briosa,away,1,3,L
+2024/25-308,2024/25,league,34,Madeirinha,home,2,3,L
+2024/25-309,2024/25,cup,Primeira eliminatória,Purrianos,home,3,5,L
+2025/26-310,2025/26,league,1,Madeira,home,0,6,L
+2025/26-311,2025/26,league,2,Canarinhos,away,1,1,D
+2025/26-312,2025/26,league,3,Purrianos,away,1,0,W
+2025/26-313,2025/26,league,4,Briosa,home,3,2,W
+2025/26-314,2025/26,league,5,Vips,home,1,0,W
+2025/26-315,2025/26,league,6,Laranjada,away,0,1,L
+2025/26-316,2025/26,league,7,Tigres,away,1,1,D
+2025/26-317,2025/26,league,8,Pé Leve,home,1,2,L
+2025/26-318,2025/26,league,9,Leões,away,1,3,L
+2025/26-319,2025/26,league,10,AQA,home,1,2,L
+2025/26-320,2025/26,league,11,Cosmos,away,0,7,L
+2025/26-321,2025/26,league,13,Olímpico,away,0,3,L
+2025/26-322,2025/26,league,14,Milionários,home,1,0,W
+2025/26-323,2025/26,league,15,SD76,home,2,0,W
+2025/26-324,2025/26,league,16,Amigos CDUL,away,0,2,L
+2025/26-325,2025/26,league,17,Madeirinha,home,0,3,L
+2025/26-326,2025/26,league,18,Madeira,away,2,1,W
+2025/26-327,2025/26,league,19,Canarinhos,home,2,3,L
+2025/26-328,2025/26,league,20,Purrianos,home,0,3,L
+2025/26-329,2025/26,league,21,Briosa,away,3,3,D
+2025/26-330,2025/26,league,22,Vips,away,0,1,L
+2025/26-331,2025/26,league,23,Laranjada,home,2,2,D
+2025/26-332,2025/26,league,24,Tigres,home,3,0,W
+2025/26-333,2025/26,league,25,Pé Leve,away,0,2,L
+2025/26-334,2025/26,league,26,Leões,home,1,2,L
+2025/26-335,2025/26,league,27,AQA,away,1,3,L
+2025/26-336,2025/26,league,28,Cosmos,home,0,4,L
+2025/26-337,2025/26,league,30,Olímpico,home,1,1,D
+2025/26-338,2025/26,league,31,Milionários,away,1,2,L
+2025/26-339,2025/26,league,32,SD76,away,5,0,W
+2025/26-340,2025/26,league,33,Amigos CDUL,home,1,5,L
+2025/26-341,2025/26,league,34,Madeirinha,away,0,1,L
+2025/26-342,2025/26,cup,Primeira eliminatória,Vips,home,0,2,L
+2026/27-343,2026/27,league,1,Olímpico,home,1,0,W
+2026/27-344,2026/27,league,2,Madeira,home,2,2,D
+2026/27-345,2026/27,league,3,Canarinhos,away,1,3,L
+2026/27-346,2026/27,league,4,Milionários,home,0,0,D
+2026/27-347,2026/27,league,5,Briosa,home,2,3,L
+2026/27-348,2026/27,league,6,SD76,away,1,0,W
+2026/27-349,2026/27,league,7,Cosmos,home,0,3,L
+2026/27-350,2026/27,league,8,Pé Leve,away,1,1,D
+2026/27-351,2026/27,league,9,Leões,home,2,1,W
+2026/27-352,2026/27,league,10,AQA,away,4,2,W
+2026/27-353,2026/27,league,11,Tigres,home,4,1,W
+2026/27-354,2026/27,league,12,Vips,away,1,1,D
+2026/27-355,2026/27,league,13,Amigos CDUL,away,1,1,D
+2026/27-356,2026/27,cup,Pré-eliminatória,VDR,home,2,3,L

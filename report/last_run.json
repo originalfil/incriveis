@@ -1,6 +1,8 @@
 {
- "ran_at": "2026-12-16T17:07:37Z",
- "ok": false,
- "changed": false,
- "message": "match block layout changed on a resultados page"
+ "ran_at": "2026-12-16T17:10:39Z",
+ "ok": true,
+ "changed": true,
+ "pending": true,
+ "checks_ok": true,
+ "message": "new data"
 }
