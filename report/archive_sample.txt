@@ -1,0 +1,268 @@
+    
+                      
+                          
+                            </ul>
+                            <ul>
+                            <li class="frst">
+                            <h2>17ª Jornada</h2></li>
+                            <li class="secnd">
+
+                          
+                                              <p>Madeirinha <b>0</b> - AQA <b>3</b>
+                      
+                      
+                          
+                                              <p>Amigos CDUL <b>2</b> - Leões <b>1</b>
+                      
+                      
+                          
+                                              <p>Cosmos <b>1</b> - Pé Leve <b>1</b>
+                      
+                      
+                          
+                                              <p>Olímpico <b>1</b> - Vips <b>2</b>
+                      
+                      
+                          
+                                              <p>SD76 <b>0</b> - Purrianos <b>7</b>
+                      
+                      
+                          
+                                              <p>Incríveis <b>1</b> - Briosa <b>0</b>
+                      
+                      
+                          
+                                              <p>Milionários <b>0</b> - Tigres <b>2</b>
+                      
+                      
+                          
+                                              <p>Madeira <b>0</b> - Laranjada <b>0</b>
+                      
+                      
+                          
+                            </ul>
+                            <ul>
+                            <li class="frst">
+                            <h2>26ª Jornada</h2></li>
+                            <li class="secnd">
+
+                          
+                                              <p>Purrianos <b>0</b> - Cosmos <b>0</b>
+                      
+                      
+                          
+                                              <p>Briosa <b>0</b> - Leões <b>3</b>
+                      
+                      
+                          
+                                              <p>Tigres <b>1</b> - AQA <b>1</b>
+                      
+                      
+                          
+                                              <p>Laranjada <b>1</b> - Canarinhos <b>3</b>
+                      
+                      
+                          
+                                              <p>Madeira <b>1</b> - Madeirinha <b>2</b>
+                      
+                      
+                          
+                                              <p>Milionários <b>2</b> - Amigos CDUL <b>4</b>
+                      
+                      
+                          
+                                              <p>Incríveis <b>0</b> - Pé Leve <b>1</b>
+                      
+                      
+                          
+                                              <p>SD76 <b>1</b> - Vips <b>3</b>
+                      
+                      
+                          
+                            </ul>
+                            <ul>
+                            <li class="frst">
+                            <h2>19ª Jornada</h2></li>
+                            <li class="secnd">
+
+                          
+                                              <p>Canarinhos <b>1</b> - Leões <b>2</b>
+                      
+                      
+                          
+                                            
+=====
+    
+                      
+                          
+                            </ul>
+                            <ul>
+                            <li class="frst">
+                            <h2>23ª Jornada</h2></li>
+                            <li class="secnd">
+
+                          
+                                              <p>Vips <b>0</b> - Amigos CDUL <b>2</b>
+                      
+                      
+                          
+                                              <p>Madeirinha <b>2</b> - SD76 <b>0</b>
+                      
+                      
+                          
+                                              <p>Canarinhos <b>3</b> - Incríveis <b>1</b>
+                      
+                      
+                          
+                                              <p>Milionários <b>1</b> - AQA <b>4</b>
+                      
+                      
+                          
+                                              <p>Leões <b>0</b> - Madeira <b>0</b>
+                      
+                      
+                          
+                                              <p>Laranjada <b>0</b> - Cosmos <b>1</b>
+                      
+                      
+                          
+                                              <p>Olímpico <b>1</b> - Tigres <b>2</b>
+                      
+                      
+                          
+                                              <p>Purrianos <b>4</b> - Briosa <b>0</b>
+                      
+                      
+                          
+                            </ul>
+                            <ul>
+                            <li class="frst">
+                            <h2>27ª Jornada</h2></li>
+                            <li class="secnd">
+
+                          
+                                              <p>Leões <b>5</b> - Olímpico <b>1</b>
+                      
+                      
+                          
+                            </ul>
+                            <ul>
+                            <li class="frst">
+                            <h2>24ª Jornada</h2></li>
+                            <li class="secnd">
+
+                          
+                                              <p>Milionários <b>0</b> - Pé Leve <b>1</b>
+                      
+                      
+                          
+                            </ul>
+                            <ul>
+                            <li class="frst">
+                            <h2>27ª Jornada</h2></li>
+                            <li class="secnd">
+
+                          
+                                              <p>Briosa <b>0</b> - Canarinhos <b>6</b>
+                      
+                      
+                          
+                            </ul>
+                            <ul>
+                            <li class="frst">
+                            <h2>24ª Jornada</h2></li>
+                            <li class="secnd">
+
+                          
+                                              <p>Madeirinha <b>0</b> - Laranjada <b>0</b>
+                      
+                      
+                          
+                            </ul>
+                            <ul>
+                            <li class="frst">
+                            <h2>27ª Jornada</h2></li>
+                            <li class="secnd">
+
+                          
+                                              <p>Amigos CDUL <b>3</b> - Laranjada <b>1</b>
+                      
+                      
+                          
+                            </ul>
+                            <ul>
+                            <li class="frst">
+                            <h2>24ª Jornada</h2></li>
+                            <li class="secnd">
+
+                          
+                                              <p>Briosa <b>0</b> - AQA <b>4</b>
+                      
+                      
+                          
+                            </ul>
+                            <ul>
+                            <li class="frst">
+                            <h2>27ª Jornada</h2></li>
+                            <li class="secnd">
+
+                          
+                                              <p>Vips <b>1</b> - Milionários <b>2</b>
+                      
+                      
+                          
+                                              <p>SD76 <b>2</b> - Incríveis <b>3</b>
+                      
+                      
+                          
+                            </ul>
+                            <ul>
+                            <li class="frst">
+                            <h2>25ª Jornada</h2></li>
+                            <li class="secnd">
+
+                          
+                                              <p>Purrianos <b>6</b> - Tigres <b>2</b>
+                      
+                      
+                          
+                                              <p>Olímpico <b>2</b> - Laranjada <b>0</b>
+                      
+                      
+                          
+                                              <p>Cosmos <b>1</b> - Madeira <b>1</b>
+                      
+                      
+                          
+                                              <p>Milionários <b>2</b> - Leões <b>4</b>
+                      
+                      
+                          
+                                              <p>Incríveis <b>0</b> - AQA <b>6</b>
+                      
+                      
+                          
+                                              <p>Canarinhos <b>9</b> - SD76 <b>0</b>
+                      
+                      
+                          
+                                              <p>Madeirinha <b>2</b> - Vips <b>1</b>
+                      
+                      
+                          
+                                              <p>Pé Leve <b>3</b> - Amigos CDUL <b>1</b>
+                      
+                      
+                          
+                            </ul>
+                            <ul>
+                            <li class="frst">
+                            <h2>28ª Jornada</h2></li>
+                            <li class="secnd">
+
+                          
+                                              <p>Pé Leve <b>4</b> - Madeirinha <b>2</b>
+                      
+                      
+                          
+                                          
