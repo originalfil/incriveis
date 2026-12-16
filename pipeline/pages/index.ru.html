@@ -279,7 +279,7 @@
 
   <section id="next" class="inc-section">
     <h2 class="inc-h2">Ближайшие матчи</h2>
-    <p class="inc-sub">Календарь текущего сезона и история встреч с каждым соперником за все шесть сезонов.</p>
+    <p class="inc-sub">Календарь текущего сезона и история встреч с каждым соперником в лиге и кубке с сезона 2014/15.</p>
     <div class="inc-card" id="table-next" data-embeddable>
       <div class="inc-scroll">
         <table class="inc-table" data-source="upcoming" data-row-key="round">
@@ -305,8 +305,8 @@
   </section>
 
   <section id="rivals" class="inc-section">
-    <h2 class="inc-h2">Соперники за шесть сезонов</h2>
-    <p class="inc-sub">Все сыгранные матчи с каждой командой, от самых удобных соперников к самым неудобным (по очкам за игру).</p>
+    <h2 class="inc-h2">Соперники: все матчи с 2014 года</h2>
+    <p class="inc-sub">Все матчи лиги и кубка с каждой командой с сезона 2014/15, от самых удобных соперников к самым неудобным (по очкам за игру).</p>
     <div class="inc-card" id="table-rivals" data-embeddable>
       <div class="inc-scroll">
         <table class="inc-table" data-source="rivals" data-row-key="opp">
@@ -314,6 +314,7 @@
             <tr>
               <th class="inc-l" data-field="opp">Соперник</th>
               <th data-field="games">Игр</th>
+              <th data-field="cup">Из них в кубке</th>
               <th data-field="w">В</th>
               <th data-field="d">Н</th>
               <th data-field="l">П</th>
@@ -332,7 +333,7 @@
     <summary>Как посчитано и чего нет в источнике</summary>
     <p>Результаты взяты со страниц истории и результатов турнира на сайте CIF. Очки по турам — это очки, набранные на поле (3 за победу, 1 за ничью). Итоговые очки и места в таблице сезонов официальные; в сезоне 2021/22 официальный итог на одно очко меньше набранного на поле.</p>
     <p>Место после каждого тура рассчитано по результатам всех матчей лиги: сначала очки, затем разница мячей, затем забитые мячи. Регламент CIF может разводить команды с равными очками иначе, поэтому при равенстве очков место в середине сезона может отличаться на одну позицию; итоговое место всегда официальное.</p>
-    <p>В сезоне 2022/23 на сайте нет результатов части матчей 24, 26 и 27 туров, включая два матча Incríveis (26 и 27 туры: одна победа и одно поражение, 3 забитых и 3 пропущенных мяча в сумме). Они добавлены одной поправкой в 27 туре по официальной итоговой таблице, поэтому в списке матчей этих двух игр нет, а места в 24–26 турах того сезона приблизительные.</p>
+    <p>История встреч с соперниками включает матчи лиги и кубка (Taça CIF) с сезона 2014/15; в сезоне 2020/21 команды в таблице турнира нет. Кубковый матч считается по счёту, указанному на сайте: ничья остаётся ничьей, даже если дальше прошла одна из команд.</p>
   </details>
 
 </div>
@@ -425,14 +426,15 @@
   });
 
   dash.calc('rivals', {
-    inputs: ['rounds'],
+    inputs: ['h2h'],
     title: 'История встреч с соперниками',
-    description: 'Все сыгранные матчи Incríveis против каждой команды за шесть сезонов; очки за игру: 3 за победу, 1 за ничью.',
-    fn: (rounds) => {
+    description: 'Все матчи Incríveis в лиге и кубке против каждой команды с сезона 2014/15; очки за игру: 3 за победу, 1 за ничью.',
+    fn: (h2h) => {
       const byOpp = new Map();
-      rounds.filter((r) => r.res).forEach((r) => {
-        const o = byOpp.get(r.opp) || { opp: r.opp, games: 0, w: 0, d: 0, l: 0, gf: 0, ga: 0 };
+      h2h.filter((r) => r.res).forEach((r) => {
+        const o = byOpp.get(r.opp) || { opp: r.opp, games: 0, cup: 0, w: 0, d: 0, l: 0, gf: 0, ga: 0 };
         o.games += 1; o.gf += +r.gf; o.ga += +r.ga;
+        if (r.comp === 'кубок') o.cup += 1;
         if (r.res === 'В') o.w += 1; else if (r.res === 'Н') o.d += 1; else o.l += 1;
         byOpp.set(r.opp, o);
       });
@@ -651,7 +653,7 @@
     dash.data('rivals').data.forEach((r) => {
       const tr = body.insertRow(); tr.dataset.key = r.opp;
       cell(tr, r.opp, 'inc-l');
-      cell(tr, fmtInt(r.games), 'inc-muted'); cell(tr, fmtInt(r.w)); cell(tr, fmtInt(r.d)); cell(tr, fmtInt(r.l));
+      cell(tr, fmtInt(r.games), 'inc-muted'); cell(tr, fmtInt(r.cup), 'inc-muted'); cell(tr, fmtInt(r.w)); cell(tr, fmtInt(r.d)); cell(tr, fmtInt(r.l));
       cell(tr, fmtInt(r.gf)); cell(tr, fmtInt(r.ga)); cell(tr, fmtDec(r.ppg), 'inc-strong');
     });
   });

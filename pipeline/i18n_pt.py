@@ -1,5 +1,7 @@
 """Russian → PT replacements applied to the source page (pipeline/pages/index.ru.html), in order."""
 PAIRS = [
+('>Из них в кубке</th>','>Dos quais na taça</th>'),
+("r.comp === 'кубок'","r.comp === 'taça'"),
 ("Каждый сезон после <span","Cada época ao fim de <span"),
 ("</span> игр</h3>","</span> jogos</h3>"),
 ("Как выглядел каждый сезон, когда было сыграно столько же матчей, сколько сейчас. Место на тот момент расчётное; в двух последних столбцах показано, чем сезон закончился.","Como estava cada época com o mesmo número de jogos disputados que a atual. O lugar nessa altura é calculado; as duas últimas colunas mostram como a época terminou."),
@@ -80,10 +82,10 @@ PAIRS = [
 (">Итог</th>",">Resultado</th>"),(">Очки всего</th>",">Pontos acumulados</th>"),
 # ---- next / rivals
 ('<h2 class="inc-h2">Ближайшие матчи</h2>','<h2 class="inc-h2">Próximos jogos</h2>'),
-("Календарь текущего сезона и история встреч с каждым соперником за все шесть сезонов.","Calendário da época atual e histórico de confrontos com cada adversário nas seis épocas."),
+("Календарь текущего сезона и история встреч с каждым соперником в лиге и кубке с сезона 2014/15.","Calendário da época atual e histórico de confrontos com cada adversário no campeonato e na taça desde a época 2014/15."),
 (">Дата</th>",">Data</th>"),(">Место соперника</th>",">Lugar do adversário</th>"),(">Встреч</th>",">Confrontos</th>"),
-("Соперники за шесть сезонов","Adversários em seis épocas"),
-("Все сыгранные матчи с каждой командой, от самых удобных соперников к самым неудобным (по очкам за игру).","Todos os jogos disputados com cada equipa, dos adversários mais favoráveis aos mais difíceis (por pontos por jogo)."),
+("Соперники: все матчи с 2014 года","Adversários: todos os jogos desde 2014"),
+("Все матчи лиги и кубка с каждой командой с сезона 2014/15, от самых удобных соперников к самым неудобным (по очкам за игру).","Todos os jogos do campeonato e da taça com cada equipa desde a época 2014/15, dos adversários mais favoráveis aos mais difíceis (por pontos por jogo)."),
 # ---- shared table headers
 (">Сезон</th>",">Época</th>"),(">Место</th>",">Lugar</th>"),(">Команд</th>",">Equipas</th>"),(">Игр</th>",">Jogos</th>"),
 (">В</th>",">V</th>"),(">Н</th>",">E</th>"),(">П</th>",">D</th>"),
@@ -94,7 +96,7 @@ PAIRS = [
 ("Как посчитано и чего нет в источнике","Como foi calculado e o que falta na fonte"),
 ("Результаты взяты со страниц истории и результатов турнира на сайте CIF. Очки по турам — это очки, набранные на поле (3 за победу, 1 за ничью). Итоговые очки и места в таблице сезонов официальные; в сезоне 2021/22 официальный итог на одно очко меньше набранного на поле.","Os resultados vêm das páginas de histórico e de resultados do torneio no site do CIF. Os pontos por jornada são os pontos ganhos em campo (3 por vitória, 1 por empate). Os pontos finais e os lugares na tabela de épocas são oficiais; em 2021/22 o total oficial tem menos um ponto do que os ganhos em campo."),
 ("Место после каждого тура рассчитано по результатам всех матчей лиги: сначала очки, затем разница мячей, затем забитые мячи. Регламент CIF может разводить команды с равными очками иначе, поэтому при равенстве очков место в середине сезона может отличаться на одну позицию; итоговое место всегда официальное.","O lugar após cada jornada foi calculado a partir dos resultados de todos os jogos da liga: primeiro os pontos, depois a diferença de golos, depois os golos marcados. O regulamento do CIF pode desempatar de outra forma; por isso, com pontos iguais, o lugar a meio da época pode diferir numa posição. O lugar final é sempre o oficial."),
-("В сезоне 2022/23 на сайте нет результатов части матчей 24, 26 и 27 туров, включая два матча Incríveis (26 и 27 туры: одна победа и одно поражение, 3 забитых и 3 пропущенных мяча в сумме). Они добавлены одной поправкой в 27 туре по официальной итоговой таблице, поэтому в списке матчей этих двух игр нет, а места в 24–26 турах того сезона приблизительные.","Na época 2022/23 faltam no site os resultados de parte dos jogos das jornadas 24, 26 e 27, incluindo dois jogos dos Incríveis (jornadas 26 e 27: uma vitória e uma derrota, 3 golos marcados e 3 sofridos no total). Foram acrescentados numa única correção na jornada 27, com base na classificação final oficial; por isso esses dois jogos não aparecem na lista e os lugares nas jornadas 24–26 dessa época são aproximados."),
+("История встреч с соперниками включает матчи лиги и кубка (Taça CIF) с сезона 2014/15; в сезоне 2020/21 команды в таблице турнира нет. Кубковый матч считается по счёту, указанному на сайте: ничья остаётся ничьей, даже если дальше прошла одна из команд.","O histórico de confrontos inclui os jogos do campeonato e da Taça CIF desde a época 2014/15; em 2020/21 a equipa não consta da classificação do torneio. Um jogo da taça conta pelo resultado indicado no site: um empate fica como empate, mesmo que uma das equipas tenha seguido em frente."),
 # ---- script
 ("'ru-RU'","'pt-PT'"),
 ("['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек']","['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez']"),
@@ -114,7 +116,7 @@ PAIRS = [
 ("title: 'Главные цифры текущего сезона'","title: 'Números principais da época atual'"),
 ("'Официальные показатели текущего сезона, сравнение с лучшим прошлым сезоном и темп: очки за игру, умноженные на число игр в сезоне.'","'Dados oficiais da época atual, comparação com a melhor época anterior e ritmo: pontos por jogo multiplicados pelo número de jogos da época.'"),
 ("title: 'История встреч с соперниками'","title: 'Histórico de confrontos'"),
-("'Все сыгранные матчи Incríveis против каждой команды за шесть сезонов; очки за игру: 3 за победу, 1 за ничью.'","'Todos os jogos disputados pelos Incríveis contra cada equipa em seis épocas; pontos por jogo: 3 por vitória, 1 por empate.'"),
+("'Все матчи Incríveis в лиге и кубке против каждой команды с сезона 2014/15; очки за игру: 3 за победу, 1 за ничью.'","'Todos os jogos dos Incríveis no campeonato e na taça contra cada equipa desde a época 2014/15; pontos por jogo: 3 por vitória, 1 por empate.'"),
 ("r.res === 'В'","r.res === 'V'"),("r.res === 'Н'","r.res === 'E'"),
 ("title: 'Ближайшие матчи с историей встреч'","title: 'Próximos jogos com histórico de confrontos'"),
 ("'Восемь ближайших матчей по календарю, текущее место соперника и итог прошлых встреч с ним.'","'Os próximos oito jogos do calendário, o lugar atual do adversário e o balanço dos confrontos anteriores.'"),

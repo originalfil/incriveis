@@ -27,15 +27,20 @@ def dump(path, value):
 
 def core(snapshot):
     """The snapshot without the fetch time, for comparing two of them."""
-    return None if snapshot is None else {'table': snapshot['table'], 'rounds': snapshot['rounds']}
+    return None if snapshot is None else {'table': snapshot['table'], 'rounds': snapshot['rounds'], 'cup': snapshot.get('cup', {})}
 
 
 def played(snapshot):
     out = {}
-    for n, matches in (snapshot or {'rounds': {}})['rounds'].items():
+    snapshot = snapshot or {'rounds': {}}
+    for n, matches in snapshot['rounds'].items():
         for m in matches:
             if m['hg'] is not None:
-                out[(int(n), m['home'], m['away'])] = (m['hg'], m['ag'])
+                out[(f'тур {int(n)}', m['home'], m['away'])] = (m['hg'], m['ag'])
+    for stage, matches in snapshot.get('cup', {}).items():
+        for m in matches:
+            if m['hg'] is not None:
+                out[(f'кубок, {stage}', m['home'], m['away'])] = (m['hg'], m['ag'])
     return out
 
 
@@ -58,7 +63,7 @@ def make_report(config, current, published, datasets, diffs, warnings):
         'last_match': last and {'round': last['round'], 'opp': last['opp'], 'venue': last['venue'], 'gf': last['gf'], 'ga': last['ga'], 'res': last['res']},
         'place_before': before and before['pos'],
         'new_results_league': len(new_all), 'changed_or_removed_results': len(removed),
-        'new_results_team': [{'round': k[0], 'home': k[1], 'away': k[2], 'score': f'{new_all[k][0]}:{new_all[k][1]}'} for k in new_mine],
+        'new_results_team': [{'stage': k[0], 'home': k[1], 'away': k[2], 'score': f'{new_all[k][0]}:{new_all[k][1]}'} for k in new_mine],
         'next_fixture': nxt,
         'preview_url': config['base_url'] + '/preview/', 'live_url': config['base_url'] + '/',
     }
@@ -69,10 +74,10 @@ def make_report(config, current, published, datasets, diffs, warnings):
     else:
         if new_mine:
             for k in new_mine:
-                lines.append(f'- Новый результат команды: тур {k[0]}, {k[1]} {new_all[k][0]}:{new_all[k][1]} {k[2]}')
+                lines.append(f'- Новый результат команды: {k[0]}, {k[1]} {new_all[k][0]}:{new_all[k][1]} {k[2]}')
         else:
-            lines.append('- Новых результатов Incríveis нет; изменились другие матчи лиги или таблица.')
-        lines.append(f'- Новых или изменённых результатов лиги: {len(new_all)}' + (f'; исчезло с сайта: {len(removed)}' if removed else ''))
+            lines.append('- Новых результатов Incríveis нет; изменились другие матчи или таблица.')
+        lines.append(f'- Новых или изменённых результатов лиги и кубка: {len(new_all)}' + (f'; исчезло с сайта: {len(removed)}' if removed else ''))
     if last:
         lines.append(f'- Последний матч: тур {last["round"]}, {last["opp"]} ({last["venue"]}), {last["gf"]}:{last["ga"]}, {RES_WORD[last["res"]]}')
     place_note = f' (после предыдущего матча было {before["pos"]})' if before else ''
@@ -94,7 +99,8 @@ def make_report(config, current, published, datasets, diffs, warnings):
 
 def main():
     config = load(HERE / 'config.json')
-    history = load(HERE / 'history.json')
+    archive = load(HERE / 'archive.json')
+    history = {s: d for s, d in archive.items() if s >= config['chart_from']}
     previous = load(ROOT / 'data/current.json')
     published = load(ROOT / 'data/published.json')
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
@@ -113,7 +119,7 @@ def main():
         current = previous  # keep the old fetch time so that nothing is rewritten
     else:
         dump(ROOT / 'data/current.json', current)
-    datasets, warnings = build_datasets(history, current)
+    datasets, warnings = build_datasets(history, current, archive)
     diffs = check_table(current['table'], current['rounds'])
     build_site(ROOT / 'docs/preview', datasets, current['fetched_at'][:10], config['base_url'], preview=True)
     report, text = make_report(config, current, published, datasets, diffs, warnings)

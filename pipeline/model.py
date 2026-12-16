@@ -4,16 +4,14 @@ Values are produced in Russian (the language of the source page) and localised b
 """
 TEAM = 'Incríveis'
 TOTAL_ROUNDS = 34
-# Seasons where the CIF website lacks some results: every team is reconciled with the official
-# final table at this matchday (see the note at the foot of the page).
-RECONCILE_AT = {'2022-2023': 27}
-NO_RESULT, POSTPONED = 'нет результата на сайте CIF', 'матч перенесён'
+POSTPONED = 'матч перенесён'
+LEAGUE, CUP = 'лига', 'кубок'
 
 VALUES = {
     'pt': {'дома': 'casa', 'в гостях': 'fora', 'В': 'V', 'Н': 'E', 'П': 'D', 'идёт': 'em curso', 'завершён': 'concluída',
-           NO_RESULT: 'sem resultado no site do CIF', POSTPONED: 'jogo adiado'},
+           POSTPONED: 'jogo adiado', LEAGUE: 'campeonato', CUP: 'taça'},
     'en': {'дома': 'home', 'в гостях': 'away', 'В': 'W', 'Н': 'D', 'П': 'L', 'идёт': 'ongoing', 'завершён': 'finished',
-           NO_RESULT: 'no result on the CIF website', POSTPONED: 'match postponed'},
+           POSTPONED: 'match postponed', LEAGUE: 'league', CUP: 'cup'},
 }
 
 
@@ -70,11 +68,6 @@ def season_rows(season, data, current):
     lab = label(season)
     played_rounds = [n for n, ms in rounds.items() if any(m['hg'] is not None for m in ms)]
     last_round = max(played_rounds) if played_rounds else 0
-    reconcile = RECONCILE_AT.get(season)
-    lump = None
-    if reconcile:
-        known = standings_from_results(table, data['rounds'])
-        lump = {t: {k: official[t][o] - known[t][k] for o, k in (('w', 'W'), ('d', 'D'), ('l', 'L'), ('gf', 'GF'), ('ga', 'GA'))} for t in teams}
     st = {t: blank() for t in teams}
     round_rows, fixtures, warnings = [], [], []
     for n in range(1, TOTAL_ROUNDS + 1):
@@ -89,23 +82,13 @@ def season_rows(season, data, current):
                     mine.update(gf=gf, ga=ga, res='В' if gf > ga else 'Н' if gf == ga else 'П')
             if m['hg'] is not None:
                 apply(st[m['home']], m['hg'], m['ag']); apply(st[m['away']], m['ag'], m['hg'])
-        if lump and n == reconcile:
-            for t in teams:
-                d = lump[t]
-                for k in ('W', 'D', 'L', 'GF', 'GA'):
-                    st[t][k] += d[k]
-                st[t]['P'] += d['W'] + d['D'] + d['L']; st[t]['Pts'] += 3 * d['W'] + d['D']
         if mine and mine['res'] == '':
             fixtures.append({'round': n, 'date': mine['date'] or '', 'opp': mine['opp'], 'venue': mine['venue']})
         if n > last_round:
             continue
         rank = sorted(teams, key=lambda t: (-st[t]['Pts'], -(st[t]['GF'] - st[t]['GA']), -st[t]['GF'], t))
         pos = rank.index(TEAM) + 1
-        note = ''
-        if reconcile and n in (reconcile - 1, reconcile) and not mine:
-            note = NO_RESULT
-        if mine and mine['res'] == '':
-            note = POSTPONED
+        note = POSTPONED if mine and mine['res'] == '' else ''
         if n == last_round and pos != official[TEAM]['pos']:
             # the official table decides the latest position (tie-breaks, deductions)
             if current:
@@ -129,8 +112,33 @@ def season_rows(season, data, current):
     return season_row, round_rows, fixtures, warnings
 
 
-def build_datasets(history, current):
-    """history: {season: data} for finished seasons; current: data for the season in progress."""
+def h2h_rows(archive, current):
+    """Every played league and cup match of the team, all archived seasons plus the current one."""
+    rows = []
+
+    def add(season, comp, stage, m):
+        if TEAM not in (m['home'], m['away']) or m['hg'] is None:
+            return
+        home = m['home'] == TEAM
+        gf, ga = (m['hg'], m['ag']) if home else (m['ag'], m['hg'])
+        rows.append({'key': f'{label(season)}-{len(rows) + 1:03d}', 'season': label(season), 'comp': comp, 'stage': stage,
+                     'opp': m['away'] if home else m['home'], 'venue': 'дома' if home else 'в гостях',
+                     'gf': gf, 'ga': ga, 'res': 'В' if gf > ga else 'Н' if gf == ga else 'П'})
+
+    seasons = [(s, archive[s]) for s in sorted(archive)] + [(current['season'], current)]
+    for season, data in seasons:
+        for n in sorted(data['rounds'], key=int):
+            for m in data['rounds'][n]:
+                add(season, LEAGUE, str(n), m)
+        for stage, matches in data.get('cup', {}).items():
+            for m in matches:
+                add(season, CUP, stage, m)
+    return rows
+
+
+def build_datasets(history, current, archive=None):
+    """history: {season: data} for the finished seasons shown in the charts; current: the season in
+    progress; archive: every finished season on record, for the head-to-head history."""
     seasons, rounds, fixtures, warnings = [], [], [], []
     for season in sorted(history):
         s, r, _, _ = season_rows(season, history[season], False)
@@ -140,7 +148,8 @@ def build_datasets(history, current):
     fixtures = sorted(f, key=lambda x: (x['date'] or '9999', x['round']))
     standings = [{'pos': t['pos'], 'team': t['team'], 'games': t['games'], 'pts': t['pts'], 'w': t['w'], 'd': t['d'], 'l': t['l'],
                   'gf': t['gf'], 'ga': t['ga'], 'gd': t['gd']} for t in current['table']]
-    return {'seasons': seasons, 'rounds': rounds, 'fixtures': fixtures, 'standings': standings}, warnings
+    h2h = h2h_rows(archive if archive is not None else history, current)
+    return {'seasons': seasons, 'rounds': rounds, 'fixtures': fixtures, 'standings': standings, 'h2h': h2h}, warnings
 
 
 def localize(datasets, lang):
@@ -158,4 +167,5 @@ COLUMNS = {
     'rounds': ['key', 'season', 'round', 'opp', 'venue', 'gf', 'ga', 'res', 'games', 'pts', 'gf_cum', 'ga_cum', 'pos', 'note'],
     'fixtures': ['round', 'date', 'opp', 'venue'],
     'standings': ['pos', 'team', 'games', 'pts', 'w', 'd', 'l', 'gf', 'ga', 'gd'],
+    'h2h': ['key', 'season', 'comp', 'stage', 'opp', 'venue', 'gf', 'ga', 'res'],
 }

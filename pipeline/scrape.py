@@ -13,6 +13,8 @@ MONTHS = {'janeiro': 1, 'fevereiro': 2, 'março': 3, 'marco': 3, 'abril': 4, 'ma
           'julho': 7, 'agosto': 8, 'setembro': 9, 'outubro': 10, 'novembro': 11, 'dezembro': 12}
 HEADERS = {'#': 'pos', 'equipa': 'team', 'pts': 'pts', 'jgs': 'games', 'v': 'w', 'e': 'd', 'd': 'l',
            'gm': 'gf', 'gs': 'ga', 'dif. g': 'gd'}
+CUP_STAGES = [('pre-eliminatoria', 'Pré-eliminatória'), ('primeira-eliminatoria', 'Primeira eliminatória'),
+              ('segunda-eliminatoria', 'Segunda eliminatória'), ('meias-finais', 'Meias finais'), ('final', 'Final')]
 UA = 'Mozilla/5.0 (compatible; incriveis-page updater; +https://github.com/originalfil/incriveis)'
 
 
@@ -78,7 +80,9 @@ def parse_date(label):
 def parse_round(page):
     start = page.find('class="holder-resultados"')
     if start < 0:
-        raise ScrapeError('results block not found on a resultados page')
+        if 'class="games-list"' in page:
+            raise ScrapeError('results block not found on a page that lists matches')
+        return []
     matches, date = [], None
     for tok in TOKEN.finditer(page, start):
         if tok.group(1):
@@ -111,6 +115,12 @@ def fetch_current(config, pause=0.4):
         time.sleep(pause)
     if not rounds:
         raise ScrapeError('no matches found on any resultados page')
+    cup = {}
+    for slug, stage in CUP_STAGES:
+        matches = parse_round(get(f'{base}/taca/{slug}'))
+        if matches:
+            cup[stage] = matches
+        time.sleep(pause)
     return {'season': config['season'], 'name': config['name'],
             'fetched_at': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
-            'table': table, 'rounds': rounds}
+            'table': table, 'rounds': rounds, 'cup': cup}

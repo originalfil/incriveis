@@ -11,12 +11,13 @@ from update import ROOT, HERE, core, dump, load, make_report
 
 def main():
     config = load(HERE / 'config.json')
-    history = load(HERE / 'history.json')
+    archive = load(HERE / 'archive.json')
+    history = {s: d for s, d in archive.items() if s >= config['chart_from']}
     current = load(ROOT / 'data/current.json')
     if current is None:
         print('Nothing to publish: data/current.json is missing.')
         return 1
-    datasets, warnings = build_datasets(history, current)
+    datasets, warnings = build_datasets(history, current, archive)
     build_site(ROOT / 'docs', datasets, current['fetched_at'][:10], config['base_url'], preview=False, keep=('preview',))
     dump(ROOT / 'data/published.json', current)
     report, text = make_report(config, current, current, datasets, check_table(current['table'], current['rounds']), warnings)

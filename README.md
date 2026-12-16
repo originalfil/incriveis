@@ -14,8 +14,10 @@ Unofficial team page: Incríveis points, league position and goals by matchday i
 ## Layout
 
 - `pipeline/pages/index.ru.html` — the page (Russian source); `i18n_pt.py` and `i18n_en.py` hold its translations
-- `pipeline/history.json` — the five finished seasons; `pipeline/config.json` — the current season
+- `pipeline/archive.json` — every finished season since 2014/15 (league and cup matches, final tables), collected by `pipeline/archive.py`; `pipeline/config.json` — the current season and the first season shown in the charts
 - `pipeline/scrape.py`, `model.py`, `sitegen.py` — reading the website, the numbers, the site
 - Standard-library Python only; `pipeline/vendor/d3.min.js` is D3 v7 (ISC licence)
 
-A new season: move the finished one from `data/current.json` into `pipeline/history.json` and update `pipeline/config.json`.
+A new season: run the `archive` workflow (it adds the finished season to `pipeline/archive.json`) and update `pipeline/config.json`.
+
+The CIF history pages sometimes leave out part of a season's matches, differently on each request; `archive.py` reads a page repeatedly and merges the answers until the match count agrees with the final table.

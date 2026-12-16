@@ -14,7 +14,7 @@ D3 = (HERE / 'vendor/d3.min.js').read_text(encoding='utf-8')
 LOGO = (HERE / 'brand/logo_192.png').read_bytes()
 FAVICON = (HERE / 'brand/logo_64.png').read_bytes()
 PAIRS = {'pt': i18n_pt.PAIRS, 'en': i18n_en.PAIRS}
-DATASETS = ['seasons', 'rounds', 'fixtures', 'standings']
+DATASETS = ['seasons', 'rounds', 'fixtures', 'standings', 'h2h']
 
 LANGS = {
   'pt': dict(path='', html_lang='pt-PT', label='PT',
