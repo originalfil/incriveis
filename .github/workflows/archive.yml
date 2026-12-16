@@ -1,0 +1,22 @@
+name: archive
+# One-off: rebuilds pipeline/archive.json (finished seasons: league and cup matches) from the CIF history pages.
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.trigger-archive']
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python pipeline/archive.py 2014 2025 | tee report/archive.log
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A pipeline/archive.json report/archive.log
+          if git diff --cached --quiet; then echo "nothing to commit"; else git commit -m "archive: finished seasons from the CIF history pages" && git pull --rebase -q origin main && git push; fi

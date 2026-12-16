@@ -1,0 +1,72 @@
+"""One-off collector: reads the CIF history pages of finished seasons into pipeline/archive.json.
+
+For every season it stores the tournament name, the official final table, all league matches
+by matchday and all cup (Taça CIF) matches by stage. Run it when a season ends or to rebuild
+the archive:  python pipeline/archive.py 2014 2025
+"""
+import html
+import json
+import pathlib
+import re
+import sys
+import time
+
+from scrape import ScrapeError, get, text
+
+HERE = pathlib.Path(__file__).resolve().parent
+BLOCK = re.compile(r'<li class="frst">\s*<h2>(.*?)</h2>\s*</li>\s*<li class="secnd">(.*?)</li>', re.S)
+MATCH = re.compile(r'<p>\s*(.*?)\s*<b>\s*(\d*)\s*</b>\s*-\s*(.*?)\s*<b>\s*(\d*)\s*</b>\s*</p>', re.S)
+COLS = {'#': 'pos', 'equipa': 'team', 'jgs': 'games', 'pts': 'pts', 'v': 'w', 'e': 'd', 'd': 'l', 'gm': 'gf', 'gs': 'ga', 'dif. g': 'gd'}
+
+
+def parse_history(page, season):
+    stated = re.search(r'Na época\s+(\d{4})-(\d{4})\s+jogou-se o\s+([^<]+)', page)
+    if not stated or f'{stated.group(1)}-{stated.group(2)}' != season:
+        return None  # the site answers unknown seasons with another season's page
+    table = []
+    m = re.search(r'<table[^>]*class="global-table"[^>]*>(.*?)</table>', page, re.S)
+    if m:
+        rows = re.findall(r'<tr[^>]*>(.*?)</tr>', m.group(1), re.S)
+        head = [h for h in (text(c).lower() for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', rows[0], re.S)) if h]
+        for row in rows[1:]:
+            cells = [c for c in (text(c) for c in re.findall(r'<td[^>]*>(.*?)</td>', row, re.S)) if c != '']
+            if len(cells) != len(head):
+                continue
+            rec = {COLS[h]: (v if COLS[h] == 'team' else int(v)) for h, v in zip(head, cells) if h in COLS}
+            table.append(rec)
+    league, cup = {}, {}
+    for stage, body in BLOCK.findall(page):
+        stage = text(stage)
+        matches = []
+        for home, hg, away, ag in MATCH.findall(body):
+            if hg == '' or ag == '':
+                continue
+            matches.append({'home': text(home), 'away': text(away), 'hg': int(hg), 'ag': int(ag)})
+        jornada = re.match(r'(\d+)ª\s*Jornada', stage)
+        if jornada:
+            league.setdefault(jornada.group(1), []).extend(matches)
+        elif matches:
+            cup.setdefault(stage, []).extend(matches)
+    return {'name': html.unescape(stated.group(3)).strip(), 'table': table, 'rounds': league, 'cup': cup}
+
+
+def main(first, last):
+    out = {}
+    for year in range(first, last + 1):
+        season = f'{year}-{year + 1}'
+        try:
+            data = parse_history(get(f'https://www.cif.org.pt/futebol/torneio-cif-{season}/historico'), season)
+        except ScrapeError as exc:
+            print(f'{season}: {exc}'); continue
+        if not data:
+            print(f'{season}: no history page'); continue
+        out[season] = data
+        n = sum(len(v) for v in data['rounds'].values()); c = sum(len(v) for v in data['cup'].values())
+        print(f"{season}: {data['name']}; teams {len(data['table'])}; league matches {n} in {len(data['rounds'])} matchdays; cup matches {c} in stages {list(data['cup'])}")
+        time.sleep(0.5)
+    (HERE / 'archive.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(int(sys.argv[1]), int(sys.argv[2])))
