@@ -14,13 +14,14 @@ import time
 from scrape import ScrapeError, get, text
 
 HERE = pathlib.Path(__file__).resolve().parent
-BLOCK = re.compile(r'<li class="frst">\s*<h2>(.*?)</h2>\s*</li>\s*<li class="secnd">(.*?)</li>', re.S)
-MATCH = re.compile(r'<p>\s*(.*?)\s*<b>\s*(\d*)\s*</b>\s*-\s*(.*?)\s*<b>\s*(\d*)\s*</b>\s*</p>', re.S)
+# The pages leave <p> and <li> unclosed, so a block runs from one stage heading to the next.
+HEADING = re.compile(r'<li class="frst">\s*<h2>(.*?)</h2>', re.S)
+MATCH = re.compile(r'<p>\s*([^<]*?)\s*<b>\s*(\d*)\s*</b>\s*-\s*([^<]*?)\s*<b>\s*(\d*)\s*</b>', re.S)
 COLS = {'#': 'pos', 'equipa': 'team', 'jgs': 'games', 'pts': 'pts', 'v': 'w', 'e': 'd', 'd': 'l', 'gm': 'gf', 'gs': 'ga', 'dif. g': 'gd'}
 
 
 def parse_history(page, season):
-    stated = re.search(r'Na época\s+(\d{4})-(\d{4})\s+jogou-se o\s+([^<]+)', page)
+    stated = re.search(r'Na época\s+(\d{4})-(\d{4})\s+jogou-se o\s+([^,<]+)', page)
     if not stated or f'{stated.group(1)}-{stated.group(2)}' != season:
         return None  # the site answers unknown seasons with another season's page
     table = []
@@ -35,8 +36,12 @@ def parse_history(page, season):
             rec = {COLS[h]: (v if COLS[h] == 'team' else int(v)) for h, v in zip(head, cells) if h in COLS}
             table.append(rec)
     league, cup = {}, {}
-    for stage, body in BLOCK.findall(page):
-        stage = text(stage)
+    heads = list(HEADING.finditer(page))
+    for i, head in enumerate(heads):
+        stage = text(head.group(1))
+        end = heads[i + 1].start() if i + 1 < len(heads) else len(page)
+        stop = page.find('</dd>', head.end(), end)
+        body = page[head.end():stop if stop > 0 else end]
         matches = []
         for home, hg, away, ag in MATCH.findall(body):
             if hg == '' or ag == '':
