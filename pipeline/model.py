@@ -86,20 +86,25 @@ def season_rows(season, data, current):
             fixtures.append({'round': n, 'date': mine['date'] or '', 'opp': mine['opp'], 'venue': mine['venue']})
         if n > last_round:
             continue
+        # A matchday without the team is a bye only when the rest of the league played it. A matchday
+        # that was not played, or holds just a stray rearranged match, gets no row (2019/20 was cut short).
+        played_here = sum(1 for m in rounds.get(n, []) if m['hg'] is not None)
+        if not mine and played_here < len(teams) // 4:
+            continue
         rank = sorted(teams, key=lambda t: (-st[t]['Pts'], -(st[t]['GF'] - st[t]['GA']), -st[t]['GF'], t))
         pos = rank.index(TEAM) + 1
         note = POSTPONED if mine and mine['res'] == '' else ''
-        if n == last_round and pos != official[TEAM]['pos']:
-            # the official table decides the latest position (tie-breaks, deductions)
-            if current:
-                warnings.append(f'место по расчёту {pos}, в официальной таблице {official[TEAM]["pos"]}: показано официальное')
-            pos = official[TEAM]['pos']
         x = st[TEAM]
         played = bool(mine and mine['res'])
         round_rows.append({'key': f'{lab}-{n:02d}', 'season': lab, 'round': n,
                            'opp': mine['opp'] if played else '', 'venue': mine['venue'] if played else '',
                            'gf': mine['gf'] if played else '', 'ga': mine['ga'] if played else '', 'res': mine['res'] if played else '',
                            'games': x['P'], 'pts': x['Pts'], 'gf_cum': x['GF'], 'ga_cum': x['GA'], 'pos': pos, 'note': note})
+    if round_rows and round_rows[-1]['pos'] != official[TEAM]['pos']:
+        # the official table decides the latest position (tie-breaks, deductions)
+        if current:
+            warnings.append(f'место по расчёту {round_rows[-1]["pos"]}, в официальной таблице {official[TEAM]["pos"]}: показано официальное')
+        round_rows[-1]['pos'] = official[TEAM]['pos']
     o = official[TEAM]
     leader = min(table, key=lambda t: t['pos'])
     season_row = {'season': lab, 'tournament': data['name'], 'status': 'идёт' if current else 'завершён', 'teams': len(teams),

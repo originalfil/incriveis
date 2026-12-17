@@ -134,7 +134,7 @@ PAIRS = [
 ("'забито', `${fmtDec(r.values[0])} за игру · всего ${r.gf}`","'marcados', `${fmtDec(r.values[0])} por jogo · total ${r.gf}`"),
 ("'пропущено', `${fmtDec(r.values[1])} за игру · всего ${r.ga}`","'sofridos', `${fmtDec(r.values[1])} por jogo · total ${r.ga}`"),
 ("`${s.season} (идёт)`","`${s.season} (em curso)`"),
-("'команда пропускала тур'","'a equipa folgou'"),
+("'у команды выходной по календарю'","'a equipa folgou nesta jornada'"),
 ("`Очки Incríveis по турам, сезон ${selectedSeason()}`","`Pontos dos Incríveis por jornada, época ${selectedSeason()}`"),
 ("'очки всего'","'pontos acumulados'"),
 ("`Забитые и пропущенные мячи Incríveis в каждом матче, сезон ${selectedSeason()}`","`Golos marcados e sofridos pelos Incríveis em cada jogo, época ${selectedSeason()}`"),
@@ -142,5 +142,5 @@ PAIRS = [
 ("tipRow(color(1), 'пропущено', String(row.ga))","tipRow(color(1), 'sofridos', String(row.ga))"),
 ("`Место Incríveis в таблице по турам, сезон ${selectedSeason()}`","`Lugar dos Incríveis na tabela por jornada, época ${selectedSeason()}`"),
 ("tipRow(null, 'место',","tipRow(null, 'lugar',"),("tipRow(null, 'очки',","tipRow(null, 'pontos',"),
-("'пропуск тура'","'folga'"),
+("'выходной по календарю'","'folga no calendário'"),
 ]

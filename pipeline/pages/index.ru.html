@@ -739,7 +739,7 @@
   });
 
   const seasonRows = () => { const season = selectedSeason(); return roundRows().filter((r) => r.season === season); };
-  const matchLine = (r) => (r.res ? `${r.opp}, ${r.venue}: ${r.gf}:${r.ga} (${RES_WORD[r.res]})` : r.note ? r.note : 'команда пропускала тур');
+  const matchLine = (r) => (r.res ? `${r.opp}, ${r.venue}: ${r.gf}:${r.ga} (${RES_WORD[r.res]})` : r.note ? r.note : 'у команды выходной по календарю');
 
   dash.draw('season-points', (el) => {
     if (hold(el, statusOf('rounds', 'seasons'))) return;
@@ -819,7 +819,7 @@
         cell(tr, r.opp, 'inc-l'); cell(tr, r.venue, 'inc-l inc-muted'); cell(tr, fmtInt(r.gf)); cell(tr, fmtInt(r.ga));
         const td = tr.insertCell(); const b = document.createElement('span'); b.className = `inc-badge inc-badge-${RES_CLASS[r.res]}`; b.textContent = r.res; b.title = RES_WORD[r.res]; td.append(b);
       } else {
-        cell(tr, r.note || 'пропуск тура', 'inc-l inc-muted'); cell(tr, '', 'inc-l'); cell(tr, '—', 'inc-muted'); cell(tr, '—', 'inc-muted'); cell(tr, '', '');
+        cell(tr, r.note || 'выходной по календарю', 'inc-l inc-muted'); cell(tr, '', 'inc-l'); cell(tr, '—', 'inc-muted'); cell(tr, '—', 'inc-muted'); cell(tr, '', '');
       }
       cell(tr, fmtInt(r.pts), 'inc-strong'); cell(tr, fmtInt(r.pos));
     });

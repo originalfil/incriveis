@@ -124,7 +124,7 @@ PAIRS = [
 ("'забито', `${fmtDec(r.values[0])} за игру · всего ${r.gf}`","'scored', `${fmtDec(r.values[0])} per game · total ${r.gf}`"),
 ("'пропущено', `${fmtDec(r.values[1])} за игру · всего ${r.ga}`","'conceded', `${fmtDec(r.values[1])} per game · total ${r.ga}`"),
 ("`${s.season} (идёт)`","`${s.season} (ongoing)`"),
-("'команда пропускала тур'","'the team had a bye'"),
+("'у команды выходной по календарю'","'the team had a bye this matchday'"),
 ("`Очки Incríveis по турам, сезон ${selectedSeason()}`","`Incríveis points by matchday, season ${selectedSeason()}`"),
 ("'очки всего'","'total points'"),
 ("`Забитые и пропущенные мячи Incríveis в каждом матче, сезон ${selectedSeason()}`","`Incríveis goals scored and conceded in each match, season ${selectedSeason()}`"),
@@ -132,6 +132,6 @@ PAIRS = [
 ("tipRow(color(1), 'пропущено', String(row.ga))","tipRow(color(1), 'conceded', String(row.ga))"),
 ("`Место Incríveis в таблице по турам, сезон ${selectedSeason()}`","`Incríveis league position by matchday, season ${selectedSeason()}`"),
 ("tipRow(null, 'место',","tipRow(null, 'position',"),("tipRow(null, 'очки',","tipRow(null, 'points',"),
-("'пропуск тура'","'bye'"),
+("'выходной по календарю'","'bye (no match scheduled)'"),
 ("  const round2 = (v) => Math.round(v * 100) / 100;","  const round2 = (v) => Math.round(v * 100) / 100;\n  const ord = (n) => { const t = ['th', 'st', 'nd', 'rd']; const v = n % 100; return n + (t[(v - 20) % 10] || t[v] || t[0]); };"),
 ]
