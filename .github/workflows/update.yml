@@ -1,9 +1,10 @@
 name: update
-# Reads the CIF website, rebuilds the data and the draft page (docs/preview/) and writes report/.
-# The public page (docs/) changes only when pipeline/promote.py is run after a review.
+# Reads the CIF website, rebuilds the data and publishes the page (docs/) when there are new results.
+# New data is held back only if it fails the sanity gate in pipeline/update.py (hold_reason);
+# the run then fails so that GitHub sends a notification.
 on:
   schedule:
-    - cron: '30 6 * * 1,2'   # Monday and Tuesday morning (UTC)
+    - cron: '30 6 * * 6,0,1'   # Saturday, Sunday and Monday morning (UTC)
   workflow_dispatch:
   push:
     paths: ['.trigger']
@@ -20,12 +21,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Update data and draft
-        run: python pipeline/update.py
+      - name: Update data and publish
+        run: python pipeline/update.py --publish
       - name: Commit the result
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data docs/preview report
-          if git diff --cached --quiet; then echo "nothing to commit"; else git commit -m "update: data and draft from the CIF website" && git pull --rebase -q origin main && git push; fi
+          git add -A data docs report
+          if git diff --cached --quiet; then echo "nothing to commit"; else git commit -m "update: data from the CIF website" && git pull --rebase -q origin main && git push; fi

@@ -97,6 +97,24 @@ def make_report(config, current, published, datasets, diffs, warnings):
     return report, '\n'.join(lines)
 
 
+def hold_reason(current, published, diffs):
+    """Why new data must not be published without a person looking at it, or None.
+
+    A table that is one match behind the results (or carries a points deduction) is normal and is
+    published; data that lost results or teams, or disagrees by more than one match, is held back."""
+    if published is None:
+        return None
+    if len(current['table']) != len(published['table']):
+        return f"the league table has {len(current['table'])} teams, the published one {len(published['table'])}"
+    lost = [k for k in played(published) if k not in played(current)]
+    if lost:
+        return f'{len(lost)} published result(s) are no longer on the website, e.g. {lost[0][0]}: {lost[0][1]} v {lost[0][2]}'
+    far = [d for d in diffs if d['field'] == 'games' and (d['official'] is None or abs(d['official'] - d['computed']) > 1)]
+    if far:
+        return f"the table and the results disagree by more than one match for {far[0]['team']}"
+    return None
+
+
 def main():
     config = load(HERE / 'config.json')
     archive = load(HERE / 'archive.json')
@@ -125,10 +143,22 @@ def main():
     report, text = make_report(config, current, published, datasets, diffs, warnings)
     dump(ROOT / 'report/report.json', report)
     (ROOT / 'report/REPORT.md').write_text(text, encoding='utf-8')
-    dump(ROOT / 'report/last_run.json', {'ran_at': now, 'ok': True, 'changed': changed, 'pending': report['pending'], 'checks_ok': report['checks_ok'],
-                                          'message': 'new data' if changed else 'no change on the CIF website'})
+    status = {'ran_at': now, 'ok': True, 'changed': changed, 'pending': report['pending'], 'checks_ok': report['checks_ok'],
+              'published': False, 'held': None, 'message': 'new data' if changed else 'no change on the CIF website'}
     print(text)
-    return 0
+    code = 0
+    if '--publish' in sys.argv and report['pending']:
+        held = hold_reason(current, published, diffs)
+        if held:
+            status.update(held=held, message='new data, NOT published: ' + held)
+            print(f'NOT PUBLISHED: {held}')
+            code = 2
+        else:
+            import promote  # imported here because promote itself imports this module
+            promote.main()
+            status.update(published=True, pending=False, message='new data, published')
+    dump(ROOT / 'report/last_run.json', status)
+    return code
 
 
 if __name__ == '__main__':

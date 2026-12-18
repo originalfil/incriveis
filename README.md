@@ -8,8 +8,9 @@ Unofficial team page: Incríveis points, league position and goals by matchday i
 
 ## How it updates
 
-1. `pipeline/update.py` (GitHub Actions, Monday and Tuesday morning, or on a push that changes `.trigger`) reads the official table and all matchdays of the current season, saves them to `data/current.json`, recomputes everything, compares the table computed from results with the official one, builds the draft into `docs/preview/` and writes `report/REPORT.md` and `report/report.json`.
-2. After a review, `python pipeline/promote.py` rebuilds the public page in `docs/` from the same data and records it in `data/published.json`. Nothing is published without this step.
+1. `pipeline/update.py --publish` (GitHub Actions, Saturday, Sunday and Monday morning, or on a push that changes `.trigger`) reads the official table, all matchdays and the cup stages of the current season, saves them to `data/current.json`, recomputes everything and compares the table computed from results with the official one.
+2. If there are new results and the data passes the sanity gate (`hold_reason` in `update.py`), the public page in `docs/` is rebuilt straight away and the snapshot is recorded in `data/published.json`. Otherwise only the draft in `docs/preview/` changes, the run fails and GitHub notifies the owner; `python pipeline/promote.py` publishes it by hand.
+3. `report/REPORT.md`, `report/report.json` and `report/last_run.json` say what the last run found and did.
 
 ## Layout
 

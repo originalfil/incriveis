@@ -1,5 +1,9 @@
 """Russian → EN replacements applied to the source page (pipeline/pages/index.ru.html), in order."""
 PAIRS = [
+('>Команда</th>','>Team</th>'),
+('</span> с сайта CIF.</p>','</span> from the CIF website.</p>'),
+('Официальная таблица сезона <span','Official table of season <span'),
+('<h2 class="inc-h2">Турнирная таблица</h2>','<h2 class="inc-h2">League table</h2>'),
 ('>Из них в кубке</th>','>Of which cup</th>'),
 ("r.comp === 'кубок'","r.comp === 'cup'"),
 ("Каждый сезон после <span","Each season after <span"),

@@ -176,6 +176,32 @@ body::before{content:"";display:block;height:12px;background:repeating-linear-gr
     </div>
   </section>
 
+  <section id="league-table" class="inc-section">
+    <h2 class="inc-h2">League table</h2>
+    <p class="inc-sub">Official table of season <span data-draw="hv" data-source="headline" data-field="season" data-row="0">—</span> from the CIF website.</p>
+    <div class="inc-card" id="table-standings" data-embeddable>
+      <div class="inc-scroll">
+        <table class="inc-table" data-source="standings" data-row-key="team">
+          <thead>
+            <tr>
+              <th data-field="pos">#</th>
+              <th class="inc-l" data-field="team">Team</th>
+              <th data-field="pts">Points</th>
+              <th data-field="games">Games</th>
+              <th data-field="w">W</th>
+              <th data-field="d">D</th>
+              <th data-field="l">L</th>
+              <th data-field="gf">Scored</th>
+              <th data-field="ga">Conceded</th>
+              <th data-field="gd">Difference</th>
+            </tr>
+          </thead>
+          <tbody data-draw="standing-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <section id="versus" class="inc-section">
     <h2 class="inc-h2">Current season vs the best previous one</h2>
     <p class="inc-sub">Seasons <span data-draw="hv" data-source="headline" data-field="season" data-row="0">—</span> and <span data-draw="hv" data-source="headline" data-field="best_season" data-row="0">—</span> after <span data-draw="hv" data-source="headline" data-field="games" data-row="0">—</span> games. The difference is coloured by meaning: green where the current season is better.</p>
@@ -423,6 +449,7 @@ body::before{content:"";display:block;height:12px;background:repeating-linear-gr
   const round2 = (v) => Math.round(v * 100) / 100;
   const ord = (n) => { const t = ['th', 'st', 'nd', 'rd']; const v = n % 100; return n + (t[(v - 20) % 10] || t[v] || t[0]); };
   const TOTAL_ROUNDS = 34;
+  const TEAM_NAME = 'Incríveis';
   const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const RES_WORD = { 'W': 'win', 'D': 'draw', 'L': 'loss' };
   const RES_CLASS = { 'W': 'w', 'D': 'd', 'L': 'l' };
@@ -695,6 +722,19 @@ body::before{content:"";display:block;height:12px;background:repeating-linear-gr
       cell(tr, f(r.best));
       cell(tr, fmtSigned(r.diff, dec), r.tone > 0 ? 'inc-good inc-strong' : r.tone < 0 ? 'inc-bad inc-strong' : 'inc-muted');
       cell(tr, Number.isInteger(r.best_final) ? fmtInt(r.best_final) : fmtDec(r.best_final), 'inc-muted');
+    });
+  });
+
+  dash.draw('standing-rows', (body) => {
+    if (hold(body, statusOf('standings'), true)) return;
+    body.replaceChildren();
+    dash.data('standings').data.forEach((t) => {
+      const tr = body.insertRow(); tr.dataset.key = t.team;
+      if (t.team === TEAM_NAME) tr.className = 'inc-hl';
+      cell(tr, fmtInt(t.pos), 'inc-muted'); cell(tr, t.team, 'inc-l');
+      cell(tr, fmtInt(t.pts), 'inc-strong'); cell(tr, fmtInt(t.games), 'inc-muted');
+      cell(tr, fmtInt(t.w)); cell(tr, fmtInt(t.d)); cell(tr, fmtInt(t.l));
+      cell(tr, fmtInt(t.gf)); cell(tr, fmtInt(t.ga)); cell(tr, fmtSigned(+t.gd));
     });
   });
 
