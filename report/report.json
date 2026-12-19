@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T17:11:19Z",
+ "fetched_at": "2026-12-19T12:41:57Z",
  "pending": false,
  "checks_ok": true,
  "table_differences": [],
@@ -28,5 +28,6 @@
   "venue": "дома"
  },
  "preview_url": "https://originalfil.github.io/incriveis/preview/",
- "live_url": "https://originalfil.github.io/incriveis/"
+ "live_url": "https://originalfil.github.io/incriveis/",
+ "published_at": "2026-12-19T12:41:57Z"
 }

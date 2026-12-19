@@ -1,7 +1,7 @@
 {
  "season": "2026-2027",
  "name": "Torneio Rui Cabral",
- "fetched_at": "2026-12-16T17:11:19Z",
+ "fetched_at": "2026-12-19T12:41:57Z",
  "table": [
   {
    "pos": 1,
@@ -17,6 +17,18 @@
   },
   {
    "pos": 2,
+   "team": "AQA",
+   "pts": 29,
+   "games": 14,
+   "w": 9,
+   "d": 2,
+   "l": 3,
+   "gf": 37,
+   "ga": 24,
+   "gd": 13
+  },
+  {
+   "pos": 3,
    "team": "Cosmos",
    "pts": 28,
    "games": 13,
@@ -28,7 +40,7 @@
    "gd": 28
   },
   {
-   "pos": 3,
+   "pos": 4,
    "team": "Madeira",
    "pts": 27,
    "games": 13,
@@ -38,18 +50,6 @@
    "gf": 40,
    "ga": 16,
    "gd": 24
-  },
-  {
-   "pos": 4,
-   "team": "AQA",
-   "pts": 26,
-   "games": 13,
-   "w": 8,
-   "d": 2,
-   "l": 3,
-   "gf": 34,
-   "ga": 24,
-   "gd": 10
   },
   {
    "pos": 5,
@@ -78,13 +78,13 @@
   {
    "pos": 7,
    "team": "Pé Leve",
-   "pts": 21,
-   "games": 13,
+   "pts": 22,
+   "games": 14,
    "w": 6,
-   "d": 3,
+   "d": 4,
    "l": 4,
-   "gf": 20,
-   "ga": 19,
+   "gf": 21,
+   "ga": 20,
    "gd": 1
   },
   {
@@ -137,6 +137,18 @@
   },
   {
    "pos": 12,
+   "team": "Laranjada",
+   "pts": 15,
+   "games": 14,
+   "w": 4,
+   "d": 3,
+   "l": 7,
+   "gf": 24,
+   "ga": 40,
+   "gd": -16
+  },
+  {
+   "pos": 13,
    "team": "Olímpico",
    "pts": 14,
    "games": 13,
@@ -148,28 +160,16 @@
    "gd": -4
   },
   {
-   "pos": 13,
-   "team": "Laranjada",
-   "pts": 14,
-   "games": 13,
-   "w": 4,
-   "d": 2,
-   "l": 7,
-   "gf": 23,
-   "ga": 39,
-   "gd": -16
-  },
-  {
    "pos": 14,
    "team": "Milionários",
    "pts": 11,
-   "games": 13,
+   "games": 14,
    "w": 3,
    "d": 2,
-   "l": 8,
+   "l": 9,
    "gf": 20,
-   "ga": 29,
-   "gd": -9
+   "ga": 32,
+   "gd": -12
   },
   {
    "pos": 15,
@@ -1307,8 +1307,8 @@
     "time": "21:30",
     "home": "Laranjada",
     "away": "Pé Leve",
-    "hg": null,
-    "ag": null
+    "hg": 1,
+    "ag": 1
    },
    {
     "id": 3302,
@@ -1316,8 +1316,8 @@
     "time": "10:30",
     "home": "AQA",
     "away": "Milionários",
-    "hg": null,
-    "ag": null
+    "hg": 3,
+    "ag": 0
    },
    {
     "id": 3303,
