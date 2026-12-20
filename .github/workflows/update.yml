@@ -4,7 +4,12 @@ name: update
 # the run then fails so that GitHub sends a notification.
 on:
   schedule:
-    - cron: '30 6 * * 6,0,1'   # Saturday, Sunday and Monday morning (UTC)
+    # Saturday, Sunday and Monday morning (UTC). GitHub starts scheduled runs late, sometimes by
+    # hours, so there are several attempts; a run that finds nothing new changes nothing.
+    - cron: '17 5 * * 6,0,1'
+    - cron: '47 6 * * 6,0,1'
+    - cron: '17 8 * * 6,0,1'
+    - cron: '47 9 * * 6,0,1'
   workflow_dispatch:
   push:
     paths: ['.trigger']
