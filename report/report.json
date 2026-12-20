@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-12-19T12:41:57Z",
+ "fetched_at": "2026-12-20T11:20:58Z",
  "pending": false,
  "checks_ok": true,
  "table_differences": [],
  "warnings": [],
  "season": "2026/27",
- "games": 13,
- "points": 20,
- "place": 8,
+ "games": 14,
+ "points": 23,
+ "place": 5,
  "teams": 18,
  "last_match": {
-  "round": 13,
-  "opp": "Amigos CDUL",
-  "venue": "в гостях",
-  "gf": 1,
+  "round": 14,
+  "opp": "VDR",
+  "venue": "дома",
+  "gf": 2,
   "ga": 1,
-  "res": "Н"
+  "res": "В"
  },
- "place_before": 7,
+ "place_before": 8,
  "new_results_league": 0,
  "changed_or_removed_results": 0,
  "new_results_team": [],
  "next_fixture": {
-  "round": 14,
-  "date": "2026-12-19",
-  "opp": "VDR",
-  "venue": "дома"
+  "round": 15,
+  "date": "2027-01-09",
+  "opp": "Purrianos",
+  "venue": "в гостях"
  },
  "preview_url": "https://originalfil.github.io/incriveis/preview/",
  "live_url": "https://originalfil.github.io/incriveis/",
- "published_at": "2026-12-19T12:41:57Z"
+ "published_at": "2026-12-20T11:20:58Z"
 }
