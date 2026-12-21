@@ -1,10 +1,10 @@
 {
- "ran_at": "2026-12-21T08:45:07Z",
+ "ran_at": "2026-12-21T13:02:07Z",
  "ok": true,
- "changed": true,
+ "changed": false,
  "pending": false,
  "checks_ok": true,
- "published": true,
+ "published": false,
  "held": null,
- "message": "new data, published"
+ "message": "no change on the CIF website"
 }
