@@ -1,7 +1,7 @@
 {
  "season": "2026-2027",
  "name": "Torneio Rui Cabral",
- "fetched_at": "2026-12-20T11:20:58Z",
+ "fetched_at": "2026-12-21T08:45:53Z",
  "table": [
   {
    "pos": 1,
@@ -42,13 +42,13 @@
   {
    "pos": 4,
    "team": "Cosmos",
-   "pts": 28,
-   "games": 13,
+   "pts": 29,
+   "games": 14,
    "w": 9,
-   "d": 1,
+   "d": 2,
    "l": 3,
-   "gf": 44,
-   "ga": 16,
+   "gf": 46,
+   "ga": 18,
    "gd": 28
   },
   {
@@ -101,6 +101,18 @@
   },
   {
    "pos": 9,
+   "team": "Briosa",
+   "pts": 22,
+   "games": 14,
+   "w": 7,
+   "d": 1,
+   "l": 6,
+   "gf": 28,
+   "ga": 26,
+   "gd": 2
+  },
+  {
+   "pos": 10,
    "team": "Vips",
    "pts": 21,
    "games": 14,
@@ -112,7 +124,7 @@
    "gd": 19
   },
   {
-   "pos": 10,
+   "pos": 11,
    "team": "Canarinhos",
    "pts": 21,
    "games": 13,
@@ -124,19 +136,19 @@
    "gd": 2
   },
   {
-   "pos": 11,
-   "team": "Briosa",
-   "pts": 19,
-   "games": 13,
-   "w": 6,
-   "d": 1,
-   "l": 6,
-   "gf": 21,
+   "pos": 12,
+   "team": "Olímpico",
+   "pts": 15,
+   "games": 14,
+   "w": 4,
+   "d": 3,
+   "l": 7,
+   "gf": 22,
    "ga": 26,
-   "gd": -5
+   "gd": -4
   },
   {
-   "pos": 12,
+   "pos": 13,
    "team": "Laranjada",
    "pts": 15,
    "games": 14,
@@ -146,18 +158,6 @@
    "gf": 24,
    "ga": 40,
    "gd": -16
-  },
-  {
-   "pos": 13,
-   "team": "Olímpico",
-   "pts": 14,
-   "games": 13,
-   "w": 4,
-   "d": 2,
-   "l": 7,
-   "gf": 20,
-   "ga": 24,
-   "gd": -4
   },
   {
    "pos": 14,
@@ -211,13 +211,13 @@
    "pos": 18,
    "team": "SD76",
    "pts": 6,
-   "games": 13,
+   "games": 14,
    "w": 2,
    "d": 0,
-   "l": 11,
+   "l": 12,
    "gf": 15,
-   "ga": 32,
-   "gd": -17
+   "ga": 39,
+   "gd": -24
   }
  ],
  "rounds": {
@@ -1370,8 +1370,8 @@
     "time": "11:00",
     "home": "Olímpico",
     "away": "Cosmos",
-    "hg": null,
-    "ag": null
+    "hg": 2,
+    "ag": 2
    },
    {
     "id": 3309,
@@ -1379,8 +1379,8 @@
     "time": "12:40",
     "home": "Briosa",
     "away": "SD76",
-    "hg": null,
-    "ag": null
+    "hg": 7,
+    "ag": 0
    }
   ],
   "15": [
