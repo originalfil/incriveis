@@ -1,10 +1,6 @@
 {
- "ran_at": "2026-12-26T13:46:34Z",
- "ok": true,
+ "ran_at": "2026-12-26T14:55:43Z",
+ "ok": false,
  "changed": false,
- "pending": false,
- "checks_ok": true,
- "published": false,
- "held": null,
- "message": "no change on the CIF website"
+ "message": "league table not found on the classificação page"
 }
