@@ -41,6 +41,27 @@ def get(url, tries=3):
     raise ScrapeError(f'{url}: {last}')
 
 
+def describe(page):
+    """A short description of an unexpected page, for the failure message."""
+    title = re.search(r'<title[^>]*>(.*?)</title>', page, re.S)
+    body = re.sub(r'\s+', ' ', text(re.sub(r'<(script|style)[^>]*>.*?</\1>', ' ', page, flags=re.S)))
+    return f"page of {len(page)} characters, title {text(title.group(1))[:80] if title else None!r}, text starts {body[:160]!r}"
+
+
+def get_table(url, tries=4):
+    """The website now and then answers with a page that has no table; ask again before giving up."""
+    last = None
+    for attempt in range(tries):
+        page = get(url)
+        try:
+            return parse_table(page)
+        except ScrapeError as exc:
+            last = f'{exc} ({describe(page)})'
+            if attempt < tries - 1:
+                time.sleep(20 * (attempt + 1))
+    raise ScrapeError(last)
+
+
 def parse_table(page):
     m = re.search(r'<table[^>]*id="tabela-classificacao"[^>]*>(.*?)</table>', page, re.S)
     if not m:
@@ -106,7 +127,7 @@ def parse_round(page):
 
 def fetch_current(config, pause=0.4):
     base = f"https://www.cif.org.pt/futebol/{config['season_slug']}"
-    table = parse_table(get(f'{base}/classificacao'))
+    table = get_table(f'{base}/classificacao')
     rounds = {}
     for n in range(1, config['rounds'] + 1):
         matches = parse_round(get(f'{base}/resultados/{n}'))

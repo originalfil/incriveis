@@ -115,6 +115,9 @@ def hold_reason(current, published, diffs):
     return None
 
 
+FAILURES_BEFORE_ALERT = 3
+
+
 def main():
     config = load(HERE / 'config.json')
     archive = load(HERE / 'archive.json')
@@ -129,9 +132,15 @@ def main():
         if TEAM not in teams or len(teams) < 10:
             raise ScrapeError(f'unexpected league table: {len(teams)} teams, {TEAM} present: {TEAM in teams}')
     except ScrapeError as exc:
-        dump(ROOT / 'report/last_run.json', {'ran_at': now, 'ok': False, 'changed': False, 'message': str(exc)})
-        print(f'UPDATE FAILED: {exc}')
-        return 1
+        # One unlucky read is not worth an e-mail: there are several attempts each morning.
+        # The run is marked as failed only when the website could not be read three times in a row.
+        before = load(ROOT / 'report/last_run.json') or {}
+        failures = (before.get('failures', 1) if before.get('ok') is False else 0) + 1
+        last_ok = before.get('ran_at') if before.get('ok') else before.get('last_ok_at')
+        dump(ROOT / 'report/last_run.json', {'ran_at': now, 'ok': False, 'changed': False, 'failures': failures,
+                                             'last_ok_at': last_ok, 'message': str(exc)})
+        print(f'UPDATE FAILED ({failures} in a row): {exc}')
+        return 1 if failures >= FAILURES_BEFORE_ALERT else 0
     changed = core(current) != core(previous)
     if not changed:
         current = previous  # keep the old fetch time so that nothing is rewritten
