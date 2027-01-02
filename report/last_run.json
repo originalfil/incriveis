@@ -1,10 +1,8 @@
 {
- "ran_at": "2027-01-02T12:17:45Z",
- "ok": true,
+ "ran_at": "2027-01-02T14:06:21Z",
+ "ok": false,
  "changed": false,
- "pending": false,
- "checks_ok": true,
- "published": false,
- "held": null,
- "message": "no change on the CIF website"
+ "failures": 1,
+ "last_ok_at": "2027-01-02T12:17:45Z",
+ "message": "league table not found on the classificação page (page of 12118 characters, title 'One moment, please...', text starts 'One moment, please... Loader Please wait while your request is being verified...')"
 }
